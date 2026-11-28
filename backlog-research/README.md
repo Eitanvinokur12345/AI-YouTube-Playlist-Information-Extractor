@@ -71,3 +71,9 @@ Verified 43 additional frozen IDs on main: three spoken transcripts, 20 archived
 845 distinct frozen IDs reviewed; 41,435 open. Five new spoken transcripts, 41 archived command records and 41 exact deletion aliases. Ten Git and two npm command assessments cite publisher documentation. The frozen repository contains no tracked settings.json substantiating the archive's claims about default blocking and approval. No archived commands or publisher software were run. One speech/title disagreement over the product name is recorded as unresolved within its transcript assessment.
 
 At b425d81ceb4ddb423d1737ec27c785d456af4fd6, the incremental social intake comparison adds 11 GitHub/YouTube IDs beyond the frozen scope and the 1,867 IDs in the previous queue. Resolve each occurrence in subsequent-deltas at its own compared_main revision. This partial comparison does not measure growth in other lanes.
+
+### Checkpoint after batch 013
+
+Reviewed 38 archived npm entries against publisher documentation and linked their 38 exact deletion aliases. Six additional video assessments cite spoken transcripts. The union is 927 of 42,280 frozen IDs, leaving 41,353 open. The source inventory at the start of this batch had no commits beyond batch 012; the previous subsequent queue and social delta retain their separate occurrence revisions.
+
+Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On static inspection of npm CLI 12.2.3 at `787f1520fa412e91a5792468f1c7f25b166867a6`, the same token uniquely abbreviates `start`, which can run the project start script. The plural `stars` does not resolve in that table. `outdate` resolves by prefix, while `run-script` is an explicit alias. Source checking covered the manuals, command registry, prefix resolver and dispatch path. No archived command or upstream code was executed and no application settings or package-wide malware clearance is inferred.

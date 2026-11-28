@@ -81,3 +81,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 014
 
 988 of 42,280 distinct frozen IDs reviewed, 41,292 open. Added 27 archive findings (including ten prompt, UI or comment records in a separate file), 27 exact deletion aliases, two spoken transcripts and five publisher-linked IDs. The publisher reviews distinguish the historical standalone stitch-design skill from the later plugin. Each named skill document has a versioned original, companion folder and SHA-256. The React validator checks selected TSX syntax; it cannot establish visual fidelity. Both linked Bash asset helpers write to local paths and follow redirects. Static source checks only. This batch added ledger files only; later-source offsets retain their existing comparison revisions.
+
+### Checkpoint after batch 015
+
+1,012 of 42,280 frozen IDs reviewed, 41,268 open. This batch adds 17 substantive transcript interpretations and seven publisher-linked IDs across four distinct repositories. GitHub numeric IDs confirm the historical Career Ops and Goose redirects. A similar unresolved Career Ops spelling and a code-graph clip that ends before the promised demonstration remain in exceptions.json. The survey prompt has its own transcript offsets and no separate completion credit. Publisher checks inspected source and manifests without executing third-party code. The later social queue adds two distinct IDs as of bf4d08055c85717d4a8245b27890a9b470338e2e; other acquisition lanes were not recounted in this comparison.

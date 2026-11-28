@@ -1,0 +1,86 @@
+[
+  {
+    "id": "repo:career-ops-hq/career-ops",
+    "evidence": [
+      "social_intake/items/472"
+    ],
+    "publisher": "https://github.com/career-ops-hq/career-ops/blob/521ed32c26766c3f1a42a421381b4fa575f28429/README.md",
+    "reviewed_sources": [
+      "https://github.com/career-ops-hq/career-ops/blob/521ed32c26766c3f1a42a421381b4fa575f28429/package.json",
+      "https://github.com/career-ops-hq/career-ops/blob/521ed32c26766c3f1a42a421381b4fa575f28429/docs/SETUP.md",
+      "https://github.com/career-ops-hq/career-ops/blob/521ed32c26766c3f1a42a421381b4fa575f28429/verify-ats.mjs",
+      "https://github.com/career-ops-hq/career-ops/blob/521ed32c26766c3f1a42a421381b4fa575f28429/claude-directory/skills/career-ops/SKILL.md"
+    ],
+    "raw_url": "https://raw.githubusercontent.com/career-ops-hq/career-ops/521ed32c26766c3f1a42a421381b4fa575f28429/claude-directory/skills/career-ops/SKILL.md",
+    "package_url": "https://github.com/career-ops-hq/career-ops/tree/521ed32c26766c3f1a42a421381b4fa575f28429/claude-directory/skills/career-ops",
+    "sha256": "72cd7f0eaf142c82cfc5e9e678ab215b5f0fad972ccea1ccafdaddd3a1bd0f7a",
+    "analysis": "Publisher documents scoring a listing, tailoring a CV and tracking applications locally. PDF generation uses Chromium/Playwright. The apply skill expressly leaves final submission to the human. verify-ats.mjs checks source HTML before rendering; its structural score is not evidence about an employer's parser.",
+    "runtime": "Node ^22.13.0 or >=23.4.0 per package manifest, Git and a configured AI CLI for the agent route. Chromium system dependencies are platform-dependent.",
+    "data_and_static_check": "CV and job description are inputs; the chosen AI provider may receive CV data. Inspected the named skill, manifest, ATS source and setup documentation. No upstream code, browser or binary ran; dependencies have no malware clearance here."
+  },
+  {
+    "id": "repo:santifer/career-ops",
+    "evidence": [
+      "screen_urls/urls/16"
+    ],
+    "same_content_as": "repo:career-ops-hq/career-ops",
+    "analysis": "GitHub redirects this historical repository path to repository ID 1201476594, identical to the current publisher's repository ID.",
+    "publisher": "https://github.com/career-ops-hq/career-ops/blob/521ed32c26766c3f1a42a421381b4fa575f28429/README.md"
+  },
+  {
+    "id": "tool:career-ops",
+    "evidence": [
+      "elements_index/elements/7253",
+      "tools/tools/272"
+    ],
+    "publisher_review": "repo:career-ops-hq/career-ops",
+    "analysis": "Frozen tool description, named job workflow and video match the original. Treat PDF structure validation and actual application submission as separate stages."
+  },
+  {
+    "id": "repo:block/goose",
+    "evidence": [
+      "tools/tools/145/github"
+    ],
+    "publisher": "https://github.com/aaif-goose/goose/blob/c546eaa1cd02696e4cd628e203df51429e158175/README.md",
+    "manifest": "https://github.com/aaif-goose/goose/blob/c546eaa1cd02696e4cd628e203df51429e158175/Cargo.toml",
+    "analysis": "The historic URL redirects to GitHub repository ID 846698999, now aaif-goose/goose. The repo distinguishes the oi-kit runtime from the end-user goose application. Desktop support covers Windows, macOS and Linux; supported local inference is an alternative to hosted providers.",
+    "data_and_static_check": "Rust workspace manifest declares Apache-2.0, Rust 1.95 and MCP dependencies. External model and MCP configuration determine what workspace data leaves the host. Documentation and manifest review only; no installer or package-wide scan."
+  },
+  {
+    "id": "tool:goose",
+    "evidence": [
+      "elements_index/elements/9389",
+      "tools/tools/2408"
+    ],
+    "publisher_review": "repo:block/goose",
+    "analysis": "The captured video's product name and Block attribution match the redirected project. Its claims about headcount and code share remain speaker claims."
+  },
+  {
+    "id": "repo:anomalyco/opencode",
+    "evidence": [
+      "social_intake/items/21",
+      "discovered_elements/elements/88",
+      "tools/tools/1322/github",
+      "tools/tools/2663/github",
+      "tools/tools/3891/github",
+      "connectors/connectors/1318/github",
+      "_pending/sR6E9COyDaU.json#links",
+      "_pending/sR6E9COyDaU.json#description"
+    ],
+    "publisher": "https://github.com/anomalyco/opencode/blob/22ab0613120d3078af7eac93359bffbf342b8afd/README.md",
+    "manifest": "https://github.com/anomalyco/opencode/blob/22ab0613120d3078af7eac93359bffbf342b8afd/package.json",
+    "analysis": "OpenCode documents read-only planning and a build agent. The root manifest identifies a Bun workspace and separate CLI and desktop development scripts. Its desktop table lists macOS, Windows and Linux. Keep distinct from the Go project with the same name.",
+    "data_and_static_check": "Local project input and selected model backend determine the data boundary. Reviewed README and root scripts; installs, dependencies and desktop binaries untested."
+  },
+  {
+    "id": "repo:opencode-ai/opencode",
+    "evidence": [
+      "tools/tools/1107/github",
+      "tools/tools/1718/github"
+    ],
+    "publisher": "https://github.com/opencode-ai/opencode/blob/73ee493265acf15fcd8caab2bc8cd3bd375b63cb/README.md",
+    "manifest": "https://github.com/opencode-ai/opencode/blob/73ee493265acf15fcd8caab2bc8cd3bd375b63cb/go.mod",
+    "analysis": "This archived Go CLI identifies Charm's Crush as its continuation. Its provider SDKs and Go 1.24 module distinguish it from the Bun-based anomalyco project. The README documents macOS/Linux install paths and remote provider credentials.",
+    "data_and_static_check": "Historical configuration can contain provider keys. Reviewed documentation and module metadata only; runtime data flow and package-wide malware status untested."
+  }
+]

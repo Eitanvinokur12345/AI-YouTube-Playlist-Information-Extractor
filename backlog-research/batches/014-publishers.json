@@ -1,0 +1,66 @@
+[
+  {
+    "id": "repo:google-labs-code/stitch-skills",
+    "evidence": [
+      "screen_urls/urls/22",
+      "tools/tools/2841/github"
+    ],
+    "publisher": "https://github.com/google-labs-code/stitch-skills/tree/c78718b7f0515a201daf495753bc31e096b4c463",
+    "license": "https://github.com/google-labs-code/stitch-skills/blob/c78718b7f0515a201daf495753bc31e096b4c463/LICENSE",
+    "analysis": "Google's Apache-2.0 repository contains design, build and utility plugins. Agent support depends on loader naming rules, Stitch MCP and credential setup. Local MD prompts, remote screen retrieval and executing project-side validation have different access requirements.",
+    "static_check": "Read publisher Markdown, two Bash download helpers, React validator and manifest. Both helpers follow HTTP redirects and write a caller-selected local asset path. React validation parses a local file with @swc/core. No upstream code executed; dependency, binary and package-wide malware status unverified."
+  },
+  {
+    "id": "skill:stitch-design",
+    "evidence": [
+      "elements_index/elements/2081",
+      "skills/skills/2081"
+    ],
+    "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/6c0cbdb909b7d256c8b9b3854c8c8f87aab2c140/skills/stitch-design/SKILL.md",
+    "package_url": "https://github.com/google-labs-code/stitch-skills/tree/6c0cbdb909b7d256c8b9b3854c8c8f87aab2c140/skills/stitch-design",
+    "sha256": "4a69692a393f191a17652157aadb431a5cddbe2e4cb664794e96bf4c9b67aaf3",
+    "analysis": "The historical skill routes generation, editing and design synthesis to distinct workflows and saves HTML/screenshots under .stitch/designs. It needs Stitch MCP access despite the captured needs_key=false. Later packaging retains stitch-design as a plugin name; raw historical source resolves the standalone discovery.",
+    "runtime_scope": "Agent-hosted Markdown workflow; platform support depends on the host and configured tools.",
+    "static_check": "Read pinned source document and checked for download/exec indicators. SHA-256 identifies the reviewed text. No runtime or package-wide malware result."
+  },
+  {
+    "id": "skill:react-components",
+    "evidence": [
+      "elements_index/elements/2084",
+      "skills/skills/2084"
+    ],
+    "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-build/skills/react-components/SKILL.md",
+    "package_url": "https://github.com/google-labs-code/stitch-skills/tree/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-build/skills/react-components",
+    "sha256": "a978bf8fb135c69f944432dfa4166d6a88903c524ed4be51899a226f7daa223e",
+    "analysis": "The package converts downloaded HTML and screenshots to React/Vite components, requires Node >=18 for validation and uses SWC to parse TSX. The validator checks for an interface ending in Props and hex literals under JSX className. It does not establish that the interface is used, layouts match visually or arbitrary CSS contains no literal colors.",
+    "runtime_scope": "Node >=18, npm and Bash/curl for included fetch helper. No Windows-native run verified.",
+    "static_check": "Read pinned source document and checked for download/exec indicators. SHA-256 identifies the reviewed text. No runtime or package-wide malware result.",
+    "validator": "https://github.com/google-labs-code/stitch-skills/blob/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-build/skills/react-components/scripts/validate.js"
+  },
+  {
+    "id": "skill:stitch-loop",
+    "evidence": [
+      "elements_index/elements/2082",
+      "skills/skills/2082"
+    ],
+    "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-utilities/skills/stitch-loop/SKILL.md",
+    "package_url": "https://github.com/google-labs-code/stitch-skills/tree/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-utilities/skills/stitch-loop",
+    "sha256": "05f39ecf81b0664872e6f3d6be01c53cf8c1f8b9ef14c741fe01d1ac424ce634",
+    "analysis": "The page name and next prompt live in a local handoff file. Repeated generation needs a configured Stitch project and an agent to resume that file. The file path makes this resumable but does not prove an unattended scheduler or complete multi-page result.",
+    "runtime_scope": "Agent-hosted Markdown workflow; platform support depends on the host and configured tools.",
+    "static_check": "Read pinned source document and checked for download/exec indicators. SHA-256 identifies the reviewed text. No runtime or package-wide malware result."
+  },
+  {
+    "id": "skill:enhance-prompt",
+    "evidence": [
+      "elements_index/elements/2083",
+      "skills/skills/2083"
+    ],
+    "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+    "package_url": "https://github.com/google-labs-code/stitch-skills/tree/c78718b7f0515a201daf495753bc31e096b4c463/plugins/stitch-utilities/skills/enhance-prompt",
+    "sha256": "ccb200c798072438b642b1fa6a5c515563159e2fab3d56e813d76d8afa9a7ce6",
+    "analysis": "The skill reads a brief and optional design tokens and returns structured generation instructions. Its declared tools are Read and Write. Optional file output and prompt templates are in the publisher document; no generated screen is required for this stage.",
+    "runtime_scope": "Agent-hosted Markdown workflow; platform support depends on the host and configured tools.",
+    "static_check": "Read pinned source document and checked for download/exec indicators. SHA-256 identifies the reviewed text. No runtime or package-wide malware result."
+  }
+]

@@ -65,3 +65,9 @@ The union contains 715 of 42,280 frozen IDs, with 41,565 open. Compared source i
 ### Checkpoint after batch 011
 
 Verified 43 additional frozen IDs on main: three spoken transcripts, 20 archived shell utility records and their 20 exact deletion aliases. Two publisher README blobs support the model benchmark and browser snapshot findings. No command or upstream code was executed. Archived statements about default command blocking lack configuration evidence. The union is 758 of 42,280, leaving 41,522 open. The subsequent queue retains its prior comparison revision.
+
+### Checkpoint after batch 012
+
+845 distinct frozen IDs reviewed; 41,435 open. Five new spoken transcripts, 41 archived command records and 41 exact deletion aliases. Ten Git and two npm command assessments cite publisher documentation. The frozen repository contains no tracked settings.json substantiating the archive's claims about default blocking and approval. No archived commands or publisher software were run. One speech/title disagreement over the product name is recorded as unresolved within its transcript assessment.
+
+At b425d81ceb4ddb423d1737ec27c785d456af4fd6, the incremental social intake comparison adds 11 GitHub/YouTube IDs beyond the frozen scope and the 1,867 IDs in the previous queue. Resolve each occurrence in subsequent-deltas at its own compared_main revision. This partial comparison does not measure growth in other lanes.

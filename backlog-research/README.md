@@ -93,3 +93,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 017
 
 1,131 of 42,280 distinct frozen IDs reviewed, 41,149 open. Added 31 archive interpretations, 30 exact deletion aliases, one transcript interpretation and four publisher-linked IDs for a single Graphify project. Graphify's distribution name differs from its CLI name. The archived HTML export token also differs from the publisher manual. The Flask video remains open for the missing demonstration. The post-freeze comparison is recorded separately in subsequent/017-comparison.json for ID reconciliation.
+
+### Checkpoint after batch 018
+
+1,149 of 42,280 frozen IDs reviewed, leaving 41,131 open. Added 15 transcript analyses and three publisher-linked records. The frozen Recall tool homepage points to a meeting-recording API. Video screen evidence and publisher distribution links instead identify recall.it and its Chrome extension. Prompt provenance is stored separately without duplicate credit. Three incomplete or gated sources remain open. Subsequent queue comparison from batch 017 still requires ID reconciliation.

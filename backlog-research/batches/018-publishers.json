@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tool:recall",
+    "evidence": [
+      "tools/tools/123",
+      "elements_index/elements/7104",
+      "screen_urls/urls/39",
+      "processed/1F-Bww76qB0.json#transcript"
+    ],
+    "original": "https://www.recall.it/",
+    "conflicting_homepage": "https://www.recall.ai/",
+    "analysis": "The frozen tool homepage and verified element point to an API for recording meetings. The source video's screen URL, save-and-query demonstration and the knowledge-base publisher's product page identify recall.it. Preserve both origins so a successful URL check cannot silently merge these products.",
+    "os": "Web app, browser extensions and mobile editions are documented on the publisher download page.",
+    "data": "Saved source material, notes, summaries and queries can become context across a synced library.",
+    "malware_check": "Compared publisher identities and official distribution links. No binary scan."
+  },
+  {
+    "id": "connector:recall-chrome-extension",
+    "evidence": [
+      "connectors/connectors/18",
+      "elements_index/elements/13263"
+    ],
+    "original": "https://www.recall.it/download",
+    "store": "https://chromewebstore.google.com/detail/recall-summarizer-youtube/ldbooahljamnocpaahaidnmlgfklbben",
+    "publisher": "Recall Wiki, Inc.",
+    "analysis": "The publisher's Chrome download and store listing share extension ID ldbooahljamnocpaahaidnmlgfklbben. Install surface is a browser extension. The archived MCP activator instruction is unsupported for this extension. Saving a URL and generating an AI summary are distinct operations with different free-tier allowances.",
+    "os": "Chrome desktop extension. The publisher links separate Edge, Firefox, Safari, iPhone and Android releases.",
+    "data": "The Chrome listing discloses website content and personally identifiable information. The publisher describes syncing the library across devices.",
+    "malware_check": "Publisher-to-store ID and listing disclosures reviewed. Store reports a publisher history without violations. No package bytes, permission manifest or dependency scan available in this review."
+  },
+  {
+    "id": "url:https://recall.it",
+    "evidence": "screen_urls/urls/39",
+    "original": "https://www.recall.it/",
+    "analysis": "Root URL captured from the same video identifies the knowledge-base publisher and independently resolves the catalog's ambiguous product name. This occurrence is a product landing page; the video's account-specific item and chat paths remain separate."
+  }
+]

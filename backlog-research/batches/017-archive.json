@@ -1,0 +1,114 @@
+[
+  {
+    "id": "archived:8d6a01b3c001e0c5adb59a17f7ebf96d5c9a73bc1c86717d8f3911b4248c881f",
+    "evidence": "commands_quarantine/quarantined/425/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "graphify export callflow.html",
+    "analysis": "The publisher uses callflow-html as the export format token. The archived filename uses a dot. Preserve it as a transcription discrepancy, without asserting an export succeeded."
+  },
+  {
+    "id": "archived:322900336d29025fb76816cf116ec280b49a5d1637459a5e43c786cfec0e36a0",
+    "evidence": "commands_quarantine/quarantined/426/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "brew install python@3.12",
+    "analysis": "Homebrew installs a versioned Python runtime. This step alone neither installs Graphify nor guarantees the shell selects that interpreter."
+  },
+  {
+    "id": "archived:37a16621123106e709aa080d8914e2b353464dcdf34c0632f7db84cfe4565d16",
+    "evidence": "commands_quarantine/quarantined/427/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "winget install astral-sh.uv",
+    "analysis": "Windows package-manager operation for uv. Its namespace identifies the package manager's publisher and supplies no evidence that Astral publishes Graphify."
+  },
+  {
+    "id": "archived:eedb1ca39cab6fecae83aee83b320a4a4f73db75960beac33b46f3687c327484",
+    "evidence": "commands_quarantine/quarantined/428/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "sudo apt install python3.12 python3-pip",
+    "analysis": "APT requests two distribution packages. Python 3.12 availability depends on the configured distribution and its repositories; the generic pip package can target a different default interpreter."
+  },
+  {
+    "id": "archived:9c5798fb838f2d4f9988345e3256b0e7a7265d9c6fe3f3ac5d89ee6bf37ed7e5",
+    "evidence": "commands_quarantine/quarantined/429/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "curl -LsSf https://astral.sh/uv/install.sh | sh",
+    "analysis": "The installer URL points to Astral's uv bootstrap. A pipe to sh executes the network response with the user's privileges. No pinned digest is present."
+  },
+  {
+    "id": "archived:bf36ae81843ea3228b17290051615e3f8ad26c30e8e907df221aec92b0c23620",
+    "evidence": "commands_quarantine/quarantined/430/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "uv tool install graphifyy",
+    "analysis": "A uv tool environment installs the graphifyy distribution in isolation. The publisher exposes graphify as the console script. Installing the package and registering an assistant are distinct operations."
+  },
+  {
+    "id": "archived:1cbfa13d11308f9eaaf96edb5adbf2ef6738c0dc804ed6bebddfb55343ad35b5",
+    "evidence": "commands_quarantine/quarantined/431/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "pip install graphifyy",
+    "analysis": "pip targets its active interpreter. The same distribution can place its script outside the shell PATH or affect another environment. The command gives no version pin."
+  },
+  {
+    "id": "archived:112bcb31e7a9883612503e43ef9d791943431bb1170eede8235177c5de264d75",
+    "evidence": "commands_quarantine/quarantined/432/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "graphifyy setup --use-now",
+    "analysis": "The publisher's manifest exposes graphify and graphify-mcp, and its guide registers the integration with graphify install. Neither the graphifyy executable nor the setup flag is evidenced by the manifest."
+  },
+  {
+    "id": "archived:34240b8b8e39842e5d0bb30a59075d2c0a494d779cd7c5a3b820ec8200d6ec6e",
+    "evidence": "commands_quarantine/quarantined/433/record",
+    "source": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "archived_literal": "git@github.com:pallets/flask.git",
+    "analysis": "This is an SSH remote address for Flask. It identifies a possible input repository. The string alone performs no checkout and contains no commit pin."
+  },
+  {
+    "id": "archived:cd2500942e6b82588163e20362f3d9d0ffd61180021aa6d60bd76fd970c517bd",
+    "evidence": "commands_quarantine/quarantined/437/record",
+    "source": "https://www.youtube.com/watch?v=OfvfIyBGuuM",
+    "archived_literal": "npm install -gL web @claude.ai/code",
+    "analysis": "The archived package spelling and flags give no reliable publisher match. Retain as OCR evidence and do not promote it to a Claude Code install recipe."
+  },
+  {
+    "id": "archived:7ac705d1597eb20bfdc8b92e59156be4c96727b6548a952f09cc8e8ef43b7343",
+    "evidence": "commands_quarantine/quarantined/444/record",
+    "source": "https://www.youtube.com/watch?v=P4yCd3OO0q4",
+    "archived_literal": "cd Downloads",
+    "analysis": "Changes the current shell directory relative to its current location. It does not download a file or discover a user's configured Downloads folder."
+  },
+  {
+    "id": "archived:d2101112aa8543a8f17d8a6fcff9f3db85f609e60613a24af300879fce63d8e7",
+    "evidence": "commands_quarantine/quarantined/448/record",
+    "source": "https://www.youtube.com/watch?v=P4yCd3OO0q4",
+    "archived_literal": "brew install wget",
+    "analysis": "Installs the wget downloader with Homebrew. There is no target URL, downloaded artifact or evidence of a transfer."
+  },
+  {
+    "id": "archived:405bbe756c60f5997fd67d7e8843ba5de457857931e86815ebdedd4eb4e2a501",
+    "evidence": "commands_quarantine/quarantined/454/record",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "archived_literal": "brew install opencode",
+    "analysis": "Homebrew installation form using an unqualified formula. Its provenance depends on the formula resolved by the local taps. The frozen text omits that resolution."
+  },
+  {
+    "id": "archived:db6f2e803b4d9a07093b25fa3b7eac0efd9a7dd8854822cd043c5a23ec604430",
+    "evidence": "commands_quarantine/quarantined/455/record",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "archived_literal": "npm i -g opencode",
+    "analysis": "This unscoped npm package name differs from the publisher's opencode-ai distribution. A global install could select another package; identity is unresolved for the archived operand."
+  },
+  {
+    "id": "archived:69256ad2d29788eb1e85cd587cd43f648c2f38e2789d9a21bc459e4a76d04b09",
+    "evidence": "commands_quarantine/quarantined/456/record",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "archived_literal": "yarn global add opencode",
+    "analysis": "Yarn's global installation and npm use the same unqualified package spelling here. Changing the client does not fix the missing publisher identity."
+  },
+  {
+    "id": "archived:bc4c39b6ff63edbf1c029ee569900e7c9dd8eb688a24b23495338db24bfbd6f6",
+    "evidence": "commands_quarantine/quarantined/457/record",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "archived_literal": "choco install opencode",
+    "analysis": "Chocolatey targets Windows. The package name alone gives no publisher verification or package-script integrity result."
+  }
+]

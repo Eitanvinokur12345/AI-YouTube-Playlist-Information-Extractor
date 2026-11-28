@@ -89,3 +89,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 016
 
 1,065 of 42,280 distinct frozen IDs reviewed, leaving 41,215 open. Six spoken transcripts, 23 archive findings, 23 exact deletion aliases and one publisher-linked skill. Display text is recorded separately from commands, and two Cowork prompt spans point back to the original transcript. The single-document hashes match the frozen publisher index for all three Anthropic packages. A tar-header inspection of the web artifact builder's companion archive found 49 members, including 45 regular files, with zero links or absolute/parent-traversing member names. No package code ran. No video coverage credit was taken for reviewing extracted status labels. Between batch 015 and the comparison head c81fc1944a641717c458cba9dedde51cbf1c172b, only catch_up.json and data_guard.json changed; no later IDs were appended in this batch.
+
+### Checkpoint after batch 017
+
+1,131 of 42,280 distinct frozen IDs reviewed, 41,149 open. Added 31 archive interpretations, 30 exact deletion aliases, one transcript interpretation and four publisher-linked IDs for a single Graphify project. Graphify's distribution name differs from its CLI name. The archived HTML export token also differs from the publisher manual. The Flask video remains open for the missing demonstration. The post-freeze comparison is recorded separately in subsequent/017-comparison.json for ID reconciliation.

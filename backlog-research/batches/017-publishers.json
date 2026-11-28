@@ -1,0 +1,35 @@
+[
+  {
+    "id": "repo:graphify-labs/graphify",
+    "evidence": [
+      "https://github.com/Graphify-Labs/graphify/blob/5d962d2da8a9d8f50d632aaa8686d63dcf2450ff/README.md",
+      "https://github.com/Graphify-Labs/graphify/blob/5d962d2da8a9d8f50d632aaa8686d63dcf2450ff/pyproject.toml",
+      "https://github.com/Graphify-Labs/graphify/blob/5d962d2da8a9d8f50d632aaa8686d63dcf2450ff/skills/graphify/SKILL.md"
+    ],
+    "raw": "https://raw.githubusercontent.com/Graphify-Labs/graphify/5d962d2da8a9d8f50d632aaa8686d63dcf2450ff/skills/graphify/SKILL.md",
+    "package": "https://github.com/Graphify-Labs/graphify/tree/5d962d2da8a9d8f50d632aaa8686d63dcf2450ff/skills/graphify",
+    "skill_git_blob": "a06fddb7287b95e6f0eb673dfe347a7aecc3c2f4",
+    "analysis": "The Python distribution is graphifyy 0.9.123 and declares Python >=3.11.5,<3.15. It provides graphify and graphify-mcp. CLI installation, assistant integration registration and connecting a client to an MCP server are three distinct steps.",
+    "os": "Linux, macOS and Windows documented.",
+    "data": "The publisher describes local AST parsing for code, graphify-out/graph.json for graph queries and optional model backends for semantic analysis of docs and media.",
+    "malware_check": "Static inspection of the skill, README and package metadata. The skill supports cloning a remote repository and generating graph exports; installation supports hooks. No execution or dependency scan. No malware verdict."
+  },
+  {
+    "id": "repo:safishamsi/graphify",
+    "same_publisher_as": "repo:graphify-labs/graphify",
+    "analysis": "GitHub resolves the historical owner to the same repository, numeric ID 1200597263.",
+    "evidence": "https://api.github.com/repos/safishamsi/graphify"
+  },
+  {
+    "id": "tool:graphify",
+    "evidence": "tools/tools/47",
+    "publisher": "repo:graphify-labs/graphify",
+    "analysis": "The frozen description is a language menu. The upstream manifest instead identifies an indexer with a CLI and optional MCP entry point. The cloned source URL does not itself configure a working integration."
+  },
+  {
+    "id": "tool:graphify-claude-plugin",
+    "evidence": "tools/tools/285",
+    "publisher": "repo:graphify-labs/graphify",
+    "analysis": "The frozen duplicate_of field names graphify and both records point to the same GitHub repository. Treat this as its Claude integration. The separate slug does not establish a second product."
+  }
+]

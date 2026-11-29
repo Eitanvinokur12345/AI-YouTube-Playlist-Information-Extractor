@@ -1,0 +1,149 @@
+[
+  {
+    "id": "archived:722e6e6cc98dcb7f690a3ae6b83634488a12f32b8b0bafdb96898e05b8866765",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "evidence": "commands_quarantine/quarantined/458/record",
+    "literal": "winget install opencode",
+    "analysis": "Windows package search uses an unqualified name; a transcript of this operand does not identify which source or exact package would be selected."
+  },
+  {
+    "id": "archived:0473563c686d75e70abd35f49145430d2fc9547ce71110962033dcac700865ca",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "evidence": "commands_quarantine/quarantined/459/record",
+    "literal": "pacman -S opencode",
+    "analysis": "Arch pacman resolves a package through configured sync repositories; the row records neither repository nor package version."
+  },
+  {
+    "id": "archived:1ea3a15628d0c93c2d516743cdc6d4f50c174cfde51ddfed10abbb7558a3b6ff",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "evidence": "commands_quarantine/quarantined/460/record",
+    "literal": "yay -S opencode",
+    "analysis": "yay may resolve configured repositories or a user-contributed package. Check the actual package origin before equating this record with the pacman row."
+  },
+  {
+    "id": "archived:ed919bb32891b13e929ee6f1ebe3afbdf62fcf43d027af78d6652ce9b9318f7d",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "evidence": "commands_quarantine/quarantined/461/record",
+    "literal": "nix run nixpkgs#opencode",
+    "analysis": "Nix runs a named nixpkgs flake output. The reference contains no locked revision; it cannot reproduce the exact build from the clip."
+  },
+  {
+    "id": "archived:36fc6518e03d054ce2371884a7f7d18bc4573f5746aad6903f3720e8e363333c",
+    "source": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+    "evidence": "commands_quarantine/quarantined/462/record",
+    "literal": "txt bin/omarchy-install-dev-env",
+    "analysis": "The apparent txt token and relative bin path do not establish a command interpreter, file contents or even that the file exists."
+  },
+  {
+    "id": "archived:603c823f77f3eb9f10225734fc5895e21bc369d47a7256b17a788afcce4d2357",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/464/record",
+    "literal": "pip install supertonic",
+    "analysis": "The PyPI project installs a TTS engine. Installation and first use have different network requirements because model weights can download on initialization."
+  },
+  {
+    "id": "archived:8e4d1a74bc7e96adf5fa698d02cdee20bedb31a398ff372a2f70befdd2d3d172",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/465/record",
+    "literal": "pip install supertonic[serve]",
+    "analysis": "The serve extra adds the HTTP server dependencies. Quoting the extras expression, as in the publisher example, avoids shell expansion of brackets."
+  },
+  {
+    "id": "archived:2ef1ee92123634b70e75e6dbcfb87bb46376b8612658a09e018de35f964fe014",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/466/record",
+    "literal": "supertonic serve --host 127.0.0.1 --port 7788",
+    "analysis": "The host argument binds the listener to loopback. The API only becomes available after the server starts and required weights are available locally."
+  },
+  {
+    "id": "archived:e51c7247a5a7a6b6a1dec01db3ba6c0811324106febf3ebbfe4aabf6cf88bc53",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/467/record",
+    "literal": "git clone https://github.com/supertone-inc/supertonic",
+    "analysis": "The historical GitHub address now redirects to a publisher archive. A source checkout supplies examples, while the model weights are distributed separately."
+  },
+  {
+    "id": "archived:d64fa0c0596b147e102e42395b203fd50214728f154cd1bb84bf95cd7234d81a",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/468/record",
+    "literal": "cd supertonic",
+    "analysis": "A relative directory change assumes the shell starts in the parent of the checkout. No installation, download or inference occurs."
+  },
+  {
+    "id": "archived:51803ddfee6ff1025202b6ab230a314e5d260b4b60902874202d7fb139c89891",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/469/record",
+    "literal": "brew install git-lfs && git lfs install",
+    "analysis": "Homebrew installs the large-file client, then the shell runs its Git configuration only after installation succeeds. Neither step identifies a model revision."
+  },
+  {
+    "id": "archived:d009ec2a0fe615e6f2547e5de542e7dfdaa6370cd67e249f123337508b16064c",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/470/record",
+    "literal": "git lfs install",
+    "analysis": "Git LFS configuration prepares Git to handle pointer files. It supplies neither a remote nor a weight file on its own."
+  },
+  {
+    "id": "archived:9b525192c071bf8f64769de906f57238be1ec7dec986ab8c1ff289d3a5971781",
+    "source": "https://www.youtube.com/watch?v=PzfQEF-PoOI",
+    "evidence": "commands_quarantine/quarantined/471/record",
+    "literal": "git clone https://huggingface.co/Supertone/supertonic",
+    "analysis": "This Hugging Face clone references the original model family member. The publisher archive distinguishes three weight repositories; the path alone cannot identify the current default Python model."
+  },
+  {
+    "id": "archived:f1f41f907b77ed5d320288763b160716dacdb9bf9351440c0f85f89ca1e45492",
+    "source": "https://www.youtube.com/watch?v=QG63UIN0hdA",
+    "evidence": "commands_quarantine/quarantined/472/record",
+    "literal": "claude -c -d24",
+    "analysis": "The compact flag string lacks a versioned parser reference and any output. Preserve the literal; inferring a numeric duration or debug setting would be speculative."
+  },
+  {
+    "id": "archived:1dc1477c38d8383d3529c470b1f341e12e34281e90b932055df100cdf7ab4fb7",
+    "source": "https://www.youtube.com/watch?v=QG63UIN0hdA",
+    "evidence": "commands_quarantine/quarantined/473/record",
+    "literal": "psql -o 'EXPLAIN ANALYZE SELECT * FROM events WHERE (created_at BETWEEN '2023-01-01' AND '2023-12-31') AND (user_id = 123) ORDER BY created_at DESC LIMIT 100;'",
+    "analysis": "psql interprets -o as an output filename. The SQL-shaped argument and broken date quoting do not establish that PostgreSQL executed the query or produced a plan."
+  },
+  {
+    "id": "archived:9ef32828f9e27dd0f86112cc356b6c7a1eea97e1493927da1bfbf263610855f6",
+    "source": "https://www.youtube.com/watch?v=QG63UIN0hdA",
+    "evidence": "commands_quarantine/quarantined/474/record",
+    "literal": "claude mcp run load_test.js",
+    "analysis": "The row combines an MCP management prefix with a JavaScript filename. No server configuration, runner or load-test result is present."
+  },
+  {
+    "id": "archived:0430183e0f59596dccf1b46025626513927d486c55e939a6eca6ffabfe659c1c",
+    "source": "https://www.youtube.com/watch?v=1lF8eyP7a0k",
+    "evidence": "commands_quarantine/quarantined/478/record",
+    "literal": "search(pattern: \"web/**/*.py\", path: \"~/sample-project\")",
+    "analysis": "Tool-call notation describes a Python file search. Whether the pattern is applied to paths or contents and how the home directory expands depend on the tool schema."
+  },
+  {
+    "id": "archived:f073f2c2e3984e8d8d7ffe22285ff48b83b050a0ed7ab800a53bfd8731f84fb9",
+    "source": "https://www.youtube.com/watch?v=1lF8eyP7a0k",
+    "evidence": "commands_quarantine/quarantined/479/record",
+    "literal": "Bash(git diff log --oneline -5)",
+    "analysis": "The wrapper suggests shell activity, but git diff log does not request commit history. The token log would be interpreted as an argument to diff."
+  },
+  {
+    "id": "archived:4bf6afe84acf5d037eaf5d801a939e0c2b48e2057e5bbffe326d6c391d864305",
+    "source": "https://www.youtube.com/watch?v=1lx7X2g33rc",
+    "evidence": "commands_quarantine/quarantined/480/record",
+    "literal": "Bash(git diff HEAD~1 HEAD)",
+    "analysis": "The diff compares a commit with its first parent. This is a committed change comparison and leaves working-tree edits outside its scope."
+  },
+  {
+    "id": "archived:c840bb1cb0b4724a740f3884e1ed1b00d34e8b1b5bf9e5600b7b92e3a7bf1903",
+    "source": "https://www.youtube.com/watch?v=1lx7X2g33rc",
+    "evidence": "commands_quarantine/quarantined/481/record",
+    "literal": "Bash(git log --oneline -S)",
+    "analysis": "The -S pickaxe search needs a search string. The preserved command ends before specifying one and cannot establish what change was sought."
+  },
+  {
+    "id": "archived:b92b108e05e7ab60f5bc039480381e6ee82eb7077fe42b4a0c2ca7db73cb0661",
+    "source": "https://www.youtube.com/watch?v=1lx7X2g33rc",
+    "evidence": "commands_quarantine/quarantined/482/record",
+    "literal": "Bash(cd /Users/lewismenelaws/sample-project/web && npx tsc --noEmit 2>&1 | head)",
+    "analysis": "The pipeline runs a local TypeScript check from a user-specific path. Combining output streams and taking only their first lines can hide later diagnostics; pipeline success alone does not prove a clean check."
+  }
+]

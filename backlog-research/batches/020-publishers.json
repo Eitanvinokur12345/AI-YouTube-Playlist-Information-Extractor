@@ -1,0 +1,41 @@
+[
+  {
+    "id": "repo:supertone-inc/supertonic",
+    "original": "https://github.com/supertone-oss-archive/supertonic/blob/1e9799e964ea4c0dad7cde993b65c3c813a7b373/README.md",
+    "repository_id": 1098852899,
+    "analysis": "The original repository redirects to the Supertone OSS archive. The pinned README explicitly ends support and security updates and distinguishes source-code and model-weight licenses.",
+    "os": "Examples include Windows activation, macOS dependencies, browser and iOS runtimes.",
+    "data": "Input text and voice style produce waveform output; models are separate downloads.",
+    "malware_check": {
+      "method": "Static single-entry-point review",
+      "source": "https://github.com/supertone-oss-archive/supertonic/blob/1e9799e964ea4c0dad7cde993b65c3c813a7b373/py/example_onnx.py",
+      "git_blob": "0c09720c54950e531ef1e480eae6855ed3c18e36",
+      "observed": "Imports a project helper and soundfile and writes synthesized waveform data under save_dir. No direct subprocess, eval or HTTP call observed in this example. Imports, weights and package distributions were not audited."
+    }
+  },
+  {
+    "id": "tool:supertonic",
+    "evidence": [
+      "tools/tools/392",
+      "elements_index/elements/7373"
+    ],
+    "original": [
+      "https://github.com/supertone-oss-archive/supertonic/blob/1e9799e964ea4c0dad7cde993b65c3c813a7b373/README.md",
+      "https://pypi.org/project/supertonic/"
+    ],
+    "analysis": "On-device ONNX inference can run after model acquisition. The Python distribution describes an approximately 400 MB first-use download for its v3 default. The historical unversioned Hugging Face model path is a distinct weight set.",
+    "data": "Cached model, text, selected voice and generated audio.",
+    "os": "Runtime-specific examples documented in publisher archive."
+  },
+  {
+    "id": "connector:openai-compatible-post-v1-audio-speech-endpoint",
+    "evidence": [
+      "connectors/connectors/1319",
+      "elements_index/elements/14564"
+    ],
+    "original": "https://pypi.org/project/supertonic/#local-server-http",
+    "analysis": "The frozen connector points at suno-ai/bark and proposes MCP setup. Supertonic's Python publisher documents the specific loopback host, port and HTTP speech route. The operation accepts text and voice settings and returns audio bytes. No evidence links this route to Bark, MCP registration or a Vercel deployment.",
+    "data": "Default local HTTP request and audio response. Custom voice data can persist in the local model cache.",
+    "malware_check": "Matched service identity and documented network binding. Server and dependency packages were not executed or scanned."
+  }
+]

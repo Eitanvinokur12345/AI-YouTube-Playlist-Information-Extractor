@@ -101,3 +101,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 019
 
 1,165 of 42,280 frozen IDs reviewed, 41,115 open. Sixteen research papers were analyzed using indexed paper passages and linked to all frozen feed occurrences. Paper findings are literature assessments; the experiments were not reproduced. Two additional papers have insufficient accessible text and remain open. The social intake comparison from cc95f465537d32ec29946ddcbb4dad23dfe65946 to dd798ba7afead9ee76b7ce418bf63451babb9384 adds 13 subsequent IDs and matches 11 further appearances to frozen subjects. Other post-freeze lanes retain their previous checkpoints.
+
+### Checkpoint after batch 020
+
+1,222 of 42,280 frozen IDs reviewed; 41,058 open. Added 27 archive interpretations (six interface, prompt or comment texts), 27 matching deletion aliases and three publisher-linked Supertonic records. The historical repository is archived. The frozen speech connector's Bark repository and MCP setup conflict with the publisher's local HTTP service. Static inspection covered the pinned Python example only. The video is open because the stored transcript is its description. Later-source lanes retain their existing comparison checkpoints.

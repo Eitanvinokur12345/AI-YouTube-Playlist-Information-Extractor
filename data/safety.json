@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T13:47:45.263604+00:00",
+  "generated_at": "2026-11-29T22:03:43.666676+00:00",
   "policy": "activator gate: safe = auto-activate, caution = warn, risky = block until confirmed",
   "summary": {
-    "safe": 214,
-    "caution": 1875,
+    "safe": 216,
+    "caution": 1876,
     "risky": 65
   },
   "connectors": {
@@ -16334,6 +16334,27 @@
       "reasons": [
         "third-party (not an official vendor connector)"
       ]
+    },
+    "grok-bot-slack-integration": {
+      "name": "Grok Bot - Slack Integration",
+      "rating": "safe",
+      "reasons": [
+        "official vendor"
+      ]
+    },
+    "grok-bot-google-calendar-integration": {
+      "name": "Grok Bot - Google Calendar Integration",
+      "rating": "safe",
+      "reasons": [
+        "official vendor"
+      ]
+    },
+    "grok-bot-gmail-integration": {
+      "name": "Grok Bot - Gmail Integration",
+      "rating": "caution",
+      "reasons": [
+        "third-party (not an official vendor connector)"
+      ]
     }
   },
   "skills_flagged": {
@@ -17396,6 +17417,13 @@
     },
     "text-reading-sending": {
       "name": "Text reading and sending",
+      "rating": "caution",
+      "reasons": [
+        "the technique runs system/shell/file operations — review what it executes"
+      ]
+    },
+    "agentic-scientific-research": {
+      "name": "Agentic Scientific Research",
       "rating": "caution",
       "reasons": [
         "the technique runs system/shell/file operations — review what it executes"

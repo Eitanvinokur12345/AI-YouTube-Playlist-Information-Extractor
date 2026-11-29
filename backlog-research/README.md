@@ -97,3 +97,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 018
 
 1,149 of 42,280 frozen IDs reviewed, leaving 41,131 open. Added 15 transcript analyses and three publisher-linked records. The frozen Recall tool homepage points to a meeting-recording API. Video screen evidence and publisher distribution links instead identify recall.it and its Chrome extension. Prompt provenance is stored separately without duplicate credit. Three incomplete or gated sources remain open. Subsequent queue comparison from batch 017 still requires ID reconciliation.
+
+### Checkpoint after batch 019
+
+1,165 of 42,280 frozen IDs reviewed, 41,115 open. Sixteen research papers were analyzed using indexed paper passages and linked to all frozen feed occurrences. Paper findings are literature assessments; the experiments were not reproduced. Two additional papers have insufficient accessible text and remain open. The social intake comparison from cc95f465537d32ec29946ddcbb4dad23dfe65946 to dd798ba7afead9ee76b7ce418bf63451babb9384 adds 13 subsequent IDs and matches 11 further appearances to frozen subjects. Other post-freeze lanes retain their previous checkpoints.

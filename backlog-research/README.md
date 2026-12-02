@@ -105,3 +105,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 020
 
 1,222 of 42,280 frozen IDs reviewed; 41,058 open. Added 27 archive interpretations (six interface, prompt or comment texts), 27 matching deletion aliases and three publisher-linked Supertonic records. The historical repository is archived. The frozen speech connector's Bark repository and MCP setup conflict with the publisher's local HTTP service. Static inspection covered the pinned Python example only. The video is open because the stored transcript is its description. Later-source lanes retain their existing comparison checkpoints.
+
+### Checkpoint after batch 021
+
+1,295 of 42,280 frozen IDs reviewed, 40,985 open. Added 35 archive assessments, 35 exact deletion aliases and three publisher records. The captured browser skill is a discovery stub; its effective instructions depend on the installed CLI version. A description-only comparison video and two unresolved product names remain open. No additional video or later-source credit. External source observations are pinned to publisher commit c38b566281fcf37b822d90c7af985c10d5ee544e.

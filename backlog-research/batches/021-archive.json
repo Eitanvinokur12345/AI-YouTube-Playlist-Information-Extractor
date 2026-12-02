@@ -1,0 +1,226 @@
+[
+  {
+    "id": "archived:d5cee595f8426f37dee804064dd2d97a0c8108262b2a85cf19db31376022b0a7",
+    "evidence": "commands_quarantine/quarantined/500/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "+agent-browser open https://www.google.com",
+    "analysis": "A leading plus is present in the archived executable name. The publisher uses agent-browser without that prefix. Opening Google alone does not submit the query.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:7ec3e2993d7823c6a407ec6262beaf89683d861b12f1783e48a4a0092aa61251",
+    "evidence": "commands_quarantine/quarantined/501/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser snapshot -",
+    "analysis": "The trailing lone dash fails to identify a documented snapshot mode. A default snapshot includes the accessibility tree; -i selects interactive elements.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:7e46589902e853060c4dc4a97d1060812399e03dc3bb31c055b86909f642f41c",
+    "evidence": "commands_quarantine/quarantined/502/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser fill @e9 \"aicodeking\"",
+    "analysis": "The ref @e9 is meaningful only relative to the page snapshot that assigned it. Filling replaces the target field value; the record alone cannot identify which input was changed.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:45923369e548cc4cc85b4c8769af3bfafe0845875329bc5daa765f4f0c95c241",
+    "evidence": "commands_quarantine/quarantined/503/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser press Enter",
+    "analysis": "Enter is dispatched to the focused element. Search submission depends on focus and page handlers, so recording this key does not prove results loaded.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:536a2cc8b31d9c5bb59ba22fdbbd61e015c8b5b885fc9aebf5f6c84abf6a1c58",
+    "evidence": "commands_quarantine/quarantined/504/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser open <url>",
+    "analysis": "Navigation template. The angle-bracket URL stands for a destination, not a literal shell argument. A fresh snapshot is needed to bind subsequent element refs.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:36e5188f14e2a28bff24f42e328c40d5ae43d223aace04ed464f14e13c8a08b9",
+    "evidence": "commands_quarantine/quarantined/505/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser click <sel>",
+    "analysis": "Single activation requires an actual selector or current snapshot ref. A click can navigate or change state; its success should be checked in the resulting page.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:80697807e7739a2916ff0d5e2351f28cc1a231bdf0f1824fdf8b97acd0f50c92",
+    "evidence": "commands_quarantine/quarantined/506/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser dblclick <sel>",
+    "analysis": "A double-click produces a different interaction from two separately observed page transitions. Verify the app's double-click behavior on the intended element.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:e1c65c2836b55946c6264fac6012d6142643232750a3c9cd1528da7535ec30c3",
+    "evidence": "commands_quarantine/quarantined/507/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser focus <sel>",
+    "analysis": "Focus changes the recipient of subsequent keyboard events. Focus alone neither fills a field nor triggers its submit action.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:f78aac8aae55e9bf2df0e0652d9b530230d0f2f9b54ed5a2edd47ebfba921e74",
+    "evidence": "commands_quarantine/quarantined/508/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser type <sel> <text>",
+    "analysis": "Type enters text at the selected target without clearing by default. With an existing field value its result differs from fill.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:692b8d5180d1138e63099beda5d5b759cf81f64d965c93602ab7cb08c5454106",
+    "evidence": "commands_quarantine/quarantined/509/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser fill <sel> <text>",
+    "analysis": "Fill replaces the field value. A readonly or disabled input may reject it; checking the resulting value distinguishes the attempted action from success.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:c70246fc29cf9aa92ac3e0525f86bb4c371c5c692bb5ebc5034e9b4938ae48cc",
+    "evidence": "commands_quarantine/quarantined/510/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser press <key>",
+    "analysis": "Press represents a key or chord. Use the focused element and ensuing state as evidence; the placeholder names no particular key.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:9e821ab92b745c2befbbc5b83c7cedc94ea5cf83ca5bb86c9e5679ff54a5df2a",
+    "evidence": "commands_quarantine/quarantined/511/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser keyboard type <text>",
+    "analysis": "Keyboard typing uses the active focus and does not identify a target by selector. Focus drift can direct text to a different field.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:164d21679148e090882994e0396843104d963aa697916a86577ecdf8f511ad65",
+    "evidence": "commands_quarantine/quarantined/512/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser keyboard inserttext <text>",
+    "analysis": "Direct text insertion omits key events. It can change the visible value without exercising keyboard shortcuts or key-event-driven validation.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:1674cb2fbb6d563001950cf8a9b225fade02e10ff912e029459a17a2e164fb50",
+    "evidence": "commands_quarantine/quarantined/513/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser keydown <key>",
+    "analysis": "Keydown holds a modifier or other key across subsequent actions. A test using it needs a corresponding release to isolate later interactions.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:f3f9b61b19f388643c3bc924dfa6043e2bb13c481bdeed5cd362a540d45be58e",
+    "evidence": "commands_quarantine/quarantined/514/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser keyup <key>",
+    "analysis": "Keyup releases a held key. Without the preceding state this isolated entry cannot establish that a key combination occurred.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:50ff25778abb90eb757e26bb7e62ac33e24d0f5c107cf3cf6dc5b632b0ba73bb",
+    "evidence": "commands_quarantine/quarantined/515/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser hover <sel>",
+    "analysis": "Hover changes pointer position and can reveal transient UI. A later snapshot may be needed to resolve a newly visible menu item.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:0c0b7f630b3115f7786704982846112cac727584d0a0ac1964154d657387038f",
+    "evidence": "commands_quarantine/quarantined/516/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser select <sel> <val>",
+    "analysis": "Select resolves an option by label or value. Ambiguity can require explicitly choosing the matching mode; typed prose is not necessarily an option.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:5434f5acd0c42733d5698828d4cfb710ece9f4f1c63dd5d806433e820db7907c",
+    "evidence": "commands_quarantine/quarantined/517/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser check <sel>",
+    "analysis": "Check targets a checkbox and requests the checked state. Its intended outcome is stable across retries, unlike a blind click toggle.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:75848d207095bb2f0fbf4e96001594bbc40589badb4f72193a24a6e366039b9a",
+    "evidence": "commands_quarantine/quarantined/518/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser uncheck <sel>",
+    "analysis": "Uncheck requests the unchecked state. Verifying checked=false is more informative than simply observing a click.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:20ff67bfa85cf72098fc68dbc05489a59ebd0f32024b4b70d02addb1bab69465",
+    "evidence": "commands_quarantine/quarantined/519/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser scroll <dir> [px]",
+    "analysis": "Relative scrolling moves by a direction and optional pixel count. The resulting viewport depends on initial position and scroll limits.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:ca8d6611870c5ddc8efe550c867d907b5641fbb1983f9f12ef34f616a5b577f8",
+    "evidence": "commands_quarantine/quarantined/520/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser scrollintoview <sel>",
+    "analysis": "Scrolling an element into view targets its location, without selecting or activating it. Visibility can still be affected by overlays.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:1113b7987d7486c46c3bb7163951c59acce77490eece68b47346d9e1ff394c1d",
+    "evidence": "commands_quarantine/quarantined/521/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser drag <src> <tgt>",
+    "analysis": "Drag requires separate source and destination targets. An input gesture alone cannot establish that the application accepted a drop.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:f9606a1f1f6064f7e4825c8dd74025ddd28bb661486c341e8e64e04911ef673a",
+    "evidence": "commands_quarantine/quarantined/522/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser upload <sel> <files>",
+    "analysis": "Upload resolves local files relative to the caller when paths are relative, then uses a file input. Selecting a file and successful remote receipt are distinct observations.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:00d0e0cf9ff77555d372ca5c480506822d4ee4dfafeb0dd2b094eb0897cba22f",
+    "evidence": "commands_quarantine/quarantined/523/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser screenshot [path]",
+    "analysis": "The optional screenshot path determines where image bytes are written. With no path the publisher documents temporary output; visible page content can be captured.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:9d1be9f4946a8787a58efe60b90a83e87b290c483c71276ea8fa566730e66d41",
+    "evidence": "commands_quarantine/quarantined/524/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser screenshot --annotate",
+    "analysis": "Annotation adds numbered element labels to page pixels. Useful for identifying controls; the added overlays change the image and affect visual comparisons.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:3c5c19624cd4709e0b21533e4eb858f6ed331a756908d955f8df0b17ac290f32",
+    "evidence": "commands_quarantine/quarantined/525/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser screenshot --screenshot-dir <dir>",
+    "analysis": "This option specifies the directory for screenshot output, not a final image filename. The chosen directory will retain captures according to local cleanup.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:41b62ad6825e140f0343800c7fa8068540304224b306c285d2f70653d7552e58",
+    "evidence": "commands_quarantine/quarantined/526/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser pdf <path>",
+    "analysis": "PDF renders page content into a local document. Pagination and print styles can differ from the interactive viewport used in a screenshot.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:3c153ece5fe7c17e579b426ee7c8ef71ce96c3d2376f01d7af0e332525adf61f",
+    "evidence": "commands_quarantine/quarantined/527/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "agent-browser eval <js>",
+    "analysis": "Eval runs JavaScript in the page context. The placeholder contains no program or result; access depends on the active page and session.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  }
+]

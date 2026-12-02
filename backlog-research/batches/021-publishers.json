@@ -1,0 +1,35 @@
+[
+  {
+    "id": "repo:vercel-labs/agent-browser",
+    "original": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/README.md",
+    "manifest": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/package.json",
+    "installer": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/scripts/postinstall.js",
+    "analysis": "The CLI assigns short refs to accessibility-tree nodes. Navigating or changing the DOM can invalidate the mapping. Use fresh observations to verify each consequential action.",
+    "os": "Manifest lists native packages for macOS x64/arm64, Linux GNU/musl x64/arm64, and Windows x64.",
+    "data": "Page state, user input, local uploads and screenshot/PDF outputs may all contain session data.",
+    "malware_check": "Static installer review. The postinstall script prefers an available platform binary and can fetch a version-matched GitHub release binary over HTTPS, follow redirects and set its executable bit. It also probes local tooling through child processes. Downloaded binaries and dependencies were not scanned or executed."
+  },
+  {
+    "id": "tool:vercel-agent-browser",
+    "evidence": [
+      "tools/tools/393",
+      "elements_index/elements/7374"
+    ],
+    "original": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/package.json",
+    "analysis": "The frozen row labels the tool closed source and ties it to Claude. The public agent-browser package manifest declares Apache-2.0; its CLI is callable by different clients. The source video description expresses a preference but offers no measured comparative advantage.",
+    "publisher": "repo:vercel-labs/agent-browser"
+  },
+  {
+    "id": "skill:agent-browser",
+    "evidence": [
+      "skills/skills/1089",
+      "elements_index/elements/1089"
+    ],
+    "original": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/skills/agent-browser/SKILL.md",
+    "raw": "https://raw.githubusercontent.com/vercel-labs/agent-browser/c38b566281fcf37b822d90c7af985c10d5ee544e/skills/agent-browser/SKILL.md",
+    "git_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4",
+    "companion": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/skill-data/core/references/commands.md",
+    "analysis": "The installed Markdown is a discovery stub that points to the installed CLI's version-matched core instructions. A skills lock identifies installation state but cannot supply the dynamic guide by itself. The capability depends on a compatible CLI and browser.",
+    "malware_check": "Read the stub and command reference statically. The referenced CLI has installer and browser privileges as documented in the repo review."
+  }
+]

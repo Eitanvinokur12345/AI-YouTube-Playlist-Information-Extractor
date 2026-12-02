@@ -1,0 +1,53 @@
+[
+  {
+    "id": "archived:bad92cf0f3f65efe990a53bb47a55a96291a781b1839911c3ae4490b4c1da822",
+    "evidence": "commands_quarantine/quarantined/499/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "browser-agent go to google and search for aicodeking",
+    "analysis": "A natural-language navigation request uses browser-agent in reversed word order. The publisher documents agent-browser open with a URL. Treat the text as intent; no search results are supplied.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:8f8f29c1217fc3a4328ac936c3e9013bb768808810f173fd1a3bb04d14015409",
+    "evidence": "commands_quarantine/quarantined/528/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "Dark mode is broken, test it with agent-browser on http://localhost:5173/ Run agent-browser --help to see available commands.",
+    "analysis": "A local-app test prompt combines a target URL, a dark-mode complaint and a help hint. Missing reproduction steps and expected appearance prevent this prompt alone from confirming a defect.",
+    "publisher_reference": "https://github.com/vercel-labs/agent-browser/blob/c38b566281fcf37b822d90c7af985c10d5ee544e/docs/content/docs/commands.mdx"
+  },
+  {
+    "id": "archived:d738802928d219178d2c09404161172fb2a606032d61275563a4b7ec79ebea0f",
+    "evidence": "commands_quarantine/quarantined/529/record",
+    "source": "https://www.youtube.com/watch?v=1sgqQ37r-NQ",
+    "literal": "Build GLM-4.7 Z.AI Coding Plan",
+    "analysis": "A display string combines a model name, provider and plan or mode. It gives no authenticated invocation, package identity or billing evidence."
+  },
+  {
+    "id": "archived:2a7776096704bac5c626cfc0155574b9325e5733e444815f2a7999962c0ac04e",
+    "evidence": "commands_quarantine/quarantined/530/record",
+    "source": "https://www.youtube.com/watch?v=1wRoctFbLDk",
+    "literal": "go through my inbox, find every email asking about pricing and draft a reply to each one",
+    "analysis": "The inbox request requires identifying pricing questions and preparing per-message drafts. Draft creation can be checked without granting authority to send them."
+  },
+  {
+    "id": "archived:821c3611ef7a02e873660acd9158f92b15da545f5e6882f557471dd1ab7a8943",
+    "evidence": "commands_quarantine/quarantined/531/record",
+    "source": "https://www.youtube.com/watch?v=1wRoctFbLDk",
+    "literal": "whenever I say draft a proposal, pull the right meeting from my notes and use this format",
+    "analysis": "This proposes a reusable trigger that retrieves a relevant meeting and follows a chosen format. Both meeting-selection rules and the referenced format are missing."
+  },
+  {
+    "id": "archived:5cb5db77ceb2e52149e15134b58fb7413c083744c498d48a3007e7ae30c2ec1b",
+    "evidence": "commands_quarantine/quarantined/532/record",
+    "source": "https://www.youtube.com/watch?v=1wRoctFbLDk",
+    "literal": "find my latest meeting in fireflies and draft a proposal",
+    "analysis": "The request names Fireflies as the source and asks for a proposal. Latest is time-dependent; preserving the chosen meeting ID would make the output traceable."
+  },
+  {
+    "id": "archived:5f6fae4c90988e15cd1411d12b95cdd2c049f977169c2c7cf816d4309e7b4cf3",
+    "evidence": "commands_quarantine/quarantined/533/record",
+    "source": "https://www.youtube.com/watch?v=2Kbi2V8SFdU",
+    "literal": "scrape 9 months of conversations about our deal flow, summarize every deal and drop it into a notion database with status, notes and where we left off",
+    "analysis": "The workflow proposes aggregating nine months of deal conversations into Notion. Deal identity and last-contact time must be reconciled across threads; the prompt supplies no evidence of records actually written."
+  }
+]

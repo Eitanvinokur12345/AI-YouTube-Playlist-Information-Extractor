@@ -153,3 +153,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 032
 
 1789 of 42280 frozen IDs reconciled; 40491 open. 31 prompt records and four skill/command aliases reviewed. Six records across three lanes resolve to two gstack plan-review skills. Original manifest blobs are pinned. One recruiter-prompt paraphrase stays open. No parent video or runtime verification credit.
+
+### Checkpoint after batch 033
+
+1812 of 42280 frozen IDs reconciled; 40468 open. Reviewed 23 catalog records against 21 distinct publisher blobs across gstack and Superpowers. The benchmark row describes performance regression testing upstream. The historical investigate command remains open. No software executed or videos credited. Main had no source changes since batch 032 at run start.

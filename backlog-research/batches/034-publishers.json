@@ -1,0 +1,158 @@
+[
+  {
+    "id": "repo:pallets/flask",
+    "locators": [
+      "screen_urls/urls/45",
+      "tools/tools/2320/github"
+    ],
+    "source_url": null,
+    "frozen_evidence": [
+      "screen_urls/urls/45",
+      "tools/tools/2320/github"
+    ],
+    "original": "https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e",
+    "related_frozen_ids": [
+      "tool:flask"
+    ],
+    "analysis": "The pinned package declares Python >=3.11, Flit as build backend and both Jinja and Werkzeug as dependencies. This describes the inspected tree and should not be projected onto older Flask releases.",
+    "data": "Application routes, requests and responses",
+    "os": "Python runtime; no OS test performed",
+    "malware_check": {
+      "method": "Static inspection of publisher README and packaging/build file. No installation, execution, dependency or binary scan.",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "64f56cac4f9d60020a39b9c2f803b1846796cf6d"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob": "05a59c47391fcd289e3e3f4d4f011367b73e13a8"
+        }
+      ]
+    },
+    "prompt_text": null
+  },
+  {
+    "id": "repo:pygame/pygame",
+    "locators": [
+      "tools/tools/3784/github"
+    ],
+    "source_url": null,
+    "frozen_evidence": [
+      "tools/tools/3784/github"
+    ],
+    "original": "https://github.com/pygame/pygame/tree/85fda3f719d437cf27106afae8c890e6b88ba5f5",
+    "related_frozen_ids": [
+      "tool:pygame"
+    ],
+    "analysis": "The publisher lists distinct native libraries for image, font and audio support. A working core import alone cannot verify that a target machine supports every media format.",
+    "data": "Game input, images, audio and application state",
+    "os": "Publisher README discusses Windows, macOS and Linux",
+    "malware_check": {
+      "method": "Static inspection of publisher README and packaging/build file. No installation, execution, dependency or binary scan.",
+      "files": [
+        {
+          "path": "README.rst",
+          "blob": "404d4d525076d1c77bbba872fc30ef2860c4f3cc"
+        },
+        {
+          "path": "setup.py",
+          "blob": "3fb7f5472f04921293da5e60ae9b7349e79e726d"
+        }
+      ]
+    },
+    "prompt_text": null
+  },
+  {
+    "id": "tool:flask",
+    "locators": [
+      "elements_index/elements/9301",
+      "tools/tools/2320"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=1X6aW0zzSaw",
+    "frozen_evidence": "Flask is a lightweight web application framework for Python that offers suggestions for building endpoints without enforcing any dependencies or project layout. It integrates seamlessly with tools like Werkzeug and Jinja, making it easy to start simple projects while providing an extensive ecosystem of community-contributed extensions for complex applications.",
+    "original": "https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e",
+    "related_frozen_ids": [
+      "repo:pallets/flask"
+    ],
+    "analysis": "The frozen description can be misread as dependency-free. Flask leaves project layout flexible while its packaging explicitly requires Werkzeug and Jinja. Route behavior belongs in the application, distinct from the framework package.",
+    "data": "Application routes, requests and responses",
+    "os": "Python runtime; no OS test performed",
+    "malware_check": {
+      "method": "Static inspection of publisher README and packaging/build file. No installation, execution, dependency or binary scan.",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "64f56cac4f9d60020a39b9c2f803b1846796cf6d"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob": "05a59c47391fcd289e3e3f4d4f011367b73e13a8"
+        }
+      ]
+    },
+    "prompt_text": null
+  },
+  {
+    "id": "tool:google-finance",
+    "locators": [
+      "elements_index/elements/11275",
+      "tools/tools/4294"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=043s5796HD0",
+    "frozen_evidence": "An AI-powered financial tracking and analysis tool that allows users to import their investment portfolios via screenshots, CSV, PDF, or plain text, and then query the portfolio and market using natural language. It provides insights, performance comparisons, and custom briefings.",
+    "original": "https://support.google.com/websearch/answer/16490185",
+    "related_frozen_ids": [],
+    "analysis": "The publisher documents user-created portfolios and image or spreadsheet upload, along with allocation insights. These confirm a tracking workflow. The archived claims about every upload format and scheduled outbound briefings are not established by this page.",
+    "data": "User-entered holdings or uploaded portfolio data",
+    "os": "Hosted web application",
+    "malware_check": "Publisher webpage reviewed. No downloadable code examined.",
+    "prompt_text": null
+  },
+  {
+    "id": "tool:landingsite-ai",
+    "locators": [
+      "elements_index/elements/7011",
+      "tools/tools/30"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=ClDkybqfbew",
+    "frozen_evidence": "An AI website/landing-page builder that generates and edits sites from prompts, positioned for entrepreneurs and SEO-driven landing pages.",
+    "original": "https://www.landingsite.ai/",
+    "related_frozen_ids": [],
+    "analysis": "The publisher offers website, logo and domain creation. A generated page is distinct from a published custom domain; branding output alone cannot establish search ranking or conversion performance.",
+    "data": "Business brief, branding, page content and domain settings",
+    "os": "Hosted web application",
+    "malware_check": "Publisher webpage reviewed. No downloadable code examined.",
+    "prompt_text": null
+  },
+  {
+    "id": "tool:pygame",
+    "locators": [
+      "elements_index/elements/10765",
+      "tools/tools/3784"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=MYqTQbQO9O0",
+    "frozen_evidence": "🐍🎮 pygame (the library) is a Free and Open Source python programming language library for making multimedia applications like games built on top of the excellent SDL library. C, Python, Native, OpenGL. Topics: game-dev, game-development, gamedev, pygame, python, sdl.",
+    "original": "https://github.com/pygame/pygame/tree/85fda3f719d437cf27106afae8c890e6b88ba5f5",
+    "related_frozen_ids": [
+      "repo:pygame/pygame"
+    ],
+    "analysis": "Pygame supplies a Python interface to SDL-backed graphics, input and audio. A level editor and player still need a shared persistence format and game-specific collision and quest state.",
+    "data": "Game input, images, audio and application state",
+    "os": "Publisher README discusses Windows, macOS and Linux",
+    "malware_check": {
+      "method": "Static inspection of publisher README and packaging/build file. No installation, execution, dependency or binary scan.",
+      "files": [
+        {
+          "path": "README.rst",
+          "blob": "404d4d525076d1c77bbba872fc30ef2860c4f3cc"
+        },
+        {
+          "path": "setup.py",
+          "blob": "3fb7f5472f04921293da5e60ae9b7349e79e726d"
+        }
+      ]
+    },
+    "prompt_text": null
+  }
+]

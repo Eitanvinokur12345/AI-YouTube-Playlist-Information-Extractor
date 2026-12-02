@@ -1,0 +1,27 @@
+[
+  {
+    "id": "tool:agentcash",
+    "evidence": [
+      "tools/tools/2079",
+      "elements_index/elements/9060",
+      "prompts/prompts/949"
+    ],
+    "original": "https://agentcash.dev/skill.md",
+    "analysis": "The no-link element and the source-specific onboarding prompt resolve to the same wallet-backed API client. The publisher distinguishes discovering available services from making a paid request. This establishes the integration identity without endorsing the frozen service count.",
+    "data": "Local wallet state and credits, API request inputs and responses. Onboarding can create persistent local state.",
+    "os": "Publisher distinguishes local terminal operation from ephemeral sandbox environments. Supported OS versions were not established.",
+    "malware_check": "Read publisher Markdown version 3. It delegates installation to an unpinned latest npm package or an MCPB download. Neither artifact was executed or scanned. No credentials, funding or paid APIs used."
+  },
+  {
+    "id": "connector:agentcash-skill-for-claude-code",
+    "evidence": [
+      "connectors/connectors/1952",
+      "elements_index/elements/15197"
+    ],
+    "original": "https://agentcash.dev/skill.md",
+    "separate_bundle": "https://agentcash.dev/agentcash.mcpb",
+    "analysis": "The frozen record labels a Markdown URL as an MCP connector. Its front matter names an onboarding skill; the publisher separately links a desktop extension bundle. The onboarding text also distinguishes the subsequently installed core skill. These artifacts have different installation paths.",
+    "environment": "Local persistent wallet storage is material. The publisher warns that wallet data in a temporary VM can be lost.",
+    "malware_check": "Text and links inspected only; the extension and dependencies were not installed, downloaded or given access to funds."
+  }
+]

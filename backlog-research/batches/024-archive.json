@@ -1,0 +1,131 @@
+[
+  {
+    "id": "archived:5a11c8c9939d15a6d49e5d15b31f2ce5dc85425d91020a43f7aba2a69248bfa2",
+    "evidence": "commands_quarantine/quarantined/544/record",
+    "source": "https://www.youtube.com/watch?v=RgPeuvSuowA",
+    "literal": "firecrawl scrape https://www.nike.com/gb/w/mens-shoes-nik1zy7ok",
+    "analysis": "A single retail listing URL is the scrape target. The row identifies neither pagination nor product-detail coverage; one response cannot establish a complete shoe inventory."
+  },
+  {
+    "id": "archived:bbfc33fd1c00e7d7b298bcd9fc6b9cbf50a416485731666d2519fd8de5d3d0f5",
+    "evidence": "commands_quarantine/quarantined/548/record",
+    "source": "https://www.youtube.com/watch?v=RGNvYw0DTW4",
+    "literal": "curl -X POST .../fire -H \"Authorization: Bearer *****\" -H \"Content-Type: application/json\" -d '{\"Time\": \"...\"}'",
+    "analysis": "The endpoint, authorization value and payload time are placeholders. The captured POST illustrates a request shape, not a reproducible trigger or a completed event."
+  },
+  {
+    "id": "archived:ab16147ed06acfc1f217e785c3709ec1f20383423b29a258a0bb24ef0d4298b8",
+    "evidence": "commands_quarantine/quarantined/549/record",
+    "source": "https://www.youtube.com/watch?v=RwSiVSLEAVs",
+    "literal": "coordinator --goal \"Launch YouTube ad campaign\"",
+    "analysis": "A campaign goal for a coordinator omits audience, spend, creative approvals and destination. It describes delegation intent without proving publication."
+  },
+  {
+    "id": "archived:6fde6cf083f293d8153407060c34956fd4a63495213754c280779234bc346464",
+    "evidence": "commands_quarantine/quarantined/550/record",
+    "source": "https://www.youtube.com/watch?v=SJE76bsOfMU",
+    "literal": "pip3 install notebooklm-py[browser]",
+    "analysis": "The browser extra adds Playwright to the Python client. The publisher quotes the extras expression so shells do not expand brackets. A successful library install is separate from Google authentication.",
+    "publisher": "https://github.com/teng-lin/notebooklm-py/blob/159414513d6ce2bfcc22401b3f7c3ab9e7d9ccc1/README.md"
+  },
+  {
+    "id": "archived:dc871df1c46a4d32673e5f0a85d13d0aad5bf216ad3f6ae64f329d8325305172",
+    "evidence": "commands_quarantine/quarantined/551/record",
+    "source": "https://www.youtube.com/watch?v=SJE76bsOfMU",
+    "literal": "playwright install chromium",
+    "analysis": "Installing Chromium provides a browser binary for automation. No notebook, session or source is created by this step.",
+    "publisher": "https://github.com/teng-lin/notebooklm-py/blob/159414513d6ce2bfcc22401b3f7c3ab9e7d9ccc1/README.md"
+  },
+  {
+    "id": "archived:b24a7133f997de38359045e37093c7a048a0fafc3b2273db4b4336dee806cc12",
+    "evidence": "commands_quarantine/quarantined/552/record",
+    "source": "https://www.youtube.com/watch?v=SJE76bsOfMU",
+    "literal": "notebooklm auth check --test --json",
+    "analysis": "The documented diagnostic tests an authenticated session and can return structured status. A successful check establishes session health, not retrieval of a particular notebook.",
+    "publisher": "https://github.com/teng-lin/notebooklm-py/blob/159414513d6ce2bfcc22401b3f7c3ab9e7d9ccc1/README.md"
+  },
+  {
+    "id": "archived:2cde405f9486c48fbdd2b04f3affe7976a076979212227fb8f2eb678bcc48f20",
+    "evidence": "commands_quarantine/quarantined/563/record",
+    "source": "https://www.youtube.com/watch?v=T54PTsgYG08",
+    "literal": "npx skills add emilkowalski/skill",
+    "analysis": "The singular repository spelling redirects to the plural publisher repository with the same numeric GitHub ID. An unpinned collection install does not identify which individual skill was selected.",
+    "publisher": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/.claude-plugin/plugin.json"
+  },
+  {
+    "id": "archived:fb81515f11f294a21bb1bde154c82461cf36213318b5def18be097b7d8aabe56",
+    "evidence": "commands_quarantine/quarantined/565/record",
+    "source": "https://www.youtube.com/watch?v=2baUODLv_pY",
+    "literal": "npm install -gL web",
+    "analysis": "The global npm invocation includes an unusual flag spelling and a generic package operand. No package provenance links it to the intended application; preserve the literal without promoting it as an installation recipe."
+  },
+  {
+    "id": "archived:f50e755531d0faf45199bcf6c60d8ae5fe4feab843369effabdf5c48fdd329c3",
+    "evidence": "commands_quarantine/quarantined/572/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "git clone https://github.com/alirezarezvani/claude-skills.git claude-skills",
+    "analysis": "The final argument explicitly names the local checkout directory. Cloning the collection does not register its marketplace or select any of its domain plugins."
+  },
+  {
+    "id": "archived:5f669a29b0c675bb62b620e8d876ed75d4441d42a9c9b21a34357267ca2c0f7d",
+    "evidence": "commands_quarantine/quarantined/573/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "cd claude-skills",
+    "analysis": "The relative directory change assumes the checkout is under the current directory. On success it changes shell context only."
+  },
+  {
+    "id": "archived:e42811141e0e85733c8b5edabf0580c21440d5d73cb9cdb5b7f0d4fa26330280",
+    "evidence": "commands_quarantine/quarantined/574/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "./scripts/gemini-install.sh",
+    "analysis": "The Bash wrapper requires Python 3 and delegates to a checked-in synchronization script. That script builds a local Gemini skill index and symlink mirror; the call is a local filesystem change.",
+    "publisher": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/scripts/sync-gemini-skills.py"
+  },
+  {
+    "id": "archived:aa0c0246b557e7d27a42341e6e55946f987d4632be305222d99404228db98906",
+    "evidence": "commands_quarantine/quarantined/575/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "activate_skill <name-senior-architect>",
+    "analysis": "The angle-bracket token is an example skill name. The publisher's Gemini workflow expects discovery after synchronization; the literal contains neither a resolved target nor evidence of activation."
+  },
+  {
+    "id": "archived:1c8c4fa148d4ae9d419201413b72991f2355f2d1187b0e7f88e2d7845247a891",
+    "evidence": "commands_quarantine/quarantined/576/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "!pingle marketplace add alirezarezvani/claude-skills",
+    "analysis": "The repository operand matches the publisher but the leading !pingle token is unverified. The publisher marketplace manifest is a stronger source for identity than this OCR-like prefix.",
+    "publisher": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json"
+  },
+  {
+    "id": "archived:6b7157105c670aadb4baa76615754226fde9ad3d798aa9fbaf91ee4dfe50e9f2",
+    "evidence": "commands_quarantine/quarantined/577/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "!pingle install engineering-skills@claude-code-skills",
+    "analysis": "The manifest maps engineering-skills to engineering-team. A marketplace entry and a successful local installation are separate facts; the captured invocation prefix is unverified.",
+    "publisher": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json"
+  },
+  {
+    "id": "archived:2a2c75f7fc19fcb6ddfbe9bd3cea0818b1d935fd05978323fbc9741ac933d45f",
+    "evidence": "commands_quarantine/quarantined/578/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "!pingle install marketing-skills@claude-code-skills",
+    "analysis": "The marketing-skills registry entry points to the singular directory marketing-skill. Guessing the path from the plural plugin label would miss that directory.",
+    "publisher": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json"
+  },
+  {
+    "id": "archived:20124da73cdf7b15ddb86d36a91e982a76872e1bc82d731f0002c457ae11da97",
+    "evidence": "commands_quarantine/quarantined/579/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "!pingle install product-skills@claude-code-skills",
+    "analysis": "The product-skills entry resolves to product-team. The captured plugin ID is corroborated by the manifest; no install receipt is supplied.",
+    "publisher": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json"
+  },
+  {
+    "id": "archived:0d73a5403cf4808630bc4e38ef2db9dc9da0393ff79765192b3f5a693a1cb815",
+    "evidence": "commands_quarantine/quarantined/580/record",
+    "source": "https://www.youtube.com/watch?v=TAwFs1GN_G4",
+    "literal": "!pingle install c-level-skills@claude-code-skills",
+    "analysis": "The c-level-skills plugin resolves to c-level-advisor. A distinct c-level-agents plugin exists, so installing the advisor collection does not imply that the persona plugin was installed.",
+    "publisher": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json"
+  }
+]

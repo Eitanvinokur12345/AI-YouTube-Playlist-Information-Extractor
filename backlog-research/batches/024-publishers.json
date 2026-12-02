@@ -1,0 +1,38 @@
+[
+  {
+    "id": "repo:emilkowalski/skills",
+    "original": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/.claude-plugin/plugin.json",
+    "github_numeric_id": 1183325896,
+    "analysis": "The historical singular clone name and plural repository resolve to one GitHub identity. The plugin manifest names Emil Kowalski and declares MIT. Its motion-authoring skill and critique-oriented alternatives have different entry points.",
+    "evidence": [
+      "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/animate/SKILL.md",
+      "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/animate/RECIPES.md",
+      "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/learn-taste/SKILL.md"
+    ],
+    "os_data": "Agent-readable Markdown. The animate skill can lead to project code changes. Learn-taste can write rules into DESIGN.md or project-specific configuration.",
+    "malware_check": "Read plugin manifest and two skill documents statically. No plugin install, code execution or package-wide malware scan."
+  },
+  {
+    "id": "repo:alirezarezvani/claude-skills",
+    "original": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json",
+    "evidence": [
+      "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/scripts/gemini-install.sh",
+      "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/scripts/sync-gemini-skills.py"
+    ],
+    "analysis": "The marketplace maps domain-level plugin names to actual subdirectories. The Gemini wrapper uses a different registration path: a local skill mirror that retains access to companion scripts and references.",
+    "os_data": "Bash and Python 3 wrapper, local symlink and index writes. OS-specific filesystem permissions can affect symlink creation.",
+    "malware_check": "Static read of wrapper and companion Python source. Mirror maintenance includes unlinking old generated entries. Dependencies and individual bundled skills were not executed or audited."
+  },
+  {
+    "id": "tool:notebooklm-py",
+    "original": "https://github.com/teng-lin/notebooklm-py/blob/159414513d6ce2bfcc22401b3f7c3ab9e7d9ccc1/README.md",
+    "manifest": "https://github.com/teng-lin/notebooklm-py/blob/159414513d6ce2bfcc22401b3f7c3ab9e7d9ccc1/pyproject.toml",
+    "evidence": [
+      "tools/tools/1221",
+      "elements_index/elements/8202"
+    ],
+    "analysis": "The frozen catalog references the correct third-party Python project. A clone is a source checkout, not an authenticated client. The manifest requires Python 3.10 or later and the browser extra adds Playwright. The publisher documents Google sign-in and a separate session check.",
+    "os_data": "Python environment with compatible browser runtime for the browser login lane. Account session material and notebook sources have different data exposure from public documents.",
+    "malware_check": "Static manifest and README review. No dependency installation, credential access or binary scan."
+  }
+]

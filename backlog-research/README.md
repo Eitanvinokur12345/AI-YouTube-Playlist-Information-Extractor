@@ -117,3 +117,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 023
 
 1,353 of 42,280 frozen IDs reviewed, 40,927 open. Added 36 assessments of actual stored prompt bodies, covering 33 source video IDs, and two AgentCash publisher-linked records. Each prompt refers to its separate frozen text and records the exact-string comparison with available source fields. Those fields were descriptions or titles, so no original spoken wording or video completion was credited. AgentCash's onboarding Markdown, core skill and desktop MCP bundle are distinct artifacts. The social intake endpoint comparison with dd798ba7afead9ee76b7ce418bf63451babb9384 queued 239 later IDs and matched 13 frozen IDs. It covers additions visible at the compared revisions; intermediate arrivals and other lanes have separate coverage.
+
+### Checkpoint after batch 024
+
+1,432 of 42,280 frozen IDs reviewed, 40,848 open. Added 38 archive findings, 38 exact deletion aliases and 3 publisher records. Image directions and user requests are stored separately from commands. The historical Emil Kowalski repository spelling redirects to the plural name. Four Claude domain plugin IDs resolve in the publisher manifest; Gemini uses its own local index. The two description-only source checks produced no video credit. No post-freeze source differences appeared in the comparison from batch 023 to the starting main revision 1ef60d197eeef970e6ef13b1a4dc5e526e6072af.

@@ -1,0 +1,369 @@
+[
+  {
+    "id": "prompt:instrument-reading-prompt",
+    "title": "Instrument Reading Prompt",
+    "locators": [
+      "elements_index/elements/12143",
+      "prompts/prompts/850"
+    ],
+    "prompt_text": "Read the gauge in [bar]. Detect hub and needle tip. Estimate the angle of the needle with math. Estimate or calculate the result with math. If estimate, compare to the last time with number and unit only.",
+    "source_url": "https://www.youtube.com/watch?v=Z8HybGrhCgA",
+    "analysis": "The needle angle alone cannot determine pressure. Use two known dial marks to calibrate a linear scale, check for a nonlinear scale, then report bar with precision supported by the image. Comparing readings additionally needs the same gauge and time order.",
+    "data": "Gauge image, dial scale and previous reading",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:carousel-generation-prompt",
+    "title": "Carousel Generation Prompt",
+    "locators": [
+      "elements_index/elements/12144",
+      "prompts/prompts/851"
+    ],
+    "prompt_text": "Create a carousel about why solo founders should run their business from one AI command center instead of 47 browser tabs.",
+    "source_url": "https://www.youtube.com/watch?v=Z9e0rqW3iUs",
+    "analysis": "The line supplies a thesis and a format. The number of browser tabs is a rhetorical hook without measurement. A usable carousel would demonstrate one actual workflow and label any comparison as illustrative.",
+    "data": "Solo-founder audience, carousel brief",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:content-idea-generation-from-conversations",
+    "title": "Content Idea Generation from Conversations",
+    "locators": [
+      "elements_index/elements/12148",
+      "prompts/prompts/855"
+    ],
+    "prompt_text": "Look at my recent conversations and generate content ideas",
+    "source_url": "https://www.youtube.com/watch?v=ZEfZTRO2lBY",
+    "analysis": "The time window and eligible conversations are unspecified. Group recurring questions and link each idea privately to a source turn. Remove identifying details before turning examples into public copy.",
+    "data": "Recent conversation history",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:email-summary-and-action-items",
+    "title": "Email Summary and Action Items",
+    "locators": [
+      "elements_index/elements/12149",
+      "prompts/prompts/856"
+    ],
+    "prompt_text": "Hey, can you tell me what emails that I've missed and what I might need to respond to?",
+    "source_url": "https://www.youtube.com/watch?v=ZOBr-PXpcw4",
+    "analysis": "Unread status alone cannot distinguish missed work from informational mail. Identify the latest unanswered request per thread and anchor each suggested reply to its message. This is triage, with no send instruction.",
+    "data": "Inbox threads, latest replies",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:weekly-calendar-overview",
+    "title": "Weekly Calendar Overview",
+    "locators": [
+      "elements_index/elements/12150",
+      "prompts/prompts/857"
+    ],
+    "prompt_text": "Also, would you mind just go checking my calendar to see what's on my calendar for the week?",
+    "source_url": "https://www.youtube.com/watch?v=ZOBr-PXpcw4",
+    "analysis": "Determine the date interval before querying. Distinguish all-day dates from timed meetings and flag overlaps only after normalizing times. The request covers a read-only weekly overview.",
+    "data": "Calendar events, time zone, week boundary",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:launch-video-update",
+    "title": "Launch Video Update",
+    "locators": [
+      "elements_index/elements/12151",
+      "prompts/prompts/858"
+    ],
+    "prompt_text": "Update the launch video copy in Remotion, render it as an MP4, and share it with the team in Slack. Use the current Remotion setup",
+    "source_url": "https://www.youtube.com/watch?v=ZRfwvks0tP8",
+    "analysis": "The workflow has three independently verifiable outputs: a source edit, a playable MP4 and a Slack message reference. Check the rendered copy before sharing. Resuming after a delivery failure should reuse the rendered file.",
+    "data": "Existing Remotion composition, revised copy, team Slack destination",
+    "os": "Unspecified in source",
+    "publisher_originals": [
+      "https://www.remotion.dev/docs/render"
+    ],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:build-internal-accounting-software",
+    "title": "Build Internal Accounting Software",
+    "locators": [
+      "elements_index/elements/12153",
+      "prompts/prompts/860"
+    ],
+    "prompt_text": "hey, I would like to build an internal accounting software for my YouTube business where I'm tracking invoices, expenses, and just generally the financial health of my business.",
+    "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+    "analysis": "A dashboard total depends on whether invoices count when issued or paid. Retain invoice IDs, payment status and expense dates. Reconcile each displayed balance against source entries before treating it as business health.",
+    "data": "Invoices, expenses, reporting currency and period",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:deploy-simple-website",
+    "title": "Deploy Simple Website",
+    "locators": [
+      "elements_index/elements/12154",
+      "prompts/prompts/861"
+    ],
+    "prompt_text": "Hey, can you create a super simple website that just says \"Hi, my name is Tim\" and deploy that to timruscica.com.",
+    "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+    "analysis": "The expected page content and domain are explicit. Acceptance requires fetching the public destination and checking its text. A successful build alone provides no evidence that DNS or deployment points to it.",
+    "data": "Greeting, site files, destination domain",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:crawl-yc-companies-directory",
+    "title": "Crawl YC Companies Directory",
+    "locators": [
+      "elements_index/elements/12155",
+      "prompts/prompts/862"
+    ],
+    "prompt_text": "Go to the YC Companies Directory and crawl every AI startup page. Extract: company name, description, founders, funding stage, location, website, hiring status. Return the results as structured JSON and generate a markdown summary of the top 20 most interesting.",
+    "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+    "analysis": "The requested JSON is a company inventory; the top twenty are a second, subjective output. Record source URL and collection time per row, preserve unknown funding or hiring fields, and define ranking criteria before selection. No directory entries were collected in this review.",
+    "data": "Startup directory entries and company URLs",
+    "os": "Unspecified in source",
+    "publisher_originals": [
+      "https://www.ycombinator.com/companies"
+    ],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:fetch-recent-emails",
+    "title": "Fetch Recent Emails",
+    "locators": [
+      "elements_index/elements/12157",
+      "prompts/prompts/864"
+    ],
+    "prompt_text": "grab my three most recent emails, but don't expose any sensitive data and just give me a summary of what they are.",
+    "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+    "analysis": "Sort by a defined message timestamp before selecting three. Summarize topics and actions without reproducing identifiers or confidential payloads. The privacy requirement applies to the summary itself.",
+    "data": "Latest three emails in authorized mailbox",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:analyze-lost-deals-and-generate-spreadsheet",
+    "title": "Analyze Lost Deals and Generate Spreadsheet",
+    "locators": [
+      "elements_index/elements/12161",
+      "prompts/prompts/868"
+    ],
+    "prompt_text": "Hi Claude. Go through our latest CRM, BigQuery, account dashboards, DocuSign, and support tickets to see what you're not able to turn into deals. Share top insights here and turn raw data into a spreadsheet I can explore.",
+    "source_url": "https://www.youtube.com/watch?v=Z_Sgbk-CSw0",
+    "analysis": "Join on deal or account IDs and define the cohort. Open deals have a different outcome from closed-lost deals. Keep evidence for each suspected cause in the workbook and avoid counting every support ticket as a separate deal.",
+    "data": "CRM deals, warehouse, contracts and support tickets",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:build-q2-pipeline-review-deck",
+    "title": "Build Q2 Pipeline Review Deck",
+    "locators": [
+      "elements_index/elements/12162",
+      "prompts/prompts/869"
+    ],
+    "prompt_text": "Build me a pipeline review deck for Q2 - pull our top 10 open deals from HubSpot and format it for the exec meeting.",
+    "source_url": "https://www.youtube.com/watch?v=Z_Sgbk-CSw0",
+    "analysis": "Top ten needs an explicit ranking metric and Q2 needs a year and fiscal calendar. A live open-deal list cannot reconstruct a historical quarter-end snapshot without stage history. Show the as-of date on the deck.",
+    "data": "HubSpot open deals, reporting quarter, executive audience",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:build-dictation-app-with-local-whisper-and-tauri",
+    "title": "Build Dictation App with Local Whisper and Tauri",
+    "locators": [
+      "elements_index/elements/12163",
+      "prompts/prompts/870"
+    ],
+    "prompt_text": "I want to build a dictation app, that I can use just myself, and run locally on my computer. I want to install local whisper, and I also want to use this whisper for Claude. I want to build a Tauri app. That should be able to run on both Windows and Mac. Start building, yo!",
+    "source_url": "https://www.youtube.com/watch?v=ZgwgMHUQX9k",
+    "analysis": "Tauri supplies the desktop shell and Whisper supplies speech recognition. Test capture and transcription independently on both requested platforms. Passing dictated text to Claude is a separate data boundary from local audio processing.",
+    "data": "Local microphone audio, model files and dictated text",
+    "os": "Windows and macOS requested; neither tested",
+    "publisher_originals": [
+      "https://v2.tauri.app/start/",
+      "https://github.com/openai/whisper"
+    ],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:find-high-quality-manufacturers",
+    "title": "Find High-Quality Manufacturers",
+    "locators": [
+      "elements_index/elements/12167",
+      "prompts/prompts/874"
+    ],
+    "prompt_text": "find me high quality manufactures for this product",
+    "source_url": "https://www.youtube.com/watch?v=ZogekXcMFRQ",
+    "analysis": "The reference to this product has no attached specification in the record. Supplier quality requires criteria such as material, tolerance and sample inspection. The prompt can start a sourcing brief but cannot support a ranked list by itself.",
+    "data": "Product specification, suppliers, quality criteria",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:interactive-photosynthesis-simulator",
+    "title": "Interactive Photosynthesis Simulator",
+    "locators": [
+      "elements_index/elements/12169",
+      "prompts/prompts/876"
+    ],
+    "prompt_text": "I want an interactive simulator for understanding photosynthesis /artifacts",
+    "source_url": "https://www.youtube.com/watch?v=ZyFo6vb8a7M",
+    "analysis": "The learner needs a manipulable variable and an observable outcome. Vary light intensity under fixed conditions and label the model assumptions so learners can distinguish a model response from experimental evidence.",
+    "data": "Biology learning objective and simulator controls",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:exam-study-schedule-ooda-framework",
+    "title": "Exam Study Schedule (OODA Framework)",
+    "locators": [
+      "elements_index/elements/12170",
+      "prompts/prompts/877"
+    ],
+    "prompt_text": "OODA I have exams in 10 days but I haven't started studying yet. I also have classes and distractions like phone and social media. How should I plan my study schedule to cover all subjects effectively?",
+    "source_url": "https://www.youtube.com/watch?v=ZyFo6vb8a7M",
+    "analysis": "Use an initial timed diagnostic to allocate study blocks. Reassess after practice and move time to remaining gaps. A schedule cannot assign credible hours until class commitments and exam dates are known.",
+    "data": "Ten-day horizon, subjects, class times and available hours",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:content-creation-strategy-expert-level",
+    "title": "Content Creation Strategy (Expert Level)",
+    "locators": [
+      "elements_index/elements/12171",
+      "prompts/prompts/878"
+    ],
+    "prompt_text": "I want to start my content creation journey as a code with Sebastine channel on Instagram. L99",
+    "source_url": "https://www.youtube.com/watch?v=ZyFo6vb8a7M",
+    "analysis": "The channel name is present. L99 has no definition in the supplied text. A plan can specify audience, post formats and a trial period, but cannot infer a validated expertise level or performance target from that suffix.",
+    "data": "Instagram channel identity and content goals",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:xray-analysis",
+    "title": "XRAY Analysis",
+    "locators": [
+      "elements_index/elements/12173",
+      "prompts/prompts/880"
+    ],
+    "prompt_text": "What should I stop doing immediately to improve my life XRAY",
+    "source_url": "https://www.youtube.com/watch?v=_17E5AOJnsU",
+    "analysis": "The instruction asks for a specific behavior to stop without giving any observations. Request a time log or recent examples before identifying a candidate. XRAY has no supplied procedure here.",
+    "data": "Personal habits, priorities and recent outcomes",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:rice-framework-application",
+    "title": "RICE Framework Application",
+    "locators": [
+      "elements_index/elements/12174",
+      "prompts/prompts/881"
+    ],
+    "prompt_text": "What system can I create so I stop relying on motivation? RICE",
+    "source_url": "https://www.youtube.com/watch?v=_17E5AOJnsU",
+    "analysis": "The prompt seeks a repeatable system. Identify one behavior and a measurable completion condition, then compare candidate interventions. The RICE suffix supplies no estimates from which to calculate a ranking.",
+    "data": "Recurring behavior, trigger, effort and outcome observations",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:research-paper-summarization",
+    "title": "Research Paper Summarization",
+    "locators": [
+      "elements_index/elements/12177",
+      "prompts/prompts/884"
+    ],
+    "prompt_text": "Summarize this research paper into 3 key bullet points, focusing on its main findings and implications. [Paste paper text here]",
+    "source_url": "https://www.youtube.com/watch?v=_8LJ4-BtXzU",
+    "analysis": "Separate the study question, main result and implication across the three bullets. Tie the result to its population and uncertainty. The paste placeholder contains no paper, so the prompt can be reviewed without crediting a study.",
+    "data": "Full research paper text",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:codex-plugin-guide-generation",
+    "title": "Codex Plugin Guide Generation",
+    "locators": [
+      "elements_index/elements/12180",
+      "prompts/prompts/887"
+    ],
+    "prompt_text": "build me a presentation and a step by step document all about how to use the new codex plugins to create spreadsheets and documents inside of codex",
+    "source_url": "https://www.youtube.com/watch?v=_CWQJ72yMXg",
+    "analysis": "The deck and guide are separate deliverables. Each workflow needs a worked input, generated file and acceptance check. The source names no plugin version, so it cannot establish current availability or compatibility.",
+    "data": "Plugin inventory, supported file workflows and output examples",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:copy-style-inquiry",
+    "title": "Copy Style Inquiry",
+    "locators": [
+      "elements_index/elements/12184",
+      "prompts/prompts/891"
+    ],
+    "prompt_text": "Have a copy style you want to mirror? Paste text, drop a URL, or attach a reference. Type 'skip' for Charlie Automates voice.",
+    "source_url": "https://www.youtube.com/watch?v=_OMvzpbQXdQ",
+    "analysis": "This is an interview question emitted by an agent. Capture the copy preference separately from visual preferences. Skip selects the named default, but the text supplies no examples that define that voice.",
+    "data": "Copy reference text, URL or attachment",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:visual-style-inquiry",
+    "title": "Visual Style Inquiry",
+    "locators": [
+      "elements_index/elements/12185",
+      "prompts/prompts/892"
+    ],
+    "prompt_text": "Got it. Same question for visuals - attach images, say 'same' to reuse copy reference, or 'skip' for default brand.",
+    "source_url": "https://www.youtube.com/watch?v=_OMvzpbQXdQ",
+    "analysis": "Same depends on interview state. Resolve it to the stored copy reference only when that asset is available and visually informative. Skip chooses a brand default whose actual assets must come from elsewhere.",
+    "data": "Visual references and previously captured copy reference",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  },
+  {
+    "id": "prompt:draft-approval-edit",
+    "title": "Draft Approval/Edit",
+    "locators": [
+      "elements_index/elements/12186",
+      "prompts/prompts/893"
+    ],
+    "prompt_text": "Here's the draft. Reply 'approve' to generate, or paste edits.",
+    "source_url": "https://www.youtube.com/watch?v=_OMvzpbQXdQ",
+    "analysis": "This is an approval gate for generation. Bind approval to a specific draft revision so an edit invalidates stale approval. The literal approve is an option presented to the reviewer, not evidence of approval.",
+    "data": "Current draft and reviewer response",
+    "os": "Unspecified in source",
+    "publisher_originals": [],
+    "malware_check": "Frozen text reviewed as inert data. No package or executable supplied for scanning."
+  }
+]

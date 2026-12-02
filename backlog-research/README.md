@@ -137,3 +137,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 028
 
 1572 of 42280 frozen IDs reconciled; 40708 open. Batch 028 analyzes 38 previously untreated extracted records. Nine cruise-search records belong to one video and describe scenario choices; no itineraries were researched or videos credited. Four incomplete prompt records remain open in `exceptions/028-prompt-fragments.json`. The starting main revision matches the previous checkpoint.
+
+### Checkpoint after batch 029
+
+1618 of 42280 frozen IDs reconciled; 40662 open. 42 prompt texts reviewed and four Higgsfield catalog IDs reconciled to the platform and its hosted MCP connector. No generation calls, video completions or package scans. Subsequent catalog changes are recorded separately in `subsequent/029-changes.json`.

@@ -141,3 +141,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 029
 
 1618 of 42280 frozen IDs reconciled; 40662 open. 42 prompt texts reviewed and four Higgsfield catalog IDs reconciled to the platform and its hosted MCP connector. No generation calls, video completions or package scans. Subsequent catalog changes are recorded separately in `subsequent/029-changes.json`.
+
+### Checkpoint after batch 030
+
+1658 of 42280 frozen IDs reconciled at the record level; 40622 open. Reviewed 40 audio effect prompt texts. A separate attribution exception covers 136 music prompt IDs linked to one harness-engineering video, including the 40 reviewed texts. No caption was available to corroborate attribution and no video or plugin was credited. No source changes since batch 029 at the starting main revision.

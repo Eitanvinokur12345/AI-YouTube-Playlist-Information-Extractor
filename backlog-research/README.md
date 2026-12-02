@@ -109,3 +109,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 021
 
 1,295 of 42,280 frozen IDs reviewed, 40,985 open. Added 35 archive assessments, 35 exact deletion aliases and three publisher records. The captured browser skill is a discovery stub; its effective instructions depend on the installed CLI version. A description-only comparison video and two unresolved product names remain open. No additional video or later-source credit. External source observations are pinned to publisher commit c38b566281fcf37b822d90c7af985c10d5ee544e.
+
+### Checkpoint after batch 022
+
+1,315 of 42,280 frozen IDs reviewed, 40,965 open. Added 19 spoken transcript analyses and the publisher repository linked by the Awesome Skills clip. Three prompt spans are stored separately without extra completion credit. Two sources with insufficient evidence remain open. The catalog installer review is static and does not extend to individual skills. Subsequent intake lanes retain their previous comparison checkpoints.

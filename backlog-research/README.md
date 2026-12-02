@@ -145,3 +145,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 030
 
 1658 of 42280 frozen IDs reconciled at the record level; 40622 open. Reviewed 40 audio effect prompt texts. A separate attribution exception covers 136 music prompt IDs linked to one harness-engineering video, including the 40 reviewed texts. No caption was available to corroborate attribution and no video or plugin was credited. No source changes since batch 029 at the starting main revision.
+
+### Checkpoint after batch 031
+
+1754 of 42280 frozen IDs reconciled at record level; 40526 open. Reviewed the remaining 96 music prompt texts in the 136-record attribution exception, including 32 pedal variants linked to their base effect where the wording matches. The source attribution is still open for all 136; no video, installed device or runtime outcome credited. No later source changes at the starting main revision.

@@ -133,3 +133,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 027
 
 1534 of 42280 frozen IDs reconciled; 40746 open. Twelve video findings cite stored caption text. Five incomplete captions remain open in `exceptions/027-captions.json`. The subsequent queue records 24 later catalog keys and 18 updated video files already represented in the frozen scope.
+
+### Checkpoint after batch 028
+
+1572 of 42280 frozen IDs reconciled; 40708 open. Batch 028 analyzes 38 previously untreated extracted records. Nine cruise-search records belong to one video and describe scenario choices; no itineraries were researched or videos credited. Four incomplete prompt records remain open in `exceptions/028-prompt-fragments.json`. The starting main revision matches the previous checkpoint.

@@ -129,3 +129,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 026
 
 1522 of 42280 frozen IDs reconciled; 40758 open. Reviewed 24 previously untouched prompt records against their frozen text. Three apparent prompts are agent interview or approval messages. One truncated clip handoff remains open in `exceptions/026-fragment.json`. No video or executable was evaluated in this batch.
+
+### Checkpoint after batch 027
+
+1534 of 42280 frozen IDs reconciled; 40746 open. Twelve video findings cite stored caption text. Five incomplete captions remain open in `exceptions/027-captions.json`. The subsequent queue records 24 later catalog keys and 18 updated video files already represented in the frozen scope.

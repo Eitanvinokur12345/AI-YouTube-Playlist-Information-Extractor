@@ -169,3 +169,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 036
 
 1905 of 42280 frozen IDs reconciled; 40375 open. Reviewed 29 previously untouched prompt records, comparing both catalog copies. One incomplete music-app record remains open. The Magic MCP prompt contains a credential-shaped literal; this batch redacts it. Two publisher files were hashed. No parent videos or runtime checks credited. Starting main matched batch 035.
+
+### Checkpoint after batch 037
+
+1943 of 42280 frozen IDs reconciled; 40337 open. Reviewed 33 prompt texts and five catalog/repository records across three publisher originals. Recorded text-only security checks on pinned README blobs. All 15 parent video IDs remain open: the frozen transcript fields contain title or description fallbacks. Three example prompts point to a legal-services video whose description does not corroborate them. The oMLX Apex variant remains unresolved. No subsequent source changes at run start.

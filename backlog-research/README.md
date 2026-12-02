@@ -165,3 +165,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 035
 
 1876 of 42280 frozen IDs reconciled; 40404 open. 27 prompt texts and 8 publisher-linked records reviewed. Apollo prospect search and enrichment are separate stages, and Instantly enrollment is distinct from delivery. Two JavaScript package manifests were checked against pinned publisher revisions. No live leads collected, campaigns launched or parent videos credited. Starting main matched batch 034.
+
+### Checkpoint after batch 036
+
+1905 of 42280 frozen IDs reconciled; 40375 open. Reviewed 29 previously untouched prompt records, comparing both catalog copies. One incomplete music-app record remains open. The Magic MCP prompt contains a credential-shaped literal; this batch redacts it. Two publisher files were hashed. No parent videos or runtime checks credited. Starting main matched batch 035.

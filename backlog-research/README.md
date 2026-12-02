@@ -149,3 +149,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 031
 
 1754 of 42280 frozen IDs reconciled at record level; 40526 open. Reviewed the remaining 96 music prompt texts in the 136-record attribution exception, including 32 pedal variants linked to their base effect where the wording matches. The source attribution is still open for all 136; no video, installed device or runtime outcome credited. No later source changes at the starting main revision.
+
+### Checkpoint after batch 032
+
+1789 of 42280 frozen IDs reconciled; 40491 open. 31 prompt records and four skill/command aliases reviewed. Six records across three lanes resolve to two gstack plan-review skills. Original manifest blobs are pinned. One recruiter-prompt paraphrase stays open. No parent video or runtime verification credit.

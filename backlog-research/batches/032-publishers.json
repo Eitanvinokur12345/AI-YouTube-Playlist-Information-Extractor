@@ -1,0 +1,94 @@
+[
+  {
+    "id": "command:plan-ceo-review",
+    "locators": [
+      "elements_index/elements/13005",
+      "commands/commands/190"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+    "evidence": "Initiates a session to rethink product problems and find 10-star product ideas.",
+    "invocation": "/plan-ceo-review",
+    "publisher_original": "https://github.com/garrytan/gstack/blob/025f21352ce8593cf0541dcbf2f0fa55caf5b9af/plan-ceo-review/SKILL.md",
+    "git_blob": "80ef91958b3742565afabf83abe9e2b71b5d25ff",
+    "canonical_skill": "plan-ceo-review",
+    "related_prompt": "prompt:ceo-product-review",
+    "analysis": "The publisher manifest defines a strategic plan review and queries prior project plans. Its PostToolUse Bash hook conditionally invokes a local script. Importing the full skill therefore grants more capability than displaying the slash command.",
+    "os": "Publisher instructions assume a shell and local project filesystem. OS compatibility was not tested.",
+    "data": "Project plan, prior CEO plans and local review state.",
+    "malware_check": {
+      "method": "Read pinned SKILL.md and inspected tool declarations, shell fences and hook metadata.",
+      "shell_fences": 1,
+      "scope": "Static manifest inspection only. Referenced programs, installer and runtime behavior were not scanned."
+    },
+    "prompt_text": null
+  },
+  {
+    "id": "command:plan-eng-review",
+    "locators": [
+      "elements_index/elements/13006",
+      "commands/commands/191"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+    "evidence": "Initiates a session to lock in architecture, data flow, diagrams, and tests.",
+    "invocation": "/plan-eng-review",
+    "publisher_original": "https://github.com/garrytan/gstack/blob/025f21352ce8593cf0541dcbf2f0fa55caf5b9af/plan-eng-review/SKILL.md",
+    "git_blob": "6d33cc6e9c01506a605c7bb9b685867b699cf254",
+    "canonical_skill": "plan-eng-review",
+    "related_prompt": "prompt:engineering-manager-review",
+    "analysis": "The archived label refers to an engineering plan review. The publisher manifest lists Write and Bash and asks for architectural choices, data flow and tests. A completed review would yield a plan, not evidence the proposed changes have passed tests.",
+    "os": "Publisher instructions assume a shell and local project filesystem. OS compatibility was not tested.",
+    "data": "Project files and engineering plans.",
+    "malware_check": {
+      "method": "Read pinned SKILL.md and inspected tool declarations, shell fences and hook metadata.",
+      "shell_fences": 2,
+      "scope": "Static manifest inspection only. Referenced programs, installer and runtime behavior were not scanned."
+    },
+    "prompt_text": null
+  },
+  {
+    "id": "skill:plan-ceo-review",
+    "locators": [
+      "elements_index/elements/6694",
+      "skills/skills/6694"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=pR2nuRcLqbI",
+    "evidence": "Conducts a CEO-level product review, assessing market fit, priority, risk, decision, and pricing.",
+    "invocation": "/plan-ceo-review",
+    "publisher_original": "https://github.com/garrytan/gstack/blob/025f21352ce8593cf0541dcbf2f0fa55caf5b9af/plan-ceo-review/SKILL.md",
+    "git_blob": "80ef91958b3742565afabf83abe9e2b71b5d25ff",
+    "canonical_skill": "plan-ceo-review",
+    "related_prompt": "prompt:ceo-product-review",
+    "analysis": "The publisher manifest defines a strategic plan review and queries prior project plans. Its PostToolUse Bash hook conditionally invokes a local script. Importing the full skill therefore grants more capability than displaying the slash command.",
+    "os": "Publisher instructions assume a shell and local project filesystem. OS compatibility was not tested.",
+    "data": "Project plan, prior CEO plans and local review state.",
+    "malware_check": {
+      "method": "Read pinned SKILL.md and inspected tool declarations, shell fences and hook metadata.",
+      "shell_fences": 1,
+      "scope": "Static manifest inspection only. Referenced programs, installer and runtime behavior were not scanned."
+    },
+    "prompt_text": null
+  },
+  {
+    "id": "skill:plan-eng-review",
+    "locators": [
+      "elements_index/elements/6695",
+      "skills/skills/6695"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=pR2nuRcLqbI",
+    "evidence": "Conducts an engineering manager-level review.",
+    "invocation": "/plan-eng-review",
+    "publisher_original": "https://github.com/garrytan/gstack/blob/025f21352ce8593cf0541dcbf2f0fa55caf5b9af/plan-eng-review/SKILL.md",
+    "git_blob": "6d33cc6e9c01506a605c7bb9b685867b699cf254",
+    "canonical_skill": "plan-eng-review",
+    "related_prompt": "prompt:engineering-manager-review",
+    "analysis": "The archived label refers to an engineering plan review. The publisher manifest lists Write and Bash and asks for architectural choices, data flow and tests. A completed review would yield a plan, not evidence the proposed changes have passed tests.",
+    "os": "Publisher instructions assume a shell and local project filesystem. OS compatibility was not tested.",
+    "data": "Project files and engineering plans.",
+    "malware_check": {
+      "method": "Read pinned SKILL.md and inspected tool declarations, shell fences and hook metadata.",
+      "shell_fences": 2,
+      "scope": "Static manifest inspection only. Referenced programs, installer and runtime behavior were not scanned."
+    },
+    "prompt_text": null
+  }
+]

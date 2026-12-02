@@ -121,3 +121,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 024
 
 1,432 of 42,280 frozen IDs reviewed, 40,848 open. Added 38 archive findings, 38 exact deletion aliases and 3 publisher records. Image directions and user requests are stored separately from commands. The historical Emil Kowalski repository spelling redirects to the plural name. Four Claude domain plugin IDs resolve in the publisher manifest; Gemini uses its own local index. The two description-only source checks produced no video credit. No post-freeze source differences appeared in the comparison from batch 023 to the starting main revision 1ef60d197eeef970e6ef13b1a4dc5e526e6072af.
+
+### Checkpoint after batch 025
+
+1498 of 42280 frozen IDs reconciled; 40782 open. Batch 025 adds 32 archive interpretations, 32 exact archive aliases and two ClickUp publisher records. No videos closed. Archive labels document possible capabilities; historical wrapper bindings and actual execution remain unverified.

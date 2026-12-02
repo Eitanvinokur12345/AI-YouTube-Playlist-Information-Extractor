@@ -1,0 +1,168 @@
+[
+  {
+    "id": "connector:apollo-io",
+    "locators": [
+      "elements_index/elements/15080",
+      "connectors/connectors/1835"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=_PzST6XzTKY",
+    "frozen_evidence": "Tool access enabled for Claude.",
+    "publisher_original": "https://docs.apollo.io/docs/apollo-mcp",
+    "analysis": "The archived phrase about tool access names no authentication state. The publisher documents hosted MCP with OAuth-capable clients. Availability of the connector does not establish that a particular Claude session has authorized an Apollo account.",
+    "canonical_service": "Apollo.io",
+    "data": "Prospect search filters, matching people and optional enrichment",
+    "os": "Hosted service; connector requires compatible client",
+    "prompt_text": null,
+    "malware_check": "Reviewed publisher documentation; no software or credentials acquired."
+  },
+  {
+    "id": "connector:instantly",
+    "locators": [
+      "elements_index/elements/15173",
+      "connectors/connectors/1928"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=biAYfwX4bkY",
+    "frozen_evidence": "Mass email automation for outreach campaigns.",
+    "publisher_original": "https://help.instantly.ai/en/articles/12980002-instantly-mcp-model-context-protocol",
+    "analysis": "Publisher documentation identifies an account connector and a setup path requiring credentials. Unlike the platform record, this represents agent access to account operations. No key, connection or delivery was tested.",
+    "canonical_service": "Instantly.ai",
+    "data": "Campaigns, leads and delivery state",
+    "os": "Hosted service; connector requires compatible client",
+    "prompt_text": null,
+    "malware_check": "Reviewed publisher documentation; no software or credentials acquired."
+  },
+  {
+    "id": "repo:airbnb/lottie-web",
+    "locators": [
+      "skills/skills/3180/github"
+    ],
+    "source_url": null,
+    "frozen_evidence": [
+      "skills/skills/3180/github"
+    ],
+    "publisher_original": "https://github.com/airbnb/lottie-web/tree/bede03d25d232826e0c9dca1733d542d8a7754fb",
+    "analysis": "The package entry point is the web player. The authoring/export workflow produces animation JSON that it renders. Scroll-driven playback requires a separate scroll-to-frame binding. The player alone is not a smooth-scrolling system.",
+    "canonical_service": "airbnb/lottie-web",
+    "data": "Animation JSON and referenced assets",
+    "os": "Browser JavaScript runtime; local OS compatibility not tested",
+    "prompt_text": null,
+    "malware_check": {
+      "scope": "Static README and package metadata only. No build, dependencies or binaries scanned.",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "98de95b9459860384d8c42c129df278d94883ac4"
+        },
+        {
+          "path": "package.json",
+          "blob": "05491030fdc45d7d1c47743b6d9d6e8d6b81a284"
+        }
+      ]
+    }
+  },
+  {
+    "id": "repo:greensock/gsap",
+    "locators": [
+      "skills/skills/1770/github"
+    ],
+    "source_url": null,
+    "frozen_evidence": [
+      "skills/skills/1770/github"
+    ],
+    "publisher_original": "https://github.com/greensock/GSAP/tree/5e6c35ff8eedea12d4f229129def635277d8b0f2",
+    "analysis": "The publisher imports ScrollTrigger separately from the core tweening API. A page can animate without scroll binding. Confirm that the timeline progress actually follows the chosen scroll container.",
+    "canonical_service": "greensock/GSAP",
+    "data": "Page elements, timeline and scroll state",
+    "os": "Browser JavaScript runtime; local OS compatibility not tested",
+    "prompt_text": null,
+    "malware_check": {
+      "scope": "Static README and package metadata only. No build, dependencies or binaries scanned.",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "9e79ffa4d9f19b38030f161c96c1a5f8b08acbc5"
+        },
+        {
+          "path": "package.json",
+          "blob": "10b168f1a5da51b7b3713b4ee039779f2e3bc095"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tool:apollo-io",
+    "locators": [
+      "elements_index/elements/7442",
+      "tools/tools/461"
+    ],
+    "source_url": "https://apollo.io",
+    "frozen_evidence": "AI Sales Platform | Apollo.io - Outbound, Inbound &amp; Automation · Accelerate B2B sales with Apollo.io—an AI sales platform for prospecting, lead gen, and deal automation. Close more deals, faster, with smart data.",
+    "publisher_original": "https://docs.apollo.io/reference/people-api-search",
+    "analysis": "Prospect search and contact enrichment have distinct outputs. Search discovers matching people but does not return email addresses or phone numbers; enrichment can consume credits. A lead count is not a count of contactable records.",
+    "canonical_service": "Apollo.io",
+    "data": "Prospect search filters, matching people and optional enrichment",
+    "os": "Hosted service; connector requires compatible client",
+    "prompt_text": null,
+    "malware_check": "Reviewed publisher documentation; no software or credentials acquired."
+  },
+  {
+    "id": "tool:gsap",
+    "locators": [
+      "elements_index/elements/10236",
+      "tools/tools/3255"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=WHyoPBY-pLc",
+    "frozen_evidence": "JavaScript library for creating high-performance animations.",
+    "publisher_original": "https://github.com/greensock/GSAP/tree/5e6c35ff8eedea12d4f229129def635277d8b0f2",
+    "analysis": "The same gsap npm package underlies the frozen tool and repository records. Plugin selection and registration are application configuration. A single-file HTML brief does not guarantee that the runtime and media assets are bundled offline.",
+    "canonical_service": "greensock/GSAP",
+    "data": "Page elements, timeline and scroll state",
+    "os": "Browser JavaScript runtime; local OS compatibility not tested",
+    "prompt_text": null,
+    "malware_check": {
+      "scope": "Static README and package metadata only. No build, dependencies or binaries scanned.",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "9e79ffa4d9f19b38030f161c96c1a5f8b08acbc5"
+        },
+        {
+          "path": "package.json",
+          "blob": "10b168f1a5da51b7b3713b4ee039779f2e3bc095"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tool:instantly",
+    "locators": [
+      "elements_index/elements/7785",
+      "tools/tools/804"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=Kkm-TMKTRmc",
+    "frozen_evidence": "A cold email outreach platform that provides pre-warmed accounts and allows for scaling email campaigns.",
+    "publisher_original": "https://developer.instantly.ai/",
+    "analysis": "This is the campaign service in the archived workflow. Lead import, campaign configuration and delivery need distinct records. A member added to a campaign has not necessarily received any email.",
+    "canonical_service": "Instantly.ai",
+    "data": "Campaigns, leads and delivery state",
+    "os": "Hosted service; connector requires compatible client",
+    "prompt_text": null,
+    "malware_check": "Reviewed publisher documentation; no software or credentials acquired."
+  },
+  {
+    "id": "tool:instantly-ai",
+    "locators": [
+      "elements_index/elements/7612",
+      "tools/tools/631"
+    ],
+    "source_url": "https://instantly.ai",
+    "frozen_evidence": "AI cold email platform with automated sender rotation and deliverability optimization — manages warm-up schedules, sending velocity, and reply detection to protect domain reputation.",
+    "publisher_original": "https://developer.instantly.ai/",
+    "analysis": "The catalog spelling points to the same service as tool:instantly. The frozen description lists deliverability features. Outcomes such as inbox placement cannot be inferred from configuration or from the product name.",
+    "canonical_service": "Instantly.ai",
+    "data": "Campaigns, leads and delivery state",
+    "os": "Hosted service; connector requires compatible client",
+    "prompt_text": null,
+    "malware_check": "Reviewed publisher documentation; no software or credentials acquired."
+  }
+]

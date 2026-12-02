@@ -161,3 +161,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 034
 
 1841 of 42280 frozen IDs reconciled; 40439 open. Reviewed 23 prompt texts and six publisher-linked records covering Flask, Pygame, Landingsite.ai and Google Finance. Six incomplete prompt fragments remain open. No parent videos or runtime tests credited. No later source changes at the starting main revision.
+
+### Checkpoint after batch 035
+
+1876 of 42280 frozen IDs reconciled; 40404 open. 27 prompt texts and 8 publisher-linked records reviewed. Apollo prospect search and enrichment are separate stages, and Instantly enrollment is distinct from delivery. Two JavaScript package manifests were checked against pinned publisher revisions. No live leads collected, campaigns launched or parent videos credited. Starting main matched batch 034.

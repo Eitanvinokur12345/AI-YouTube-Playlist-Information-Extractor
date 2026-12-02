@@ -1,0 +1,411 @@
+[
+  {
+    "id": "prompt:music-vibe-recommendation",
+    "title": "Music Vibe Recommendation",
+    "locators": [
+      "elements_index/elements/12003",
+      "prompts/prompts/710"
+    ],
+    "prompt_text": "Want a different vibe (house/afrobeats/throwbacks/clean)? Say the word.",
+    "source_url": "https://www.youtube.com/watch?v=M6FzIqoQYFA",
+    "data": "Playlist and listener preferences",
+    "analysis": "An assistant offers a choice of genres or clean edits. It is an interview turn, with no selection or listener preference recorded.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:arcane-style-fight-scene",
+    "title": "Arcane Style Fight Scene",
+    "locators": [
+      "elements_index/elements/12004",
+      "prompts/prompts/711"
+    ],
+    "prompt_text": "create a fight scene in arcane style animations, add trail effects and impact frames",
+    "source_url": "https://www.youtube.com/watch?v=MVsrPSoo7nc",
+    "data": "Animation brief and visual effects",
+    "analysis": "Trail effects communicate motion across frames; impact frames accent a particular instant. This is an art-direction request with no specified characters, shot timing or exported animation.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:lead-generation-prompt",
+    "title": "Lead Generation Prompt",
+    "locators": [
+      "elements_index/elements/12005",
+      "prompts/prompts/712"
+    ],
+    "prompt_text": "Scrape the internet, find me local businesses, give me their email and their call numbers so that I can call them",
+    "source_url": "https://www.youtube.com/watch?v=N4kgDrXjfEA",
+    "data": "Business listings, region and public contact channels",
+    "analysis": "Local has no defined geography and the requested business segment is absent. Store a listing URL and observation date per business. Two listings carrying the same public phone number may describe branches rather than independent leads.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:sales-script-generation-prompt",
+    "title": "Sales Script Generation Prompt",
+    "locators": [
+      "elements_index/elements/12006",
+      "prompts/prompts/713"
+    ],
+    "prompt_text": "Build me a sales script I can read word for word when I call these leads",
+    "source_url": "https://www.youtube.com/watch?v=N4kgDrXjfEA",
+    "data": "Prior leads and proposed sales offer",
+    "analysis": "The script depends on “these leads” from an earlier step. The brief supplies neither an offer nor objections from real calls. Treat generated dialogue as a draft to evaluate, not a validated sales process.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:lead-generation-workflow-prompt",
+    "title": "Lead Generation Workflow Prompt",
+    "locators": [
+      "elements_index/elements/12007",
+      "prompts/prompts/714"
+    ],
+    "prompt_text": "Build me a lead generation workflow that scrapes leads from Apollo and adds them to a Google Sheet, and then from there adds them to an Instantly campaign, which should be sent from them 3 to 5 days on weekdays.",
+    "source_url": "https://www.youtube.com/watch?v=N4kgDrXjfEA",
+    "data": "Apollo prospects, sheet rows and Instantly campaign members",
+    "analysis": "Model each handoff separately. Apollo search results may lack the email needed downstream. Track enrichment status, a stable lead key and campaign membership to avoid repeat imports. “3 to 5 days on weekdays” does not specify the first send time, time zone or follow-up interval.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:search-for-personal-information-and-opt-out-links",
+    "title": "Search for Personal Information and Opt-Out Links",
+    "locators": [
+      "elements_index/elements/12008",
+      "prompts/prompts/715"
+    ],
+    "prompt_text": "Search the internet for everything about me. List every data broker and people search site that's exposing my information. Then give me the exact opt out link for each one.",
+    "source_url": "https://www.youtube.com/watch?v=N6L6xIn9W4A",
+    "data": "Self-search matches and official removal URLs",
+    "analysis": "Name matches alone cannot establish identity. Retain the broker domain, matched listing and official opt-out route separately. A discovered removal form is not evidence that a request was submitted.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:refine-personal-information-exposure-list",
+    "title": "Refine Personal Information Exposure List",
+    "locators": [
+      "elements_index/elements/12009",
+      "prompts/prompts/716"
+    ],
+    "prompt_text": "Yes, those are me. Now list every data broker or people-search site where you found a listing, and for each one list one exactly what's exposed — full name, address, phone number, relatives, etc — plus the direct opt-out link.",
+    "source_url": "https://www.youtube.com/watch?v=N6L6xIn9W4A",
+    "data": "Confirmed matches, exposed field types and removal links",
+    "analysis": "This is a follow-up after the user identifies their listings. Record exposed field categories rather than unnecessarily duplicating actual addresses or family details. A confirmed match supports that listing only.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:automate-opt-out-submission",
+    "title": "Automate Opt-Out Submission",
+    "locators": [
+      "elements_index/elements/12010",
+      "prompts/prompts/717"
+    ],
+    "prompt_text": "Using Claude in Chrome, open each opt-out page from the list and submit the removal request for me. Use my info from this chat. Pause and ask me before entering anything sensitive like my SSN or a photo ID — otherwise go ahead — and show me a summary of what got submitted where.",
+    "source_url": "https://www.youtube.com/watch?v=N6L6xIn9W4A",
+    "data": "Confirmed listings and removal-request status",
+    "analysis": "This advances from research to submissions and includes a pause for sensitive identity checks. Track submitted, awaiting verification and independently confirmed removed as distinct outcomes. The prompt supplies no submission receipts.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:allowing-uncertainty",
+    "title": "Allowing Uncertainty",
+    "locators": [
+      "elements_index/elements/12011",
+      "prompts/prompts/718"
+    ],
+    "prompt_text": "It is acceptable to respond with 'I don't know' if you are not certain about the answer.",
+    "source_url": "https://www.youtube.com/watch?v=N_rW_Ixomug",
+    "data": "Uncertain factual question",
+    "analysis": "The instruction permits abstention. It contains no mechanism to verify a response. Pair any abstention with the missing fact or source that would resolve it.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:eliciting-confidence-and-verification",
+    "title": "Eliciting Confidence and Verification",
+    "locators": [
+      "elements_index/elements/12012",
+      "prompts/prompts/719"
+    ],
+    "prompt_text": "How confident are you in this answer, and what information would you need to be absolutely sure?",
+    "source_url": "https://www.youtube.com/watch?v=N_rW_Ixomug",
+    "data": "Prior answer and missing evidence",
+    "analysis": "Asking about confidence can surface assumptions. Separate evidence-backed uncertainty from a model’s subjective self-rating and identify the observation that could change the answer.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:human-like-rewrite",
+    "title": "Human-like Rewrite",
+    "locators": [
+      "elements_index/elements/12013",
+      "prompts/prompts/720"
+    ],
+    "prompt_text": "/HUMAN Rewrite this: \"[Your text here]\"",
+    "source_url": "https://www.youtube.com/watch?v=O_pbyNdEVCc",
+    "data": "Source text placeholder",
+    "analysis": "The requested operation is a rewrite. No source passage is present and /HUMAN alone defines no tone or factual-preservation standard.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:red-team-challenge",
+    "title": "Red Team Challenge",
+    "locators": [
+      "elements_index/elements/12014",
+      "prompts/prompts/721"
+    ],
+    "prompt_text": "[Your idea/statement here]. RED TEAM",
+    "source_url": "https://www.youtube.com/watch?v=O_pbyNdEVCc",
+    "data": "Proposed idea or statement",
+    "analysis": "Here RED TEAM is a request to challenge a proposition. No proposition is filled in. A useful critique would identify the premise most likely to fail and what evidence would test it.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:generate-three-alternatives",
+    "title": "Generate Three Alternatives",
+    "locators": [
+      "elements_index/elements/12015",
+      "prompts/prompts/722"
+    ],
+    "prompt_text": "ALT3 [Your request here]",
+    "source_url": "https://www.youtube.com/watch?v=O_pbyNdEVCc",
+    "data": "Request placeholder and three alternatives",
+    "analysis": "ALT3 specifies output count but no evaluation axis. Vary meaningful decisions across the three options, then compare them against a shared goal.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:explain-like-i-m-10",
+    "title": "Explain Like I'm 10",
+    "locators": [
+      "elements_index/elements/12016",
+      "prompts/prompts/723"
+    ],
+    "prompt_text": "ELI10 [Topic to explain]",
+    "source_url": "https://www.youtube.com/watch?v=O_pbyNdEVCc",
+    "data": "Topic placeholder and reading level",
+    "analysis": "ELI10 sets an accessibility target. It does not provide a topic. An age-appropriate analogy still needs to preserve the mechanism it is meant to explain.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:socratic-decision-helper",
+    "title": "Socratic Decision Helper",
+    "locators": [
+      "elements_index/elements/12017",
+      "prompts/prompts/724"
+    ],
+    "prompt_text": "SOCRATES [Your decision/problem here]",
+    "source_url": "https://www.youtube.com/watch?v=O_pbyNdEVCc",
+    "data": "Decision or problem placeholder",
+    "analysis": "The cue suggests asking questions that expose assumptions. Distinguish clarifying the alternatives from choosing on the user’s behalf.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:ai-ad-for-my-game",
+    "title": "AI Ad for My Game",
+    "locators": [
+      "elements_index/elements/12018",
+      "prompts/prompts/725"
+    ],
+    "prompt_text": "AI ad for my game!",
+    "source_url": "https://www.youtube.com/watch?v=OGSCb5DfE3o",
+    "data": "Game identity and intended audience",
+    "analysis": "This is an ad concept request. With no genre, differentiating mechanic or reference footage, the record cannot support a claim about gameplay or campaign performance.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:owala-freesip-sway-bottle-loyalty-confessional",
+    "title": "Owala FreeSip Sway Bottle Loyalty Confessional",
+    "locators": [
+      "elements_index/elements/12019",
+      "prompts/prompts/726"
+    ],
+    "prompt_text": "The angle: a bottle-ranking confessional from someone who owns sway too many. The hook calls out the truth nobody admits — we all have a graveyard of \"the one\" water bottles. The Owala wins not on marketing claims but on one specific behavior: she keeps reaching for it. Going kling because the daybreak colorway, the FreeSip spout, and the bucket handle are exactly the kind of physical details that need to render pixel-accurate.\n\nVIDEO PLAN:\nA bottle-loyalty confessional ranking the Owala FreeSip Sway as the one she actually reaches for.\n\n1 The confession Presenter: 'I own six water bottles. I'm only loyal to one. The other five are in a cabinet judging me.'\n\n2 The chosen one Visual: 'It's this one. The Owala. Daybreak colorway. Push-button lid that actually locks.'\n\n3 The sip test Visual: 'Straw if I'm being polite. Tilt-back swig if nobody's watching.'\n\n4 The verdict Presenter: 'Owala Sway. The other five can stay in the cabinet.'",
+    "source_url": "https://www.youtube.com/watch?v=OGSCb5DfE3o",
+    "data": "Bottle appearance, presenter script and four planned scenes",
+    "analysis": "The opening, product reveal, spout demonstration and verdict form a coherent shot list. The six-bottle ownership claim is scripted testimony. Product consistency needs to be checked across shots, particularly the spout, locking lid and handle.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:generate-json-description-from-image",
+    "title": "Generate JSON Description from Image",
+    "locators": [
+      "elements_index/elements/12020",
+      "prompts/prompts/727"
+    ],
+    "prompt_text": "Generar JSON file",
+    "source_url": "https://www.youtube.com/watch?v=Q2BF4QS-hQQ",
+    "data": "Unspecified data to serialize",
+    "analysis": "The actual text only says to generate a JSON file. An image is mentioned in the catalog title but not in the prompt. No schema, source image or parsed result is supplied.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:website-brief-generation-for-landingsite-ai",
+    "title": "Website Brief Generation for Landingsite.ai",
+    "locators": [
+      "elements_index/elements/12022",
+      "prompts/prompts/729"
+    ],
+    "prompt_text": "Give me a prompt I can paste into LandingSite.ai to build a mad-sexy, luxurious, high-converting website for a business called Sells Marine Services Inc who currently has no website.\n\nUse these reviews to shape the voice, credibility, and selling points: [PASTE REVIEWS HERE].\n\nMake the final site feel expensive, modern, cinematic, and instantly trust-building so visitors want to buy or book immediately!",
+    "source_url": "https://www.youtube.com/watch?v=RHQbERgt_ec",
+    "data": "Named marine service company and review placeholder",
+    "analysis": "The output is a prompt for a site builder. No reviews were pasted, so source-based selling points cannot yet be derived. The statement about the current website is an unverified premise.",
+    "related_ids": [
+      "prompt:website-content-generation-from-reviews"
+    ],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:customer-success-manager-follow-up-strategy",
+    "title": "Customer Success Manager Follow-up Strategy",
+    "locators": [
+      "elements_index/elements/12023",
+      "prompts/prompts/730"
+    ],
+    "prompt_text": "I'm a Customer Success Manager, and I just finished this call with a customer. I've also attached a couple of resources from our knowledge base that might help. Can you help me: 1. Identify the customer's real underlying concern (not just what they said on the call). 2. Recommend a strategic approach for my follow-up. 3. Draft a follow-up email I can personalize and send.",
+    "source_url": "https://www.youtube.com/watch?v=RMq3VP-zqt8",
+    "data": "Customer-call record and knowledge-base resources",
+    "analysis": "Separate what the customer said from a hypothesis about the underlying concern. Cite the call passage and match the reply to an applicable resource. The final deliverable is a draft for the manager to personalize.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:hubspot-lead-funnel-improvement",
+    "title": "HubSpot Lead Funnel Improvement",
+    "locators": [
+      "elements_index/elements/12024",
+      "prompts/prompts/731"
+    ],
+    "prompt_text": "What can I do to improve this score? Looking at your HubSpot lead funnel dashboard, I see everyone does a great job moving leads from 'New' to 'Qualified'. However, in the 'Qualified' to 'Engaged' stage, the conversion rate is only 15%. What can I do to improve this?",
+    "source_url": "https://www.youtube.com/watch?v=RMq3VP-zqt8",
+    "data": "Funnel stages and a reported conversion rate",
+    "analysis": "The 15% figure is embedded in the text. Validate cohort, stage definitions and elapsed follow-up time before calling the transition a bottleneck. The prompt contains no dashboard export or comparison period.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:generate-static-ads-for-meta-ad-account",
+    "title": "Generate Static Ads for Meta Ad Account",
+    "locators": [
+      "elements_index/elements/12025",
+      "prompts/prompts/732"
+    ],
+    "prompt_text": "Generate static ads using Higgsfield and then use the images to create a converting campaign inside my meta ad account.",
+    "source_url": "https://www.youtube.com/watch?v=RxSzwa7VxhU",
+    "data": "Image-generation brief, product and ad account",
+    "analysis": "Creative generation and campaign creation are distinct operations. A generated image or saved campaign does not establish conversion. The brief supplies no budget, activation state, tracking event or measured outcome.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:website-content-generation-from-reviews",
+    "title": "Website Content Generation from Reviews",
+    "locators": [
+      "elements_index/elements/12026",
+      "prompts/prompts/733"
+    ],
+    "prompt_text": "Give me a prompt I can paste into LandingSite.ai to build a mad-way, luxurious, high-converting website for a business called\n[COMPANY NAME],\nwho currently has no website. Use these reviews to shape the voice, credibility, and selling points.\n[PASTE REVIEWS HERE]\nMake the final site feel expensive, modern, cinematic, and instantly trust-building so visitors want to buy or book immediately!",
+    "source_url": "https://www.youtube.com/watch?v=T_3NajnRIZg",
+    "data": "Company and review placeholders",
+    "analysis": "This reusable version shares the marine-site prompt structure but neither identifies a company nor supplies reviews. Link the template and example while retaining their different inputs.",
+    "related_ids": [
+      "prompt:website-brief-generation-for-landingsite-ai"
+    ],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:ikea-bag-sky-view",
+    "title": "IKEA Bag Sky View",
+    "locators": [
+      "elements_index/elements/12027",
+      "prompts/prompts/734"
+    ],
+    "prompt_text": "Give me a 16:9 image of the sky, looking out of a blue IKEA shopping bag. I want to see the inside of the bag on the edges of the bag above and below, but not a full bag so I have a clear view of the sky. I have included a picture of an IKEA bag for reference.",
+    "source_url": "https://www.youtube.com/watch?v=UljddF3ip64",
+    "data": "Blue shopping bag, sky and reference image",
+    "analysis": "The request fixes a 16:9 frame and uses the bag edges to frame a sky view. Check whether the opening remains visually dominant rather than showing the entire bag.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:tweak-ikea-bag-handles-and-sky",
+    "title": "Tweak IKEA Bag Handles and Sky",
+    "locators": [
+      "elements_index/elements/12029",
+      "prompts/prompts/736"
+    ],
+    "prompt_text": "Let's make the handle on the bottom look more like the one on the top. Add a hint of a handle to the bottom side (where it shows the logo 3 times)",
+    "source_url": "https://www.youtube.com/watch?v=UljddF3ip64",
+    "data": "Prior image, upper and lower handles",
+    "analysis": "The explicit change concerns lower-handle geometry and repeated logo visibility. The catalog title also mentions sky, but the wording supplies no sky edit.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:saturate-colors",
+    "title": "Saturate Colors",
+    "locators": [
+      "elements_index/elements/12031",
+      "prompts/prompts/738"
+    ],
+    "prompt_text": "Make the colors more saturated",
+    "source_url": "https://www.youtube.com/watch?v=UljddF3ip64",
+    "data": "Existing image and color adjustment",
+    "analysis": "This is a relative edit. Compare the same regions before and after and check for clipped colors. It provides no direction to reposition the subject or change exposure.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  },
+  {
+    "id": "prompt:monday-swimwear-meta-ads-funnel-analysis",
+    "title": "Monday Swimwear Meta Ads Funnel Analysis",
+    "locators": [
+      "elements_index/elements/12032",
+      "prompts/prompts/739"
+    ],
+    "prompt_text": "Give me a full in-depth analysis on Monday Swimwear's meta ads funnel/customer journey so that I can replicate it, and give me a visual to better understand it.",
+    "source_url": "https://www.youtube.com/watch?v=Ujj60ShLBUw",
+    "data": "Public advertisements and customer journey",
+    "analysis": "Public ads and linked landing pages can establish visible touchpoints. Targeting, private retargeting rules and conversion rates require other evidence. Label inferred steps on the requested visual.",
+    "related_ids": [],
+    "os": "Host unspecified in prompt.",
+    "malware_check": "Static review of frozen prompt text only."
+  }
+]

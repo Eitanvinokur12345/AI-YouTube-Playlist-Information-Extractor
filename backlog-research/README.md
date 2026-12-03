@@ -189,3 +189,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 041
 
 2088 of 42280 frozen IDs reconciled; 40192 open. Reviewed 45 prompt texts and 6 frozen publisher-linked records. Two incomplete templates remain open; no parent videos credited. Queued nine later publisher-index entries and three pending video paths separately. Static publisher checks cover the pinned README files only.
+
+### Checkpoint after batch 042
+
+2131 of 42280 frozen IDs reconciled; 40149 open. Reviewed 41 prompt IDs including one cross-video duplicate linked to batch 036, and two records for the same advertising plugin. The original publisher manifest identifies the supported plugin installation; the catalog MCP setup remains unverified. Two truncated records remain open. No video or install credited. Starting main matched batch 041.

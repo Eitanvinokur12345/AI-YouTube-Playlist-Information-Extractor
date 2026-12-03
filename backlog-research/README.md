@@ -217,3 +217,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 048
 
 2357 of 42280 frozen IDs reconciled; 39923 open. Reviewed 14 author abstracts, matching web feed and monthly digest occurrences by arXiv ID. Recovered the Muon abstract through the HTML paper. 52 other primary sources remain open after alternate lookup. No experiments reproduced, software downloaded or scans performed. Starting main matched batch 047; no intervening additions.
+
+### Checkpoint after batch 049
+
+2392 of 42280 frozen IDs reconciled; 39888 open. Reviewed 18 design publisher READMEs, linking 17 previously open repository IDs to those findings. Recovered RetroUI through its renamed repository. Two IDs for one inaccessible portfolio remain open. Static checks cover only the listed text files. Subsequent changes include 301 added element-index IDs and 84 added social URLs. The 39 changed pending video records supplied no transcript flagged as such and received no credit.

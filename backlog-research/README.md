@@ -185,3 +185,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 040
 
 2037 of 42280 frozen IDs reconciled; 40243 open. Reviewed 38 prompt texts and four catalog identifiers for a single publisher artifact, Humanizer. Pinned and hashed the upstream skill manifest. Three incomplete records remain open. No video or software execution credited. Starting main matched batch 039.
+
+### Checkpoint after batch 041
+
+2088 of 42280 frozen IDs reconciled; 40192 open. Reviewed 45 prompt texts and 6 frozen publisher-linked records. Two incomplete templates remain open; no parent videos credited. Queued nine later publisher-index entries and three pending video paths separately. Static publisher checks cover the pinned README files only.

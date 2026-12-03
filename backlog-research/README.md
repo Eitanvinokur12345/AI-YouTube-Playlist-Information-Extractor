@@ -173,3 +173,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 037
 
 1943 of 42280 frozen IDs reconciled; 40337 open. Reviewed 33 prompt texts and five catalog/repository records across three publisher originals. Recorded text-only security checks on pinned README blobs. All 15 parent video IDs remain open: the frozen transcript fields contain title or description fallbacks. Three example prompts point to a legal-services video whose description does not corroborate them. The oMLX Apex variant remains unresolved. No subsequent source changes at run start.
+
+### Checkpoint after batch 038
+
+1966 of 42280 frozen IDs reconciled; 40314 open. Reviewed 23 new IDs across 17 distinct publisher repositories. Pinned all 17 README blobs and statically checked 14 additional build or dependency files. The app-store attribution to A2A and other unverified catalog artifacts remain open. Recovered the Reactive Resume publisher redirect. No parent video credited. Starting main matched batch 037.

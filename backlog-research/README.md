@@ -213,3 +213,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 047
 
 2343 of 42280 frozen IDs reconciled; 39937 open. Reviewed five frozen video transcripts and 44 prompt records. The graph demo identifies Flask only as the sample repository. Five incomplete or paraphrased prompts remain open. Starting main matched batch 046; no subsequent additions in that interval. All evidence paths for this batch resolve at the frozen revision.
+
+### Checkpoint after batch 048
+
+2357 of 42280 frozen IDs reconciled; 39923 open. Reviewed 14 author abstracts, matching web feed and monthly digest occurrences by arXiv ID. Recovered the Muon abstract through the HTML paper. 52 other primary sources remain open after alternate lookup. No experiments reproduced, software downloaded or scans performed. Starting main matched batch 047; no intervening additions.

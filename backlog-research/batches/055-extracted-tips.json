@@ -1,0 +1,565 @@
+[
+  {
+    "id": "tip:c6a0749317a223ca3641690516d793d8970dfda412a42e4ab472401b9e9a1b00",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/0",
+      "extracted_text": "The harness (Cursor, Claude Code, Codex) matters as much as the model - a cheaper model in a better harness can win."
+    },
+    "analysis": "Separate the editor and tool harness from the model in a two-by-two trial. Hold the repository snapshot, permissions and acceptance tests constant to identify which component explains a gain."
+  },
+  {
+    "id": "tip:8cbe75d2c5be92e95921aac3a688f7d20bef21dfb5a6facb72b8450338873e8e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/2",
+      "extracted_text": "Raw model size is no longer the ultimate metric for software engineering automation — benchmark open-weight alternatives against premium models"
+    },
+    "analysis": "Parameter count alone cannot select a coding model. Score patches on hidden cases from the target repository and record the hardware budget before comparing hosted and open-weight runs."
+  },
+  {
+    "id": "tip:e9a7f2b821b31e04df693c4ea25138b30f6f5dad99d0f415f0bda8c09f52e663",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/3"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/3",
+      "extracted_text": "Measure token consumption and wall-clock time alongside code quality when evaluating LLMs for production development workflows"
+    },
+    "analysis": "Report cost and elapsed time per accepted change. Include retries and review time so fast but repeatedly rejected patches cannot win on token count alone."
+  },
+  {
+    "id": "tip:246ad10c672660b955a893d6d178d1508fa1ca175d0520df9f6c5e9f450f5934",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/4"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/4",
+      "extracted_text": "For large refactors, assign separate sub-agents to individual modules and use a supervisor agent to merge and verify consistency."
+    },
+    "analysis": "Split refactors at stable interfaces, write the shared contract first, then test the merged modules together. Isolated green tests can miss disagreements about a type or call order."
+  },
+  {
+    "id": "tip:2ca470f0a28a4a608c6802e8244235aab15c727a7d0ac04deaa9db0ba62f753c",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/6"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/6",
+      "extracted_text": "For single-prompt full app generation, prioritize models with strong context maintenance over raw speed"
+    },
+    "analysis": "A long context window matters only if earlier requirements survive later edits. Put an early constraint in a held-out end-to-end check and measure whether a generated app preserves it."
+  },
+  {
+    "id": "tip:47616857dd58062067b8d996e6a3ba709f68146127b35542614881761ed432a9",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/7"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/7",
+      "extracted_text": "Longer generation time from reasoning models often means less debugging work afterward"
+    },
+    "analysis": "Long generation time could also reflect queuing. Measure time through first passing patch plus subsequent repair effort before interpreting slower responses as better reasoning."
+  },
+  {
+    "id": "tip:797679fdde466cdd0d474d297d6a8959958ef9a375b8adae4ecbdedb7ae7082d",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/8"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/8",
+      "extracted_text": "Apply the 70/30 rule to AI/ML learning: spend 70% of your time building real projects and only 30% on theory and tutorials."
+    },
+    "analysis": "Treat 70/30 as a proposed study schedule. Track which project blockers recur and allocate theory sessions to those topics before committing to a fixed ratio."
+  },
+  {
+    "id": "tip:3c1114b6eb0b11052290fc5dcbc218a0b95ddb0675f8675f6c1196ca545086a4",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/9"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/9",
+      "extracted_text": "Separate planning and execution roles across model tiers to balance quality and cost."
+    },
+    "analysis": "A cheaper executor can repeatedly misread an expensive plan. Put acceptance examples in the handoff and compare total cost through verification with a single-model baseline."
+  },
+  {
+    "id": "tip:90c5dc958cda9285d244e2bc68e5c76ee5ec850ebd6d866bb9895466259e3aa0",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/15"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/15",
+      "extracted_text": "In the AI coding era, code generation is cheap—the bottleneck has shifted to requirements clarity, system architecture, and cross-team communication."
+    },
+    "analysis": "Translate ambiguous requirements into observable examples before generating code. Measure where rework originates in the delivery cycle to test the claimed bottleneck."
+  },
+  {
+    "id": "tip:55c42d42e83790008f55ee01498a97f2a9fa5b8eac7ccb216b268f65c5f87dfa",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/21"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/21",
+      "extracted_text": "Skip mastering every Python concept — identify the small subset you need for your AI project and start building immediately."
+    },
+    "analysis": "Select a first project with a concrete input and output. Learn the Python operations needed to implement and debug that path, then expand when an actual limitation appears."
+  },
+  {
+    "id": "tip:e38ced8435de01bcd6473316904afaad54562eebd0bf9561a6ab517436373326",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/22"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/22",
+      "extracted_text": "Passive learning (tutorials, blog posts) retains only ~20% of material; active learning (writing code, building projects) retains ~75% — build alongside every tutorial"
+    },
+    "analysis": "The percentages have no study or population in the frozen row. Retain the experiment: rebuild the tutorial result from a blank project later and score unaided performance."
+  },
+  {
+    "id": "tip:4801288451754f1b17e3391b7f27840065a9d0e14c5624c791192fbe2802ea75",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/23"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/23",
+      "extracted_text": "Cache LLM API responses for repeated or near-identical queries to cut costs significantly"
+    },
+    "analysis": "Reusing a finished answer requires an application cache keyed by model, instructions, data version and access scope. Near-identical queries can have different answers; test false hits before enabling similarity-based reuse."
+  },
+  {
+    "id": "tip:121b0b31f91b7d147af6bc8b9788731c94070a02a0a54e08d7def6bfd8c6602f",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/24"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/24",
+      "extracted_text": "Implement rate limiting between your app and the LLM provider to avoid throttling at scale"
+    },
+    "analysis": "Allocate a request and token budget per caller. Bound retries and queue length, and measure rejected or delayed work so retry traffic cannot consume the entire budget."
+  },
+  {
+    "id": "tip:dd099a1cbcd2950a7c90fefcb4589892d90451add12947c0a02de82edd47fe50",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/25"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/25",
+      "extracted_text": "Monitor LLM call failures with the same rigor you'd apply to any production service dependency"
+    },
+    "analysis": "Separate provider availability, invalid output and failed downstream actions in metrics. Keep request identifiers and timing while avoiding raw sensitive prompts in routine logs."
+  },
+  {
+    "id": "tip:ab67d11bfd15dc0974d00368bec241eca3348f6d51f66dec3c41c3b0f538e7d4",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/26"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/26",
+      "extracted_text": "A model-routing proxy lets you keep your preferred coding workflow while swapping the underlying LLM for a cheaper or local alternative."
+    },
+    "analysis": "A routing proxy introduces a new recipient for prompts and credentials. Verify tool-call and streaming compatibility and where data is retained before treating providers as interchangeable."
+  },
+  {
+    "id": "tip:12d1d5aa5e6b2685395dad95be27527fef6efc668e35c992e530a36d65515959",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/27"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/27",
+      "extracted_text": "When cost is a constraint, evaluate whether 80-90% model performance is acceptable for your use case before switching away from a paid frontier model."
+    },
+    "analysis": "A percentage of aggregate quality hides expensive failure modes. Set minimum performance per critical task and compare costs including manual corrections."
+  },
+  {
+    "id": "tip:cc7036ca20d2d6643734d6ad2a9490654b0e9549588a817316b9332decaee0bc",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/28"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/28",
+      "extracted_text": "Cache and route LLM calls to avoid re-running identical prompts, and build in evaluations so you can measure whether a change actually improved the system."
+    },
+    "analysis": "Evaluate routing with cache hits and misses reported separately. Otherwise replayed correct answers can conceal a regression on fresh inputs after a model switch."
+  },
+  {
+    "id": "tip:9b4c9bf351b6e089e514db5225cd719f87120ce9effc43558c86f3d834e22b12",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/code/29"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/code/29",
+      "extracted_text": "After an AI agent runs a data-cleaning/transformation step, check the full DataFrame viewer (dtypes, null counts, distributions) rather than just printing head() — broken transformations often run without errors while silently returning wrong values."
+    },
+    "analysis": "Compare pre/post row counts, keys, types and null rates. Then check a known aggregate by group: a plausible-looking preview can hide an accidental many-to-many join."
+  },
+  {
+    "id": "tip:c4f724339b27c1e07e964b873e0be6dfafad05d4d030dc4e72948324cc8f56c6",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/1",
+      "extracted_text": "Use AI for intelligent laziness: delegate the routine, retain the judgment"
+    },
+    "analysis": "Define which judgments remain with the operator before delegating routine drafting. A decision boundary can be tested by including an ambiguous case that should be returned for review."
+  },
+  {
+    "id": "tip:8dade406d27dd00948ff6b75744900afc5e201b08bbf1086c07c42ad0341074d",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/2",
+      "extracted_text": "Challenge AI outputs to build your own reasoning — use it as an intelligent gym"
+    },
+    "analysis": "Ask for the strongest counterexample and try to reproduce it independently. Confidence or argumentative fluency does not resolve a factual disagreement."
+  },
+  {
+    "id": "tip:2bc9964b9b27c2fdca5b0bc1640c588555c113f1b776f06673602a7c7bd714d8",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/3"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/3",
+      "extracted_text": "Ask AI to suggest alternative approaches to your problem — it surfaces solution paths your own expertise blinds you to"
+    },
+    "analysis": "Compare alternatives under the same constraints and include a failure condition for each. Otherwise superficial variations can look like independent solutions."
+  },
+  {
+    "id": "tip:3a0fd47589930ea8ae973d433571ea63dc74c384e38ad593b01742625e5d454b",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/5"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/5",
+      "extracted_text": "Frame research prompts around 'what outperforms the average' rather than 'what is popular' to surface genuine signal."
+    },
+    "analysis": "Define the target outcome, reference population and comparison period first. A search for above-average results can otherwise return selected winners without a denominator."
+  },
+  {
+    "id": "tip:00a6cab7bab83c567f7725107e8a67e3e8e6569ee3059810ad8ead9eb79a2586",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/6"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/6",
+      "extracted_text": "Include deal-breakers explicitly in prompts so the agent filters during search, not after."
+    },
+    "analysis": "Represent deal-breakers as testable filters. Keep missing evidence distinct from a confirmed failure so candidates are neither silently accepted nor wrongly excluded."
+  },
+  {
+    "id": "tip:98e99317992008bd31022eeeeef9ef3d9cb23f201fe71b2f88ff605b43db72a4",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/8"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/8",
+      "extracted_text": "Use the RCCF framework: give AI a Role, Context, Command, and Format for every prompt to get dramatically better outputs"
+    },
+    "analysis": "Use RCCF as a completeness checklist. The command defines the requested operation and format defines the deliverable; a role label alone provides no acceptance test."
+  },
+  {
+    "id": "tip:7abe674456c570e8096b5c433097a0fb5ecd0f4473b639fcbe5f16bd52d3c1f7",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/9"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/9",
+      "extracted_text": "Pull prompting: state your desired outcome and ask AI to question you, letting it drive toward the solution rather than pushing it step by step"
+    },
+    "analysis": "Use a short clarification round where different answers would change the deliverable. Stop when the remaining unknowns can be recorded as reversible assumptions."
+  },
+  {
+    "id": "tip:3593d3a0f7531d562372e46842f27df92d7d8b18cc89672ab42fc050025131e9",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/12"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/12",
+      "extracted_text": "Check for unqualified promotional adjectives (breathtaking, unique, rich) with no evidence — a key AI writing signal"
+    },
+    "analysis": "Flag unsupported adjectives for evidence or deletion during editing. This is a quality check; it cannot attribute authorship."
+  },
+  {
+    "id": "tip:f63e26263e7bc809124bc195364775056b945dc17262cee1fc3ad2b903ca7df1",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/13"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/13",
+      "extracted_text": "Scan URLs in AI-generated content for utm_source=chatgpt.com/claude.ai to detect copy-pasted AI output"
+    },
+    "analysis": "A tracking parameter identifies a tagged link. Links can be copied, edited or stripped independently of the prose, so this indicator cannot establish who wrote a passage."
+  },
+  {
+    "id": "tip:07bd33aec99077be6455a277847cf9803daa7d1f71bda435b5b37e2f9601e93e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/14"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/14",
+      "extracted_text": "Remove negative parallelism ('Not only X but Y') and em-dash overuse to make AI writing sound more human"
+    },
+    "analysis": "Repeated punctuation and parallel clauses can be edited for readability. Removing them supplies no provenance evidence and can alter emphasis."
+  },
+  {
+    "id": "tip:75f2c31b305e21aaabb8fe9cd5c002a2ace9c317b154140a2cb0dd9c467d2edc",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/16"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/16",
+      "extracted_text": "The three-part prompt shape — role + locked format + hard stop — consistently outperforms vague but 'smart' prompts."
+    },
+    "analysis": "Specify the output structure and termination condition independently. Test a case with incomplete evidence so a rigid format does not force invented fields."
+  },
+  {
+    "id": "tip:f2362c2528c2e92051ebafdc4a5d37c9813b17ef2d37784d0dcf951b37c4fac8",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/18"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/18",
+      "extracted_text": "Write system prompts that explicitly constrain model behavior — restrict what it cannot do, not just what it should do"
+    },
+    "analysis": "Pair a prohibition with an allowed fallback for missing evidence. For controls involving tools or data, enforce the restriction in application permissions as well."
+  },
+  {
+    "id": "tip:6e35535516f10fd6e1592e27fee5043c52bebf6d683e8f4831da25cc85c7d78c",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/19"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/19",
+      "extracted_text": "Use function calling / tool use to get structured data from models instead of parsing freeform text"
+    },
+    "analysis": "Choose function calling when the application needs a tool invocation; validate arguments and authorization before dispatch. For a typed answer alone a response schema can avoid an unnecessary action boundary.",
+    "publisher_evidence": "https://developers.openai.com/api/docs/guides/structured-outputs"
+  },
+  {
+    "id": "tip:f976d18c49bdda431c84a06515e2e4eede3c239d2990adf570845e009efb801a",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/20"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/20",
+      "extracted_text": "Apply JSON mode or structured outputs for predictable, parsable API responses in production"
+    },
+    "analysis": "JSON syntax alone leaves field names and types unconstrained. Enforce a supported strict schema, handle incomplete output, and separately check that the field values agree with the source.",
+    "publisher_evidence": "https://developers.openai.com/api/docs/guides/structured-outputs"
+  },
+  {
+    "id": "tip:649c65b85d90a0cd3e1a9fe6d738d050ecccfc1ced84e15230c5a572cbc76eb6",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/21"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/21",
+      "extracted_text": "With excellent system prompts and context, the choice of AI model matters less than prompt quality — optimize prompts before switching models"
+    },
+    "analysis": "Compare prompts on one fixed model first, then repeat across models using the same examples. This isolates instruction improvements from differences in model capability."
+  },
+  {
+    "id": "tip:293f507665b215208578209b3d4232fe68fbad6f91552bca5c88433e1f3db2ac",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/24"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/24",
+      "extracted_text": "Build a practical mental model of how LLMs work (tokens, context windows, message roles like system/user/assistant) so you can reason about why a model behaves a certain way, instead of randomly pasting prompt variations until something works."
+    },
+    "analysis": "When diagnosing a failed instruction, inspect the actual message role, included history and truncation before trying wording variants. Record which change restored the behavior."
+  },
+  {
+    "id": "tip:9445c683ea1bb83e91903e7701e3326a1d9e6d40dfecff9d9a796784bdc48a2e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/25"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/25",
+      "extracted_text": "Use single-word/short prompt-mode prefixes (OODA, L99, TLDR, ELI5/ELI10, Socratic, Red Team, Feynman, Chain, TL;DR) to shift an LLM's output style toward expert analysis or a specific format — works across most LLMs without lengthy instructions."
+    },
+    "analysis": "Expand an unfamiliar prefix into the intended behavior and compare results. Short labels save typing but ambiguous labels make output hard to reproduce across models."
+  },
+  {
+    "id": "tip:61805f41b64357d80d60e3fcef82bf5ead4ca26b98d666718e358e22cb550305",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/26"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/26",
+      "extracted_text": "Build a persistent master prompt/profile (your role, goals, background, communication style) — for a key life role or per-project — and load it automatically into every new chat for dramatically better, consistent output."
+    },
+    "analysis": "Separate enduring preferences from project-specific facts and date the latter. Limit which profile fields are shared with each service so stale or sensitive context is not loaded everywhere."
+  },
+  {
+    "id": "tip:859021ce8ceed0bf80c4cc9a19ab801eb7ba727ec5d5cc4e1bf0084f99c74ace",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/27"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/27",
+      "extracted_text": "Ask the model to both defend AND attack your plan/position in separate prompts to counter its sycophancy bias (per Stanford-backed research) instead of accepting its first agreeable answer."
+    },
+    "analysis": "Generate opposing arguments independently and list evidence that would distinguish them. Agreement between two passes of one model is weak corroboration; the row gives no specific study citation."
+  },
+  {
+    "id": "tip:dd53908f0132e47323095aefbeddb7700252f7ed5c1edca305d7631efea2e679",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/28"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/28",
+      "extracted_text": "Use the MAPS framework (Mission, Ask, Parameters, Shape) for every prompt, starting with your desired outcome (Mission) rather than just the task, to correctly frame the AI's reasoning."
+    },
+    "analysis": "Use Mission to state success, Ask to specify work, Parameters to constrain it and Shape to define the output. Check the result against a concrete example before adopting the template."
+  },
+  {
+    "id": "tip:400edc4dcfe634123a90695f895f724964d820834402dca3448942dade0c221e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/29"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/29",
+      "extracted_text": "AI predicts the next token rather than retrieving facts, and hallucinations sound just as confident as correct answers — always verify AI output against authoritative sources."
+    },
+    "analysis": "Verify checkable claims individually against an attributable original. Preserve its location and scope so a later reader can detect when an accurate quotation supports a narrower claim."
+  },
+  {
+    "id": "tip:24a4b2f0408bf8e916d7b270d132168b0a44b23cb320251d501b1de6b097059b",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/prompt engineering/30"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/prompt engineering/30",
+      "extracted_text": "Evaluate prompt/model changes against real-world examples before deploying (e.g. with Braintrust) — a single successful run does not prove a prompt is reliable."
+    },
+    "analysis": "Build a held-out set with routine, edge and failure cases; score versions against the same rubric. Keep recurring production failures as regression examples without exposing private inputs.",
+    "publisher_evidence": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+  }
+]

@@ -241,3 +241,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 054
 
 2535 of 42280 frozen IDs reconciled; 39745 open. Reviewed 14 publisher repositories, ten tool records and 2 additional historical repository IDs. Verified the CrewAI Tools successor manifest and Dagster skill file, and recorded the Langfuse MCP replacement. The historical W&B client source remains open. Recorded subsequent file changes separately. No software executed or video credited.
+
+### Checkpoint after batch 055
+
+2575 of 42280 frozen IDs reconciled; 39705 open. Reviewed 40 previously untouched extracted tips on software development and prompting. Each row preserves the frozen text, locator and interpretation. Unsupported numeric learning claims and authorship heuristics are identified. The OpenAI publisher guides corroborate the schema and evaluation distinctions cited in individual records. Text-only analysis: no upstream software, installation, executable scan, video or prompt original credited. These general records specify no required OS. No intervening intake since batch 054.

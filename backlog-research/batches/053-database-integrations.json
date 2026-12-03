@@ -1,0 +1,568 @@
+[
+  {
+    "id": "repo:chroma-core/chroma",
+    "locators": [
+      "tools/tools/472/github",
+      "tools/tools/472/source_url",
+      "tools/tools/954/github"
+    ],
+    "source": "https://github.com/chroma-core/chroma/blob/de23e66316caa9edbc571427c9d9e617a8abf458/README.md",
+    "excerpt": "get_or_create_collection",
+    "analysis": "Chroma’s example assigns IDs and documents at insertion and supports both direct ID lookup and similarity queries. An extractor can use the first for reproducible evidence retrieval and the second for candidate discovery; similarity alone does not establish duplicate identity.",
+    "runtime": "Python client or hosted service",
+    "data": "IDs, documents, metadata and embeddings",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:chroma-core/chroma-mcp",
+    "locators": [
+      "connectors/connectors/756/url",
+      "connectors/connectors/756/github"
+    ],
+    "source": "https://github.com/chroma-core/chroma-mcp/blob/98ff67589bdcc31b730a5415ff9529433f949077/README.md",
+    "excerpt": "metadata filtering",
+    "analysis": "The MCP layer lets an agent create collections and retrieve documents using vector, text and metadata criteria. Collection creation and a query have different effects even when exposed by one server.",
+    "runtime": "Python MCP server",
+    "data": "Collection definitions, documents and query criteria",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:clickhouse/clickhouse",
+    "locators": [
+      "tools/tools/3246/github"
+    ],
+    "source": "https://github.com/clickhouse/clickhouse/blob/2fdd0803b1a5dfe72c402dc7e8d97fd2255ceb60/README.md",
+    "excerpt": "column-oriented",
+    "analysis": "A column-oriented store fits aggregation across many extraction records. A count of rows processed becomes a count of analyzed sources only after deduplication and filtering by evidence status.",
+    "runtime": "Database service",
+    "data": "Columnar tables and analytical SQL results",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      },
+      {
+        "path": "CMakeLists.txt",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:clickhouse/mcp-clickhouse",
+    "locators": [
+      "connectors/connectors/760/url",
+      "connectors/connectors/760/github"
+    ],
+    "source": "https://github.com/clickhouse/mcp-clickhouse/blob/f9539e82e9bcc4db1e79abf1a9dc78760ca7dc6e/README.md",
+    "excerpt": "settings and grants enforce access",
+    "analysis": "The MCP tool advertises read-only operation by default, with configurable write access. The publisher explicitly separates client-visible hints from database enforcement. Large integers have special JSON representation, relevant when preserving exact identifiers.",
+    "runtime": "Python MCP service",
+    "data": "Database grants, schema metadata, query parameters and results",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      },
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:elastic/elasticsearch",
+    "locators": [
+      "skills/skills/1174/github",
+      "skills/skills/2379/github"
+    ],
+    "source": "https://github.com/elastic/elasticsearch/blob/080e0a99e3e59e1f06ff33e2100e3c38180393a0/README.asciidoc",
+    "excerpt": "distributed search and analytics engine",
+    "analysis": "The engine supports both lexical and vector retrieval. Store original IDs and source locations alongside searchable representations so changing a ranking method does not break evidence links.",
+    "runtime": "Distributed service",
+    "data": "Indexed documents, vectors and search results",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.asciidoc",
+        "indicators": [
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:meilisearch/meilisearch-mcp",
+    "locators": [
+      "connectors/connectors/854/url",
+      "connectors/connectors/854/github"
+    ],
+    "source": "https://github.com/meilisearch/meilisearch-mcp/blob/40194cbbbd1b57f472ca659e70b496d90ad417dc/README.md",
+    "excerpt": "native Meilisearch MCP server",
+    "analysis": "The maintainer marks the Python stdio wrapper deprecated and documents a built-in HTTP /mcp route starting with Meilisearch 1.54. Version and transport determine which integration applies.",
+    "runtime": "Legacy Python process or supported Meilisearch instance",
+    "data": "Index contents, search queries and instance access",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:milvus-io/milvus",
+    "locators": [
+      "tools/tools/538/github",
+      "tools/tools/538/source_url",
+      "pipeline_scout/processes/4/finds/6",
+      "pipeline_scout/processes/8/finds/1"
+    ],
+    "source": "https://github.com/milvus-io/milvus/blob/daa4c18b1e5a805c160bbbdcd79afd8eeb7f2d85/README.md",
+    "excerpt": "local file name",
+    "analysis": "The quickstart separates the Python SDK, a remote instance and file-backed Milvus Lite. The sample vector dimension is a schema choice; embeddings from a different model may not fit even when the client is compatible.",
+    "runtime": "Python client; local Lite or database service",
+    "data": "Embedding vectors, collection schema and persistent database file",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:mongodb/mongo",
+    "locators": [
+      "tools/tools/3667/github"
+    ],
+    "source": "https://github.com/mongodb/mongo/blob/f3eaef68f5565411ad7c3313bb5fb6bbb32c7cea/README.md",
+    "excerpt": "Sharding router",
+    "analysis": "The README separates the database server, routing process and interactive shell. Installing the shell alone does not create a persistent database or an MCP endpoint.",
+    "runtime": "Native server and client; container option",
+    "data": "Documents, queries and database files",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:postgres/postgres",
+    "locators": [
+      "tools/tools/1120/github"
+    ],
+    "source": "https://github.com/postgres/postgres/blob/dd4b3eb20346bcffb7d44a3a935b6e6e252663b6/README.md",
+    "excerpt": "foreign keys",
+    "analysis": "Transactions and foreign keys can enforce one frozen ID with multiple source occurrences. A successful database transaction confirms a write, while substantive source analysis still needs its own evidence fields.",
+    "runtime": "Database server with C bindings",
+    "data": "Relational records, constraints and SQL transactions",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:qdrant/mcp-server-qdrant",
+    "locators": [
+      "connectors/connectors/890/url",
+      "connectors/connectors/890/github"
+    ],
+    "source": "https://github.com/qdrant/mcp-server-qdrant/blob/f161fe03b3f577dfae09d999039d57f76e6ff216/README.md",
+    "excerpt": "default collection name",
+    "analysis": "This MCP integration exposes memory storage and search. Choosing a default collection removes collection selection from the tool input; it matters when keeping later intake apart from an immutable corpus.",
+    "runtime": "Python MCP service",
+    "data": "Memory text, queries, collection and vectors",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:qdrant/qdrant",
+    "locators": [
+      "tools/tools/556/github"
+    ],
+    "source": "https://github.com/qdrant/qdrant/blob/0e7061a7ad2e0660ca7507ad154eb2e95e6f51c6/README.md",
+    "excerpt": "additional payload",
+    "analysis": "Qdrant stores payloads alongside vectors. Keeping a source ID and revision in the payload makes a similarity hit traceable even if its embedding is later replaced.",
+    "runtime": "Vector database service",
+    "data": "Vector points and metadata payloads",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:redis/mcp-redis-cloud",
+    "locators": [
+      "connectors/connectors/621/url",
+      "connectors/connectors/621/github"
+    ],
+    "source": "https://github.com/redis/mcp-redis-cloud/blob/015aaa6bfeec87198a08eaae00352348d4db4b72/README.md",
+    "excerpt": "delete_essential_subscription",
+    "analysis": "This server manages Redis Cloud account resources, including subscription deletion. Its account-management scope is different from reading keys in an application database. No cloud account or subscription was touched.",
+    "runtime": "MCP client and Redis Cloud API",
+    "data": "Account credentials, subscriptions and asynchronous tasks",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:supabase/cli",
+    "locators": [
+      "tools/tools/1882/github",
+      "tools/tools/3463/github"
+    ],
+    "source": "https://github.com/supabase/cli/blob/8329f4382a4cdfcbd5246600ed5c67fc6b3cb236/README.md",
+    "excerpt": "database migrations",
+    "analysis": "The CLI handles local development, migrations and deployment. Local inspection and remote migrations require different targets; the presence of a CLI command does not establish that an MCP transport exists.",
+    "runtime": "Local CLI and optional hosted project",
+    "data": "Migration files, functions and project configuration",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:supabase/mcp",
+    "locators": [
+      "tools/tools/573/source_url",
+      "connectors/connectors/49/url",
+      "connectors/connectors/49/homepage",
+      "connectors/connectors/49/source_url",
+      "connectors/connectors/49/install_or_source"
+    ],
+    "source": "https://github.com/supabase/mcp/blob/40870e8201ebfe6925559b1ded224e82f101f0b9/README.md",
+    "excerpt": "https://mcp.supabase.com/mcp",
+    "analysis": "The MCP server connects a client to a selected organization and project. The setup uses a hosted endpoint with login, with a separate local option. Project selection sets the scope of table and configuration access.",
+    "runtime": "Hosted MCP service or local stack",
+    "data": "Project metadata, tables, query results and authorization",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:supabase/supabase",
+    "locators": [
+      "social_intake/items/27",
+      "discovered_elements/elements/82",
+      "skills/skills/2246/github",
+      "tools/tools/90/github",
+      "tools/tools/873/github",
+      "tools/tools/1881/github",
+      "tools/tools/3462/github",
+      "connectors/connectors/1131/github",
+      "connectors/connectors/1297/github",
+      "connectors/connectors/1605/github"
+    ],
+    "source": "https://github.com/supabase/supabase/blob/b0254cf15d2bf2d61a63822ab1f0ff6ddc1e1319/README.md",
+    "excerpt": "open source tools",
+    "analysis": "The publisher describes Supabase as an integrated backend platform built from multiple services. The frozen tool description’s characterization as a code-generation assistant is unsupported by that description; keep the platform separate from its CLI and MCP interfaces.",
+    "runtime": "Hosted or self-managed backend",
+    "data": "Database records, service configuration and application data",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "repo:weaviate/weaviate",
+    "locators": [
+      "tools/tools/585/github"
+    ],
+    "source": "https://github.com/weaviate/weaviate/blob/de345a19d866217c4f7c28227e4f3d0729343d11/README.md",
+    "excerpt": "both objects and vectors",
+    "analysis": "Weaviate stores objects and vectors and combines similarity search with filtering and reranking. Preserve object identity through reranking so a changed ordering does not appear to be a new source.",
+    "runtime": "Database service",
+    "data": "Objects, vectors, filters and ranked results",
+    "os": "Compatibility not tested on a host OS.",
+    "static_checks": [
+      {
+        "path": "go.mod",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns in named files only. No binary or dependency scan, installation, connection or execution."
+  },
+  {
+    "id": "tool:supabase",
+    "locators": [
+      "elements_index/elements/7071",
+      "tools/tools/90"
+    ],
+    "same_publisher_analysis": "repo:supabase/supabase",
+    "source": "https://github.com/supabase/supabase/blob/b0254cf15d2bf2d61a63822ab1f0ff6ddc1e1319/README.md"
+  },
+  {
+    "id": "tool:chroma",
+    "locators": [
+      "elements_index/elements/7453",
+      "tools/tools/472"
+    ],
+    "same_publisher_analysis": "repo:chroma-core/chroma",
+    "source": "https://github.com/chroma-core/chroma/blob/de23e66316caa9edbc571427c9d9e617a8abf458/README.md"
+  },
+  {
+    "id": "tool:milvus",
+    "locators": [
+      "elements_index/elements/7519",
+      "tools/tools/538"
+    ],
+    "same_publisher_analysis": "repo:milvus-io/milvus",
+    "source": "https://github.com/milvus-io/milvus/blob/daa4c18b1e5a805c160bbbdcd79afd8eeb7f2d85/README.md"
+  },
+  {
+    "id": "tool:qdrant",
+    "locators": [
+      "elements_index/elements/7537",
+      "tools/tools/556"
+    ],
+    "same_publisher_analysis": "repo:qdrant/qdrant",
+    "source": "https://github.com/qdrant/qdrant/blob/0e7061a7ad2e0660ca7507ad154eb2e95e6f51c6/README.md"
+  },
+  {
+    "id": "tool:supabase-mcp",
+    "locators": [
+      "elements_index/elements/7554",
+      "tools/tools/573"
+    ],
+    "same_publisher_analysis": "repo:supabase/mcp",
+    "source": "https://github.com/supabase/mcp/blob/40870e8201ebfe6925559b1ded224e82f101f0b9/README.md"
+  },
+  {
+    "id": "tool:weaviate",
+    "locators": [
+      "elements_index/elements/7566",
+      "tools/tools/585"
+    ],
+    "same_publisher_analysis": "repo:weaviate/weaviate",
+    "source": "https://github.com/weaviate/weaviate/blob/de345a19d866217c4f7c28227e4f3d0729343d11/README.md"
+  },
+  {
+    "id": "tool:supabase-cli",
+    "locators": [
+      "elements_index/elements/7854",
+      "tools/tools/873"
+    ],
+    "same_publisher_analysis": "repo:supabase/cli",
+    "source": "https://github.com/supabase/cli/blob/8329f4382a4cdfcbd5246600ed5c67fc6b3cb236/README.md",
+    "analysis": "Frozen link points to the platform umbrella; the dedicated CLI repository documents the named command-line functions."
+  },
+  {
+    "id": "tool:postgresql",
+    "locators": [
+      "elements_index/elements/8101",
+      "tools/tools/1120"
+    ],
+    "same_publisher_analysis": "repo:postgres/postgres",
+    "source": "https://github.com/postgres/postgres/blob/dd4b3eb20346bcffb7d44a3a935b6e6e252663b6/README.md"
+  },
+  {
+    "id": "tool:clickhouse",
+    "locators": [
+      "elements_index/elements/10227",
+      "tools/tools/3246"
+    ],
+    "same_publisher_analysis": "repo:clickhouse/clickhouse",
+    "source": "https://github.com/clickhouse/clickhouse/blob/2fdd0803b1a5dfe72c402dc7e8d97fd2255ceb60/README.md"
+  },
+  {
+    "id": "tool:mongodb",
+    "locators": [
+      "elements_index/elements/10648",
+      "tools/tools/3667"
+    ],
+    "same_publisher_analysis": "repo:mongodb/mongo",
+    "source": "https://github.com/mongodb/mongo/blob/f3eaef68f5565411ad7c3313bb5fb6bbb32c7cea/README.md"
+  },
+  {
+    "id": "connector:postgresql",
+    "locators": [
+      "elements_index/elements/13546",
+      "connectors/connectors/301"
+    ],
+    "source": "https://github.com/modelcontextprotocol/servers-archived/blob/9be4674d1ddf8c469e6461a27a337eeb65f76c2e/src/postgres/README.md",
+    "analysis": "The archived reference server uses a read-only transaction and documents @modelcontextprotocol/server-postgres plus a database URL. The unscoped postgres package in the catalog does not match.",
+    "excerpt": "READ ONLY transaction",
+    "runtime": "Node.js MCP server",
+    "data": "Database connection settings, collection or schema metadata and query results",
+    "os": "Untested",
+    "static_checks": [
+      {
+        "path": "src/postgres/README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "README text only; no software run or scanned as a binary."
+  },
+  {
+    "id": "connector:chroma",
+    "locators": [
+      "elements_index/elements/14001",
+      "connectors/connectors/756"
+    ],
+    "same_publisher_analysis": "repo:chroma-core/chroma-mcp",
+    "source": "https://github.com/chroma-core/chroma-mcp/blob/98ff67589bdcc31b730a5415ff9529433f949077/README.md",
+    "analysis": "Publisher documents uvx. The frozen command invokes an npm package with npx; package identity is unverified by that command."
+  },
+  {
+    "id": "connector:clickhouse",
+    "locators": [
+      "elements_index/elements/14005",
+      "connectors/connectors/760"
+    ],
+    "same_publisher_analysis": "repo:clickhouse/mcp-clickhouse",
+    "source": "https://github.com/clickhouse/mcp-clickhouse/blob/f9539e82e9bcc4db1e79abf1a9dc78760ca7dc6e/README.md",
+    "analysis": "Publisher uses a Python distribution. The catalog’s npx command does not identify that distribution."
+  },
+  {
+    "id": "connector:milvus",
+    "locators": [
+      "elements_index/elements/14103",
+      "connectors/connectors/858"
+    ],
+    "source": "https://github.com/zilliztech/mcp-server-milvus/blob/6a2bff91fa629c0e62581be46ae7abba78f3a2c1/README.md",
+    "analysis": "Zilliz documents a Python process launched via uv, with tools for collection lookup and text/vector search. The frozen npm command is unsupported by that setup.",
+    "excerpt": "milvus_vector_search",
+    "runtime": "Python/uv",
+    "data": "Database connection settings, collection or schema metadata and query results",
+    "os": "Untested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "README text only; no software run or scanned as a binary."
+  },
+  {
+    "id": "connector:qdrant",
+    "locators": [
+      "elements_index/elements/14135",
+      "connectors/connectors/890"
+    ],
+    "same_publisher_analysis": "repo:qdrant/mcp-server-qdrant",
+    "source": "https://github.com/qdrant/mcp-server-qdrant/blob/f161fe03b3f577dfae09d999039d57f76e6ff216/README.md",
+    "analysis": "Publisher documents uvx for its Python server. The frozen npx setup is not verified by the source."
+  },
+  {
+    "id": "connector:supabase",
+    "locators": [
+      "elements_index/elements/14158",
+      "connectors/connectors/913"
+    ],
+    "same_publisher_analysis": "repo:supabase/mcp",
+    "source": "https://github.com/supabase/mcp/blob/40870e8201ebfe6925559b1ded224e82f101f0b9/README.md",
+    "analysis": "The frozen community repository redirects to supabase/mcp. The publisher documents a hosted URL with login. The frozen unscoped npx command does not establish a working connection."
+  },
+  {
+    "id": "connector:mongodb",
+    "locators": [
+      "elements_index/elements/14333",
+      "connectors/connectors/1088"
+    ],
+    "source": "https://github.com/kiliczsh/mcp-mongo-server/blob/30f80b5034656eb90c5b4d649282780439317862/README.md",
+    "analysis": "The named repository is a third-party server with schema inference, aggregation and optional writes. Its documented package is mcp-mongo-server, whereas the catalog transposes the words in the package name. Read-only operation is a configuration choice.",
+    "excerpt": "mcp-mongo-server",
+    "runtime": "Node.js MCP server",
+    "data": "Database connection settings, collection or schema metadata and query results",
+    "os": "Untested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "README text only; no software run or scanned as a binary."
+  },
+  {
+    "id": "connector:supabase-cli",
+    "locators": [
+      "elements_index/elements/14376",
+      "connectors/connectors/1131"
+    ],
+    "same_publisher_analysis": "repo:supabase/mcp",
+    "source": "https://github.com/supabase/mcp/blob/40870e8201ebfe6925559b1ded224e82f101f0b9/README.md",
+    "analysis": "Catalog setup invokes the general Supabase CLI. The documented MCP transport uses the hosted or local MCP endpoint. These are separate interfaces; the CLI setup in this row is unsupported."
+  }
+]

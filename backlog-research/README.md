@@ -201,3 +201,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 044
 
 2205 of 42280 frozen IDs reconciled; 40075 open. Reviewed 33 prompt records and five software records across two publisher repositories. Linked duplicate globe wording and recovered the full Tiltit text from the prompt catalog. One truncated robot brief remains open. Recorded 144 distinct new feed URLs across four views and a changed channel suggestion separately. No parent videos or runtime outcomes credited.
+
+### Checkpoint after batch 045
+
+2253 of 42280 frozen IDs reconciled; 40027 open. Reviewed 46 prompt records and two Blotato records. Confirmed the publisher endpoint and alternative authentication modes. Two label-only records remain open. Captured three added and 68 removed URLs in later social intake separately; no parent video or publication credited.

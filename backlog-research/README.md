@@ -181,3 +181,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 039
 
 1995 of 42280 frozen IDs reconciled; 40285 open. Reviewed 29 previously untouched prompt records. Compared five storytelling and CRM records with two already credited video transcripts; no duplicate video credit. Three incomplete prompts remain open. Queued changes between batch 038 and the starting main revision separately, including 19 added catalog keys and 18 processed-source updates containing title or description fallbacks.
+
+### Checkpoint after batch 040
+
+2037 of 42280 frozen IDs reconciled; 40243 open. Reviewed 38 prompt texts and four catalog identifiers for a single publisher artifact, Humanizer. Pinned and hashed the upstream skill manifest. Three incomplete records remain open. No video or software execution credited. Starting main matched batch 039.

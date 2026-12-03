@@ -225,3 +225,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 050
 
 2422 of 42280 frozen IDs reconciled; 39858 open. Reviewed 12 publisher repositories, linked eight tool records, and analyzed ten prompt records. Verified FastAPI and Uvicorn repository redirects and the retirement of the Logfire STDIO MCP server. The conflicting Pydantic AI catalog record, an unavailable repository, and six truncated prompts remain open. Text inspection only. Starting main matched batch 049; no intervening intake.
+
+### Checkpoint after batch 051
+
+2451 of 42280 frozen IDs reconciled; 39829 open. Reviewed 17 publisher repositories and the official Vercel MCP setup guide, linking 11 related tool IDs. The frozen Vercel connector command invokes the deployment CLI; the publisher documents a remote MCP endpoint. Recorded intervening catalog and screen URL changes separately. Of 57 changed video files, 51 held descriptions and six title-only entries; none counted as video analysis. Static checks cover named text files only.

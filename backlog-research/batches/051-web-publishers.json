@@ -1,0 +1,506 @@
+[
+  {
+    "id": "repo:denoland/deno",
+    "locators": [
+      "tools/tools/2269/github"
+    ],
+    "source": "https://github.com/denoland/deno/blob/61c773e775612c5418c8f42cf1d6b4e8e05d4bbb/README.md",
+    "excerpt": "WebAssembly runtime",
+    "analysis": "Deno runs JS, TS and WebAssembly. Its permission model makes the permissions granted to a script part of the integration record; a runtime installation alone says little about which files or services a particular script may reach.",
+    "runtime": "Local runtime",
+    "data": "Scripts, modules and explicitly permitted resources",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:eslint/eslint",
+    "locators": [
+      "tools/tools/4035/github"
+    ],
+    "source": "https://github.com/eslint/eslint/blob/cff5495fe9b9086ade5b2bf75562cd473a8734df/README.md",
+    "excerpt": "uses an AST",
+    "analysis": "ESLint evaluates syntax trees using configurable rules. A result depends on the parser, rule set and plugins in the project. Lint success cannot certify the behavior of a deployed program.",
+    "runtime": "JavaScript development environment",
+    "data": "Source files, lint configuration and plugins",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:facebook/react",
+    "locators": [
+      "skills/skills/607/homepage",
+      "skills/skills/607/github",
+      "skills/skills/1388/github",
+      "skills/skills/1811/github",
+      "skills/skills/2129/github",
+      "tools/tools/1128/github",
+      "tools/tools/2753/github"
+    ],
+    "source": "https://github.com/react/react/blob/f0e50bd4d29b3f89c3d6df0493e89282116f2db1/README.md",
+    "excerpt": "Declarative",
+    "analysis": "The historical facebook/react address redirects to the react organization. Components express views as a function of application state; rendering a working component is separate from persisting its state or deploying the application.",
+    "runtime": "Renderer-dependent, including browser and native",
+    "data": "Component props, state and UI events",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"postinstall\":"
+        ]
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:nodejs/node",
+    "locators": [
+      "skills/skills/2242/github",
+      "tools/tools/1088/github"
+    ],
+    "source": "https://github.com/nodejs/node/blob/fdd741c7978ef9bd569504080f60c26973daa764/README.md",
+    "excerpt": "cross-platform JavaScript runtime",
+    "analysis": "Node runs application JavaScript outside the browser. It supplies execution and I/O primitives; application access to data still depends on the process environment and credentials.",
+    "runtime": "Cross-platform per publisher",
+    "data": "Application code, environment and process I/O",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:oven-sh/bun",
+    "locators": [
+      "skills/skills/1024/github",
+      "tools/tools/742/github",
+      "tools/tools/2147/github"
+    ],
+    "source": "https://github.com/oven-sh/bun/blob/9b9b4784fb6d9630d89692b66134a3a5f936c826/README.md",
+    "excerpt": "single executable",
+    "analysis": "Bun combines a runtime, package manager and test runner. Installing a dependency, launching a script and executing a test therefore remain distinct operations even though the entry point is the same executable.",
+    "runtime": "Native executable",
+    "data": "Source modules, dependency metadata and test files",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      },
+      {
+        "path": "package.json",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:pmndrs/zustand",
+    "locators": [
+      "tools/tools/4036/github"
+    ],
+    "source": "https://github.com/pmndrs/zustand/blob/e76346b36c1e29e4de747996748fda3b22cda6d9/README.md",
+    "excerpt": "Select your state",
+    "analysis": "Zustand lets components subscribe to selected portions of a shared store. Selectors affect which updates cause a render; persistence and the source of truth for server data must be decided separately.",
+    "runtime": "JavaScript and React",
+    "data": "Store state, actions and selected slices",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:prettier/prettier",
+    "locators": [
+      "tools/tools/4039/github"
+    ],
+    "source": "https://github.com/prettier/prettier/blob/4ee3d36b3fd31532c11f41ce8e75b11dfea1fa2e/README.md",
+    "excerpt": "re-printing",
+    "analysis": "Prettier parses and reprints source using formatting rules. A large formatting diff can leave the intended behavior unchanged; it still requires separate functional checks.",
+    "runtime": "Development tool",
+    "data": "Source files and formatter settings",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:remix-run/react-router",
+    "locators": [
+      "tools/tools/4250/github"
+    ],
+    "source": "https://github.com/remix-run/react-router/blob/570699ee01777de7ebc62f9b138f276a712df47e/README.md",
+    "excerpt": "Framework, Data, Declarative",
+    "analysis": "React Router lists three modes. Choosing a mode changes how much routing and data-loading infrastructure the app adopts, so a generic router mention does not identify the required package set.",
+    "runtime": "React application",
+    "data": "Routes, URL parameters and loader results",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:tailwindlabs/tailwindcss",
+    "locators": [
+      "tools/tools/1182/github"
+    ],
+    "source": "https://github.com/tailwindlabs/tailwindcss/blob/f95406ebb8d9c53d377e0ebb5467c318704c93cf/README.md",
+    "excerpt": "utility-first",
+    "analysis": "Tailwind supplies styling utilities. A class-based layout can reproduce appearance while leaving form submission, validation and business rules to application code.",
+    "runtime": "CSS build pipeline and browser",
+    "data": "Templates, class names and generated CSS",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vercel/ai",
+    "locators": [
+      "skills/skills/6448/github"
+    ],
+    "source": "https://github.com/vercel/ai/blob/e09573d2b8cf418dc03fe5f2a70ee4278ab2a864/packages/ai/README.md",
+    "excerpt": "provider-agnostic",
+    "analysis": "The AI SDK unifies model-provider calls in TypeScript. A common API does not make provider pricing, data handling or model capabilities interchangeable; provider selection remains part of each integration.",
+    "runtime": "Node.js 22+ for documented quickstart",
+    "data": "Model inputs, outputs and provider credentials",
+    "static_checks": [
+      {
+        "path": "packages/ai/README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"prepare\":"
+        ]
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vercel/chat",
+    "locators": [
+      "tools/tools/4155/github"
+    ],
+    "source": "https://github.com/vercel/chat/blob/5de83445ce067b92455d02c17c225a0c162fe166/README.md",
+    "excerpt": "Unified TypeScript SDK",
+    "analysis": "Chat SDK separates bot logic from platform adapters. A handler can be shared while each platform still needs its own credentials, event delivery and conversation identifiers.",
+    "runtime": "TypeScript application",
+    "data": "Inbound chat events, platform credentials and replies",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vercel/geist-font",
+    "locators": [
+      "tools/tools/3180/github"
+    ],
+    "source": "https://github.com/vercel/geist-font/blob/ef2597cfc42f4797676df105517ccc0a1cfa6569/readme.md",
+    "excerpt": "Geist Sans and Geist Mono",
+    "analysis": "The repository distributes a font family with distinct sans, mono, pixel and serif designs and credits contributors by face. Typography assets can be reused independently of the hosting platform.",
+    "runtime": "Font-capable OS or browser; installation untested",
+    "data": "Font files, styles and glyphs",
+    "static_checks": [
+      {
+        "path": "readme.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vercel/next-devtools-mcp",
+    "locators": [
+      "tools/tools/656/source_url"
+    ],
+    "source": "https://github.com/vercel/next-devtools-mcp/blob/1b212fcfcdcbe258fde6a1111ae75a3d522692bf/README.md",
+    "excerpt": "running Next.js dev server",
+    "analysis": "This MCP server connects a coding agent to a live local Next.js development server. Its README moves documentation and migration guidance elsewhere. Treat runtime diagnostics and upgrade skills as separate capabilities.",
+    "runtime": "Local Node.js and supported Next.js dev server",
+    "data": "Development-server diagnostics and project metadata",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vercel/next.js",
+    "locators": [
+      "skills/skills/2097/github",
+      "tools/tools/836/github",
+      "tools/tools/2636/github"
+    ],
+    "source": "https://github.com/vercel/next.js/blob/93acd74b9162e62621cbc24085c4886990101325/packages/next/README.md",
+    "excerpt": "full-stack web applications",
+    "analysis": "Next.js extends React with an application framework. Its package README is the relevant monorepo evidence. A React component alone does not establish that routing, rendering and deployment work in the target environment.",
+    "runtime": "React web framework",
+    "data": "Routes, components and server/client application data",
+    "static_checks": [
+      {
+        "path": "packages/next/README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"postinstall\":",
+          "\"prepare\":"
+        ]
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vercel/vercel",
+    "locators": [
+      "skills/skills/1932/github",
+      "tools/tools/4223/github"
+    ],
+    "source": "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/README.md",
+    "excerpt": "native CLI binaries",
+    "analysis": "Vercel documents distinct npm and native CLI distributions. Both concern deployment tooling. Neither package name alone identifies the MCP server transport expected by a coding client.",
+    "runtime": "CLI plus hosted service",
+    "data": "Project source, deployment configuration and account authorization",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"prepare\":"
+        ]
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vitejs/vite",
+    "locators": [
+      "tools/tools/2901/github"
+    ],
+    "source": "https://github.com/vitejs/vite/blob/c126c33a8bf9d7b7ad0adce2a37d8b434c6a76c3/README.md",
+    "excerpt": "Lightning Fast HMR",
+    "analysis": "Vite separates development serving and hot updates from production build output. Successful live reload is a development observation; a deployable bundle must be verified independently.",
+    "runtime": "Development server and browser build target",
+    "data": "Source modules, build configuration and output assets",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"preinstall\":",
+          "\"postinstall\":"
+        ]
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "repo:vuejs/vue",
+    "locators": [
+      "skills/skills/2332/github"
+    ],
+    "source": "https://github.com/vuejs/vue/blob/9e88707940088cb1f4cd7dd210c9168a50dc347c/README.md",
+    "excerpt": "Vue 2 has reached End of Life",
+    "analysis": "This repository documents the Vue 2 lineage and links vuejs/core for the maintained framework. A package still available on a CDN may represent an unsupported major version, so the frozen repo cannot establish current Vue compatibility.",
+    "runtime": "Browser UI",
+    "data": "Component templates, reactive state and events",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Pattern scan of named text files. No package installation, binary scan or runtime test."
+  },
+  {
+    "id": "tool:vercel",
+    "locators": [
+      "elements_index/elements/7072",
+      "tools/tools/91"
+    ],
+    "same_publisher_analysis": "repo:vercel/vercel",
+    "source": "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/README.md"
+  },
+  {
+    "id": "tool:bun",
+    "locators": [
+      "elements_index/elements/7723",
+      "tools/tools/742"
+    ],
+    "same_publisher_analysis": "repo:oven-sh/bun",
+    "source": "https://github.com/oven-sh/bun/blob/9b9b4784fb6d9630d89692b66134a3a5f936c826/README.md"
+  },
+  {
+    "id": "tool:nodejs",
+    "locators": [
+      "elements_index/elements/8069",
+      "tools/tools/1088"
+    ],
+    "same_publisher_analysis": "repo:nodejs/node",
+    "source": "https://github.com/nodejs/node/blob/fdd741c7978ef9bd569504080f60c26973daa764/README.md"
+  },
+  {
+    "id": "tool:react",
+    "locators": [
+      "elements_index/elements/8109",
+      "tools/tools/1128"
+    ],
+    "same_publisher_analysis": "repo:facebook/react",
+    "source": "https://github.com/react/react/blob/f0e50bd4d29b3f89c3d6df0493e89282116f2db1/README.md"
+  },
+  {
+    "id": "tool:tailwind-css",
+    "locators": [
+      "elements_index/elements/8163",
+      "tools/tools/1182"
+    ],
+    "same_publisher_analysis": "repo:tailwindlabs/tailwindcss",
+    "source": "https://github.com/tailwindlabs/tailwindcss/blob/f95406ebb8d9c53d377e0ebb5467c318704c93cf/README.md"
+  },
+  {
+    "id": "tool:vercel-ai-sdk",
+    "locators": [
+      "elements_index/elements/9017",
+      "tools/tools/2036"
+    ],
+    "same_publisher_analysis": "repo:vercel/ai",
+    "source": "https://github.com/vercel/ai/blob/e09573d2b8cf418dc03fe5f2a70ee4278ab2a864/packages/ai/README.md"
+  },
+  {
+    "id": "tool:nextjs",
+    "locators": [
+      "elements_index/elements/9617",
+      "tools/tools/2636"
+    ],
+    "same_publisher_analysis": "repo:vercel/next.js",
+    "source": "https://github.com/vercel/next.js/blob/93acd74b9162e62621cbc24085c4886990101325/packages/next/README.md"
+  },
+  {
+    "id": "tool:vite",
+    "locators": [
+      "elements_index/elements/9882",
+      "tools/tools/2901"
+    ],
+    "same_publisher_analysis": "repo:vitejs/vite",
+    "source": "https://github.com/vitejs/vite/blob/c126c33a8bf9d7b7ad0adce2a37d8b434c6a76c3/README.md"
+  },
+  {
+    "id": "tool:eslint",
+    "locators": [
+      "elements_index/elements/11016",
+      "tools/tools/4035"
+    ],
+    "same_publisher_analysis": "repo:eslint/eslint",
+    "source": "https://github.com/eslint/eslint/blob/cff5495fe9b9086ade5b2bf75562cd473a8734df/README.md"
+  },
+  {
+    "id": "tool:zustand",
+    "locators": [
+      "elements_index/elements/11017",
+      "tools/tools/4036"
+    ],
+    "same_publisher_analysis": "repo:pmndrs/zustand",
+    "source": "https://github.com/pmndrs/zustand/blob/e76346b36c1e29e4de747996748fda3b22cda6d9/README.md"
+  },
+  {
+    "id": "tool:prettier",
+    "locators": [
+      "elements_index/elements/11020",
+      "tools/tools/4039"
+    ],
+    "same_publisher_analysis": "repo:prettier/prettier",
+    "source": "https://github.com/prettier/prettier/blob/4ee3d36b3fd31532c11f41ce8e75b11dfea1fa2e/README.md"
+  },
+  {
+    "id": "connector:vercel",
+    "locators": [
+      "elements_index/elements/14705",
+      "connectors/connectors/1460"
+    ],
+    "source": "https://vercel.com/docs/agent-resources/vercel-mcp",
+    "excerpt": "https://mcp.vercel.com",
+    "analysis": "The catalog invokes the deployment CLI as a local MCP process. The publisher instead documents a hosted MCP endpoint, including a remote bridge for clients that require it. The organization homepage and CLI entry point do not validate the frozen setup command.",
+    "runtime": "Hosted HTTPS MCP service with a compatible client",
+    "data": "Authorized Vercel project context and tool requests",
+    "check_scope": "Publisher documentation inspected; no account linked, CLI executed or endpoint probed."
+  }
+]

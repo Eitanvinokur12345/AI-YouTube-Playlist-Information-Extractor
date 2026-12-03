@@ -1,0 +1,490 @@
+[
+  {
+    "id": "repo:ffmpeg/ffmpeg",
+    "locators": [
+      "tools/tools/2305/github",
+      "connectors/connectors/1399/github"
+    ],
+    "source": "https://github.com/ffmpeg/ffmpeg/blob/58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a/README.md",
+    "excerpt": "libavformat",
+    "analysis": "Container demultiplexing and codec decoding are different stages. An audio-only derivative can support speech recognition, but loses on-screen evidence; keep its parent video and timing relationship.",
+    "runtime": "Native libraries and CLI",
+    "data": "Media streams, metadata, subtitles and encoded outputs",
+    "static_checks": [
+      {
+        "path": "configure",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:ggml-org/whisper.cpp",
+    "locators": [
+      "tools/tools/2000/github"
+    ],
+    "source": "https://github.com/ggml-org/whisper.cpp/blob/197887742188b0ca0368e350b6815e57a80e1375/README.md",
+    "excerpt": "integer quantization",
+    "analysis": "Local C/C++ inference trades model precision and compute for deployment flexibility. The port and the Python reference model can process the same audio, so outputs from both are alternative transcriptions of one source.",
+    "runtime": "macOS, Linux and Windows listed",
+    "data": "Audio, model weights and transcript segments",
+    "static_checks": [
+      {
+        "path": "CMakeLists.txt",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": [
+          "wget",
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:huggingface/accelerate",
+    "locators": [
+      "tools/tools/3138/github"
+    ],
+    "source": "https://github.com/huggingface/accelerate/blob/bcc1fe6c8a53945effd3987caf6ee2069148ae84/README.md",
+    "excerpt": "training loop",
+    "analysis": "Accelerate moves distributed-device and precision setup out of a PyTorch loop. It leaves the choice of examples, objective and evaluation to the author, so running on more devices is not evidence of better learning.",
+    "runtime": "Python/PyTorch; backend dependent",
+    "data": "Training samples, batches, gradients and checkpoints",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:huggingface/evaluate",
+    "locators": [
+      "skills/skills/924/github"
+    ],
+    "source": "https://github.com/huggingface/evaluate/blob/a5db2ad54aaeadf15c7aa1f056bc6f7bbeeb7e5f/README.md",
+    "excerpt": "comparisons and measurements",
+    "analysis": "The library separates metrics on predictions from comparisons between systems and measurements of datasets. Recording a score without its metric, dataset and reference split makes later comparisons ambiguous.",
+    "runtime": "Python",
+    "data": "Predictions, reference labels and dataset statistics",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:huggingface/transformers",
+    "locators": [
+      "skills/skills/907/github",
+      "skills/skills/926/github",
+      "skills/skills/927/github",
+      "skills/skills/1173/github",
+      "skills/skills/1663/github",
+      "skills/skills/1791/github",
+      "skills/skills/1841/github",
+      "skills/skills/1978/github",
+      "skills/skills/2175/github",
+      "skills/skills/2365/github",
+      "skills/skills/2405/github",
+      "skills/skills/2587/github",
+      "skills/skills/2703/github",
+      "skills/skills/2884/github",
+      "skills/skills/3046/github",
+      "tools/tools/3997/github"
+    ],
+    "source": "https://github.com/huggingface/transformers/blob/8eb40ba062868e539690853e33e0d4c0f22a19a7/README.md",
+    "excerpt": "model-definition framework",
+    "analysis": "The model definitions are shared across inference and training. Processor, model revision and weights still determine what a particular deployment can do; library availability alone says nothing about a specific checkpoint.",
+    "runtime": "Python/PyTorch",
+    "data": "Tokenized text, visual or audio inputs, configuration and weights",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/clip",
+    "locators": [
+      "skills/skills/726/github"
+    ],
+    "source": "https://github.com/openai/clip/blob/d05afc436d78f1c48dc0dbf8e5980a9d471f35f6/README.md",
+    "excerpt": "most relevant text snippet",
+    "analysis": "CLIP ranks supplied text against an image. This makes candidate labels part of the experiment: a winning label is a relative match, not an independently verified caption.",
+    "runtime": "PyTorch",
+    "data": "Images, candidate descriptions and similarity scores",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/dall-e",
+    "locators": [
+      "skills/skills/1623/github",
+      "skills/skills/2271/github",
+      "skills/skills/2539/github",
+      "skills/skills/3131/github",
+      "tools/tools/746/github"
+    ],
+    "source": "https://github.com/openai/dall-e/blob/5be4b236bc3ade6943662354117a0e83752cc322/README.md",
+    "excerpt": "discrete VAE",
+    "analysis": "The released component encodes and reconstructs images. The authors explicitly exclude the text-conditioned transformer, so this repository alone cannot recreate the full text-to-image system.",
+    "runtime": "PyTorch",
+    "data": "Images, encoded representations and reconstructions",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/dalle-2-preview",
+    "locators": [
+      "skills/skills/1543/github"
+    ],
+    "source": "https://github.com/openai/dalle-2-preview/blob/eeec5a1843b1d17cb9ed113117a2fcaa9206a564/system-card.md",
+    "excerpt": "as of April, 2022",
+    "analysis": "The primary artifact is a dated system card. It describes the preview’s access restrictions and bias risks. It provides historical evidence about that deployment, not an installable image generator or a statement of current policy.",
+    "runtime": "Document only",
+    "data": "Risk assessments, examples and mitigation descriptions",
+    "static_checks": [
+      {
+        "path": "system-card.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/gpt-3",
+    "locators": [
+      "skills/skills/1784/github"
+    ],
+    "source": "https://github.com/openai/gpt-3/blob/d7a9bb505df6f630f9bab3b30c889e52f22eb9ea/README.md",
+    "excerpt": "13-gram overlaps",
+    "analysis": "The repository supplies generated samples, synthetic tasks and training-overlap examples. Those files support inspecting the paper’s evaluations; they are insufficient to serve the 175B model locally.",
+    "runtime": "Data and documents",
+    "data": "Sample generations, benchmark inputs and overlap statistics",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/grade-school-math",
+    "locators": [
+      "tools/tools/2352/homepage",
+      "tools/tools/2352/github"
+    ],
+    "source": "https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/README.md",
+    "excerpt": "GSM8K",
+    "analysis": "This archive contains multi-step word problems with worked solutions. A final-answer check and a check of every reasoning step answer different questions; preserve the solution text as well as the numeric target.",
+    "runtime": "Dataset and evaluation code",
+    "data": "Word problems, reasoning steps and final answers",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/math",
+    "locators": [
+      "tools/tools/3870/github"
+    ],
+    "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+    "excerpt": "different stages of verification",
+    "analysis": "Manuscripts and supporting proof artifacts have heterogeneous review status. Record whether a specific result has a Lean formalization before using it as a verified example; the repository-level attribution cannot settle that question.",
+    "runtime": "Manuscripts and proof artifacts",
+    "data": "Theorem statements, arguments and formalizations",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/structured-outputs-samples",
+    "locators": [
+      "skills/skills/3886/github"
+    ],
+    "source": "https://github.com/openai/openai-structured-outputs-samples/blob/7f4e3446ac9a081b2686314d028ce539b6f286f9/README.md",
+    "excerpt": "defined JSON schema",
+    "analysis": "The official README itself uses the frozen shorter repo name in its clone example. Its three Next.js examples demonstrate extraction, generative UI and tool calls. Schema conformance protects the shape of a response but cannot establish whether a generated field is true.",
+    "runtime": "Next.js plus OpenAI API",
+    "data": "Schema, model input, structured output and API credentials",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:openai/whisper",
+    "locators": [
+      "skills/skills/1551/homepage",
+      "skills/skills/1551/github",
+      "skills/skills/3023/github",
+      "tools/tools/210/github"
+    ],
+    "source": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+    "excerpt": "speech translation",
+    "analysis": "The model supports both transcription and translation. A translated English result should be labeled separately from a source-language quotation; language detection and plausible output alone cannot verify speaker identity or factual accuracy.",
+    "runtime": "Python/PyTorch with FFmpeg",
+    "data": "Audio, language/task setting and generated text",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:opencv/opencv",
+    "locators": [
+      "skills/skills/1358/github",
+      "skills/skills/1359/github",
+      "skills/skills/3286/github",
+      "skills/skills/3377/github"
+    ],
+    "source": "https://github.com/opencv/opencv/blob/b081cec72ba4daa03417760a1cbe973783566a9e/README.md",
+    "excerpt": "all new work goes",
+    "analysis": "The publisher distinguishes the 5.x feature branch, the 4.x maintenance branch and an additional contrib repository. Record the build branch and enabled modules when attributing an image-processing capability.",
+    "runtime": "Native build; host compatibility not tested",
+    "data": "Images, video frames and compiled module selection",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "CMakeLists.txt",
+        "indicators": [
+          "eval("
+        ]
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:remotion-dev/remotion",
+    "locators": [
+      "skills/skills/714/github",
+      "skills/skills/827/github",
+      "skills/skills/3717/github",
+      "tools/tools/4172/github",
+      "tools/tools/4233/github",
+      "_pending/STH929HARLo.json#links",
+      "_pending/STH929HARLo.json#description"
+    ],
+    "source": "https://github.com/remotion-dev/remotion/blob/ea1f5edfd1ed73817bf49fedf64eba0e7b9e8b40/README.md",
+    "excerpt": "video as code",
+    "analysis": "Remotion represents a composition in code and can be used interactively or rendered into media. Reproducing the output requires the composition and its assets; a prompt describing a video is insufficient.",
+    "runtime": "JavaScript/React rendering workflow",
+    "data": "Composition code, timeline, fonts and media assets",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:remotion-dev/skills",
+    "locators": [
+      "screen_urls/urls/129",
+      "tools/tools/3293/github"
+    ],
+    "source": "https://github.com/remotion-dev/skills/blob/10b5cd071dbddba63e0cf14f651a0dea529eae53/README.md",
+    "excerpt": "Agent Skills",
+    "analysis": "The publisher separates creating a composition, previewing it and rendering it. Three primary SKILL files were available for inspection. The example instruction illustrates invocation; an actual export depends on a valid project, assets and renderer.",
+    "runtime": "Compatible coding agent and Remotion project",
+    "data": "Skill instructions, project files and render outputs",
+    "example_prompt": "/remotion-create Make a promo video for a record store",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "skills/remotion-best-practices/SKILL.md",
+        "indicators": []
+      },
+      {
+        "path": "skills/remotion-render/SKILL.md",
+        "indicators": []
+      },
+      {
+        "path": "skills/remotion-create/SKILL.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:tesseract-ocr/tesseract",
+    "locators": [
+      "skills/skills/5430/github"
+    ],
+    "source": "https://github.com/tesseract-ocr/tesseract/blob/fe4a1552cad7b466e37a5f614595d13fb0923a4a/README.md",
+    "excerpt": "various output formats",
+    "analysis": "A plain transcript of visible text discards layout that hOCR or TSV can retain. For video-screen evidence, associate OCR results with the original frame and timestamp; OCR text is not spoken dialogue.",
+    "runtime": "Native OCR engine and CLI",
+    "data": "Page images, language data, text and layout outputs",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "CMakeLists.txt",
+        "indicators": [
+          "CURL"
+        ]
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:unstructured-io/uns-mcp",
+    "locators": [
+      "connectors/connectors/932/url",
+      "connectors/connectors/932/github"
+    ],
+    "source": "https://github.com/unstructured-io/uns-mcp/blob/b5c57569afeadb89754d690d5f60e58887a555c5/README.md",
+    "excerpt": "manage sources, destinations, and workflows",
+    "analysis": "The publisher retains this API-management server for reference and directs document parsing to a separate hosted Transform MCP server. Connector setup, document upload and destination writes are different operations with different data exposure.",
+    "runtime": "Python MCP client/server and remote API",
+    "data": "Source configuration, workflow definitions and destination settings",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "repo:yt-dlp/yt-dlp",
+    "locators": [
+      "screen_urls/urls/279",
+      "skills/skills/3232/homepage",
+      "skills/skills/3232/github",
+      "tools/tools/396/homepage",
+      "tools/tools/396/github"
+    ],
+    "source": "https://github.com/yt-dlp/yt-dlp/blob/6ec0efa13776281ec417469a220a102d0dc8d529/README.md",
+    "excerpt": "--write-auto-subs",
+    "analysis": "The downloader distinguishes automatic subtitles from other available subtitles. Keep subtitle provenance and language alongside the video ID, and credit content analysis only after reading the material. FFmpeg post-processing is a separate stage.",
+    "runtime": "Python or packaged executable; OS build dependent",
+    "data": "Video identifiers, media streams, subtitle tracks and metadata",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Text pattern inspection of listed files only. No software executed and no binary or dependency scan."
+  },
+  {
+    "id": "tool:whisper",
+    "locators": [
+      "elements_index/elements/7191",
+      "tools/tools/210"
+    ],
+    "same_publisher_analysis": "repo:openai/whisper",
+    "source": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md"
+  },
+  {
+    "id": "tool:yt-dlp",
+    "locators": [
+      "elements_index/elements/7377",
+      "tools/tools/396"
+    ],
+    "same_publisher_analysis": "repo:yt-dlp/yt-dlp",
+    "source": "https://github.com/yt-dlp/yt-dlp/blob/6ec0efa13776281ec417469a220a102d0dc8d529/README.md"
+  },
+  {
+    "id": "tool:whisper-cpp",
+    "locators": [
+      "elements_index/elements/8981",
+      "tools/tools/2000"
+    ],
+    "same_publisher_analysis": "repo:ggml-org/whisper.cpp",
+    "source": "https://github.com/ggml-org/whisper.cpp/blob/197887742188b0ca0368e350b6815e57a80e1375/README.md"
+  },
+  {
+    "id": "tool:ffmpeg",
+    "locators": [
+      "elements_index/elements/9286",
+      "tools/tools/2305"
+    ],
+    "same_publisher_analysis": "repo:ffmpeg/ffmpeg",
+    "source": "https://github.com/ffmpeg/ffmpeg/blob/58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a/README.md"
+  },
+  {
+    "id": "tool:remotion",
+    "locators": [
+      "elements_index/elements/11153",
+      "tools/tools/4172"
+    ],
+    "same_publisher_analysis": "repo:remotion-dev/remotion",
+    "source": "https://github.com/remotion-dev/remotion/blob/ea1f5edfd1ed73817bf49fedf64eba0e7b9e8b40/README.md"
+  }
+]

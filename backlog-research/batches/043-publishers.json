@@ -1,0 +1,673 @@
+[
+  {
+    "id": "repo:apache/airflow",
+    "frozen_locators": [
+      "skills/skills/1104/github",
+      "skills/skills/2116/github",
+      "tools/tools/3422/github"
+    ],
+    "canonical_repository": "apache/airflow",
+    "publisher_source": "https://github.com/apache/airflow/blob/59f890be7a46cfab3d2dfa93903919372d9d1205/README.md",
+    "readme_blob": "4e32e6fa064d1ef42a9a020b255fc701973a99b7",
+    "data": "Dependency graph, task runs and scheduler metadata",
+    "platform": "Python workflows and worker infrastructure",
+    "analysis": "The scheduler dispatches tasks according to declared dependencies. A successful scheduler heartbeat does not prove every task finished; a resumed analysis should use task-instance state and an output checkpoint.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "17f866515284fa002d68651b5bb66b7367b95706",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:airflow",
+    "frozen_locators": [
+      "elements_index/elements/10403",
+      "tools/tools/3422"
+    ],
+    "canonical_repository": "apache/airflow",
+    "evidence_record": "repo:apache/airflow",
+    "publisher_source": "https://github.com/apache/airflow/blob/59f890be7a46cfab3d2dfa93903919372d9d1205/README.md",
+    "data": "Dependency graph, task runs and scheduler metadata",
+    "platform": "Python workflows and worker infrastructure",
+    "analysis": "The scheduler dispatches tasks according to declared dependencies. A successful scheduler heartbeat does not prove every task finished; a resumed analysis should use task-instance state and an output checkpoint."
+  },
+  {
+    "id": "repo:apache/doris-mcp-server",
+    "frozen_locators": [
+      "connectors/connectors/727/url",
+      "connectors/connectors/727/github"
+    ],
+    "canonical_repository": "apache/doris-mcp-server",
+    "publisher_source": "https://github.com/apache/doris-mcp-server/blob/37f26e542ea476b6da81ae66e48d41dd2284d8f4/README.md",
+    "readme_blob": "b196a83672cdf6bbce2f040812ddc8aa32a32cec",
+    "data": "Doris catalogs, query plans, profiles and cluster metrics",
+    "platform": "Python 3.12+ MCP service",
+    "analysis": "The publisher exposes read-only capabilities under request-specific routing and RBAC. Schema discovery and query profiling answer different questions, and a successful connection cannot establish access to every database.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "57f7eb2b6fbaddfc05323bd55d5221abd4490bc0",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "connector:apache-doris",
+    "frozen_locators": [
+      "elements_index/elements/13972",
+      "connectors/connectors/727"
+    ],
+    "canonical_repository": "apache/doris-mcp-server",
+    "evidence_record": "repo:apache/doris-mcp-server",
+    "publisher_source": "https://github.com/apache/doris-mcp-server/blob/37f26e542ea476b6da81ae66e48d41dd2284d8f4/README.md",
+    "data": "Doris catalogs, query plans, profiles and cluster metrics",
+    "platform": "Python 3.12+ MCP service",
+    "analysis": "The publisher exposes read-only capabilities under request-specific routing and RBAC. Schema discovery and query profiling answer different questions, and a successful connection cannot establish access to every database."
+  },
+  {
+    "id": "repo:apache/maven",
+    "frozen_locators": [
+      "tools/tools/2556/github"
+    ],
+    "canonical_repository": "apache/maven",
+    "publisher_source": "https://github.com/apache/maven/blob/f091185ff504837cd47a903035cafcd45a758683/README.md",
+    "readme_blob": "783232667505f5e4c80093fbde831db1702482d1",
+    "data": "Project object model, dependency declarations and build outputs",
+    "platform": "JVM build environment",
+    "analysis": "A POM describes a build and its dependencies. Distinguish the tool version from the plugins and artifacts selected by the project when attributing the result of a build.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pom.xml",
+        "git_blob": "01f43f1291dabc331bf33b49de51d4afcacea05a",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:maven",
+    "frozen_locators": [
+      "elements_index/elements/9537",
+      "tools/tools/2556"
+    ],
+    "canonical_repository": "apache/maven",
+    "evidence_record": "repo:apache/maven",
+    "publisher_source": "https://github.com/apache/maven/blob/f091185ff504837cd47a903035cafcd45a758683/README.md",
+    "data": "Project object model, dependency declarations and build outputs",
+    "platform": "JVM build environment",
+    "analysis": "A POM describes a build and its dependencies. Distinguish the tool version from the plugins and artifacts selected by the project when attributing the result of a build."
+  },
+  {
+    "id": "repo:apache/spark",
+    "frozen_locators": [
+      "skills/skills/1846/github",
+      "tools/tools/2707/github"
+    ],
+    "canonical_repository": "apache/spark",
+    "publisher_source": "https://github.com/apache/spark/blob/71e1f3896ec524fda00992c92ef0b9bc2daf03b1/README.md",
+    "readme_blob": "2c50942d2c91669320ff78cee4e3765c7ae2728c",
+    "data": "Distributed datasets, DataFrames and query plans",
+    "platform": "Cluster engine with Java, Scala and Python APIs",
+    "analysis": "PySpark is the Python interface to the same engine. A job can spend its time in shuffles or data movement even when the Python transformation is short. Record execution plans before attributing improvement to code brevity.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pom.xml",
+        "git_blob": "c836d741c5146bc81c544941bf130bb4e4541db1",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:pyspark",
+    "frozen_locators": [
+      "elements_index/elements/9688",
+      "tools/tools/2707"
+    ],
+    "canonical_repository": "apache/spark",
+    "evidence_record": "repo:apache/spark",
+    "publisher_source": "https://github.com/apache/spark/blob/71e1f3896ec524fda00992c92ef0b9bc2daf03b1/README.md",
+    "data": "Distributed datasets, DataFrames and query plans",
+    "platform": "Cluster engine with Java, Scala and Python APIs",
+    "analysis": "PySpark is the Python interface to the same engine. A job can spend its time in shuffles or data movement even when the Python transformation is short. Record execution plans before attributing improvement to code brevity."
+  },
+  {
+    "id": "repo:astral-sh/ruff",
+    "frozen_locators": [
+      "tools/tools/1995/homepage",
+      "tools/tools/1995/github"
+    ],
+    "canonical_repository": "astral-sh/ruff",
+    "publisher_source": "https://github.com/astral-sh/ruff/blob/cc5cf6f4f90b928dd1582a0562b5e8bbff6f29f6/README.md",
+    "readme_blob": "3bc14388bc6565597ca321ab838b62f639197aa8",
+    "data": "Python source, rule configuration and cached diagnostics",
+    "platform": "Rust-based executable for Python projects",
+    "analysis": "Formatting and linting check different properties. A clean formatting pass cannot verify that enabled lint rules passed or that an automatic fix preserved runtime behavior.",
+    "static_check": {
+      "readme_download_pipe_shell": true,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "Cargo.toml",
+        "git_blob": "3804c117fd26204b0570c0f7c54d76f71636fd7a",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:ruff",
+    "frozen_locators": [
+      "elements_index/elements/8976",
+      "tools/tools/1995"
+    ],
+    "canonical_repository": "astral-sh/ruff",
+    "evidence_record": "repo:astral-sh/ruff",
+    "publisher_source": "https://github.com/astral-sh/ruff/blob/cc5cf6f4f90b928dd1582a0562b5e8bbff6f29f6/README.md",
+    "data": "Python source, rule configuration and cached diagnostics",
+    "platform": "Rust-based executable for Python projects",
+    "analysis": "Formatting and linting check different properties. A clean formatting pass cannot verify that enabled lint rules passed or that an automatic fix preserved runtime behavior."
+  },
+  {
+    "id": "repo:dagster-io/dagster",
+    "frozen_locators": [
+      "skills/skills/6893/github"
+    ],
+    "canonical_repository": "dagster-io/dagster",
+    "publisher_source": "https://github.com/dagster-io/dagster/blob/219cceddd44a865760662b122b746298d5e02f31/README.md",
+    "readme_blob": "cfde4bc11893d8569289ea95da725b27b804ae7e",
+    "data": "Data asset definitions, dependencies and materializations",
+    "platform": "Python orchestrator",
+    "analysis": "Assets model persistent outputs such as tables or reports. Dependency lineage explains which upstream change calls for recomputation; execution success should be checked against the materialized asset.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "5fa59352f2040b93f6eae82601864725b7bd3080",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "repo:dbt-labs/dbt-mcp",
+    "frozen_locators": [
+      "connectors/connectors/779/url",
+      "connectors/connectors/779/github"
+    ],
+    "canonical_repository": "dbt-labs/dbt-mcp",
+    "publisher_source": "https://github.com/dbt-labs/dbt-mcp/blob/7c7e29ea4b08699d7dbb85bc204b414b6438b1ba/README.md",
+    "readme_blob": "15b6d9afb965c944bde37f5b86b83e2cd044c4b8",
+    "data": "dbt project context, generated SQL and execution results",
+    "platform": "MCP-capable client plus dbt environment",
+    "analysis": "The server offers project context and query/execution tools. Discovering a model is a metadata operation; running generated SQL additionally depends on warehouse credentials and consumes warehouse resources.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "d549cf1c68a2d4e0201873d593f258f8ffa96bd7",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "connector:dbt",
+    "frozen_locators": [
+      "elements_index/elements/14024",
+      "connectors/connectors/779"
+    ],
+    "canonical_repository": "dbt-labs/dbt-mcp",
+    "evidence_record": "repo:dbt-labs/dbt-mcp",
+    "publisher_source": "https://github.com/dbt-labs/dbt-mcp/blob/7c7e29ea4b08699d7dbb85bc204b414b6438b1ba/README.md",
+    "data": "dbt project context, generated SQL and execution results",
+    "platform": "MCP-capable client plus dbt environment",
+    "analysis": "The server offers project context and query/execution tools. Discovering a model is a metadata operation; running generated SQL additionally depends on warehouse credentials and consumes warehouse resources."
+  },
+  {
+    "id": "repo:gradio-app/gradio",
+    "frozen_locators": [
+      "skills/skills/2909/github",
+      "tools/tools/3202/github"
+    ],
+    "canonical_repository": "gradio-app/gradio",
+    "publisher_source": "https://github.com/gradio-app/gradio/blob/e68854a38114e6cc3b02ac8729258fddc0506681/README.md",
+    "readme_blob": "0742c33aa8adf835c5161f617befa60ab6692ce3",
+    "data": "Function inputs, model outputs and submitted media",
+    "platform": "Python 3.10+ server and browser interface",
+    "analysis": "Gradio wraps a callable in a web interface. Publishing a shareable demo changes who can submit inputs to the backing function; a working UI does not validate model accuracy.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "eda2fc4f9e72e2953ce810af2a3ec11e95be4548",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:gradio",
+    "frozen_locators": [
+      "elements_index/elements/10183",
+      "tools/tools/3202"
+    ],
+    "canonical_repository": "gradio-app/gradio",
+    "evidence_record": "repo:gradio-app/gradio",
+    "publisher_source": "https://github.com/gradio-app/gradio/blob/e68854a38114e6cc3b02ac8729258fddc0506681/README.md",
+    "data": "Function inputs, model outputs and submitted media",
+    "platform": "Python 3.10+ server and browser interface",
+    "analysis": "Gradio wraps a callable in a web interface. Publishing a shareable demo changes who can submit inputs to the backing function; a working UI does not validate model accuracy."
+  },
+  {
+    "id": "repo:grafana/grafana",
+    "frozen_locators": [
+      "skills/skills/766/github"
+    ],
+    "canonical_repository": "grafana/grafana",
+    "publisher_source": "https://github.com/grafana/grafana/blob/c96581795c16332669ac4145ff7b1072e1dc2059/README.md",
+    "readme_blob": "7b768e029f8ad89feae45d31bce9a57d42d9cf5c",
+    "data": "Metrics, logs, dashboard queries and alert definitions",
+    "platform": "Grafana service and browser",
+    "analysis": "Dashboard variables can change both data source and time range. Reproducing a graph needs the query and those selections; a screenshot alone does not preserve the underlying result.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "go.mod",
+        "git_blob": "39ed8fe9f859d4800c5b88c43bfd655c47810d03",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "repo:grafana/mcp-grafana",
+    "frozen_locators": [
+      "connectors/connectors/816/url",
+      "connectors/connectors/816/github"
+    ],
+    "canonical_repository": "grafana/mcp-grafana",
+    "publisher_source": "https://github.com/grafana/mcp-grafana/blob/ddd197743dbe597849c73bdded8bdcd74d1aba62/README.md",
+    "readme_blob": "a001bed2c0355294ca78cde454e7f65ef01e2706",
+    "data": "Grafana URL, service-account permissions and dashboards",
+    "platform": "MCP client with Docker, binary or documented local option",
+    "analysis": "The connector acts against a particular Grafana instance. Supported tools and account permissions govern what can be queried or changed; this is separate from the core visualization application.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "go.mod",
+        "git_blob": "79ec75d5810d7a978e15f5c3c9ccbbb307af6092",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "connector:grafana",
+    "frozen_locators": [
+      "elements_index/elements/14061",
+      "connectors/connectors/816"
+    ],
+    "canonical_repository": "grafana/mcp-grafana",
+    "evidence_record": "repo:grafana/mcp-grafana",
+    "publisher_source": "https://github.com/grafana/mcp-grafana/blob/ddd197743dbe597849c73bdded8bdcd74d1aba62/README.md",
+    "data": "Grafana URL, service-account permissions and dashboards",
+    "platform": "MCP client with Docker, binary or documented local option",
+    "analysis": "The connector acts against a particular Grafana instance. Supported tools and account permissions govern what can be queried or changed; this is separate from the core visualization application."
+  },
+  {
+    "id": "repo:jupyter/notebook",
+    "frozen_locators": [
+      "tools/tools/1041/github"
+    ],
+    "canonical_repository": "jupyter/notebook",
+    "publisher_source": "https://github.com/jupyter/notebook/blob/f9a5200c8c3c3a4ec194d9c01c9679446e21a6f2/README.md",
+    "readme_blob": "486c3dfad82026536e34bb13d9cee214952aab0b",
+    "data": "Notebook cells, kernel state and saved outputs",
+    "platform": "Browser interface backed by a kernel",
+    "analysis": "Saved cell output can survive after code or execution order changes. Restart-and-run checks reproducibility; migration to Notebook 7 also requires checking classic extension compatibility.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "0cb88ef3bf775091c8acde809bc36efa02d192d7",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:jupyter-notebook",
+    "frozen_locators": [
+      "elements_index/elements/8022",
+      "tools/tools/1041"
+    ],
+    "canonical_repository": "jupyter/notebook",
+    "evidence_record": "repo:jupyter/notebook",
+    "publisher_source": "https://github.com/jupyter/notebook/blob/f9a5200c8c3c3a4ec194d9c01c9679446e21a6f2/README.md",
+    "data": "Notebook cells, kernel state and saved outputs",
+    "platform": "Browser interface backed by a kernel",
+    "analysis": "Saved cell output can survive after code or execution order changes. Restart-and-run checks reproducibility; migration to Notebook 7 also requires checking classic extension compatibility."
+  },
+  {
+    "id": "repo:matplotlib/matplotlib",
+    "frozen_locators": [
+      "skills/skills/3277/github",
+      "tools/tools/3415/github"
+    ],
+    "canonical_repository": "matplotlib/matplotlib",
+    "publisher_source": "https://github.com/matplotlib/matplotlib/blob/20e873702be01a4e9f2a340aebe19209be824751/README.md",
+    "readme_blob": "2567260ab962b315db92952106d65b5b1b05ee3c",
+    "data": "Plot data, labels, style settings and figure files",
+    "platform": "Python scripts, notebooks or web servers",
+    "analysis": "The same plotting library can produce static exports and interactive views. Audit dimensions, units and export backend when a figure must survive publication rather than judging only its notebook preview.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "6aff9352002900c397a7bf68c2ae5a58f9557c26",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:matplotlib",
+    "frozen_locators": [
+      "elements_index/elements/10396",
+      "tools/tools/3415"
+    ],
+    "canonical_repository": "matplotlib/matplotlib",
+    "evidence_record": "repo:matplotlib/matplotlib",
+    "publisher_source": "https://github.com/matplotlib/matplotlib/blob/20e873702be01a4e9f2a340aebe19209be824751/README.md",
+    "data": "Plot data, labels, style settings and figure files",
+    "platform": "Python scripts, notebooks or web servers",
+    "analysis": "The same plotting library can produce static exports and interactive views. Audit dimensions, units and export backend when a figure must survive publication rather than judging only its notebook preview."
+  },
+  {
+    "id": "repo:metabase/metabase",
+    "frozen_locators": [
+      "tools/tools/1068/github"
+    ],
+    "canonical_repository": "metabase/metabase",
+    "publisher_source": "https://github.com/metabase/metabase/blob/17c8d46bb1565996aa396d8f11346a68e99efa6b/README.md",
+    "readme_blob": "12690b76f4dc12ac30f1ecc442c4ce3019c26588",
+    "data": "Database questions, SQL, dashboards and results",
+    "platform": "Hosted or self-managed analytics application",
+    "analysis": "The visual question builder and SQL editor query connected sources. Two dashboards with the same title can disagree when filters or aggregation grain differ; retain the query definition with the chart.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "deps.edn",
+        "git_blob": "9a6ad074e3039d60a156e0fc62c5ef07c1fb7ee4",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:metabase",
+    "frozen_locators": [
+      "elements_index/elements/8049",
+      "tools/tools/1068"
+    ],
+    "canonical_repository": "metabase/metabase",
+    "evidence_record": "repo:metabase/metabase",
+    "publisher_source": "https://github.com/metabase/metabase/blob/17c8d46bb1565996aa396d8f11346a68e99efa6b/README.md",
+    "data": "Database questions, SQL, dashboards and results",
+    "platform": "Hosted or self-managed analytics application",
+    "analysis": "The visual question builder and SQL editor query connected sources. Two dashboards with the same title can disagree when filters or aggregation grain differ; retain the query definition with the chart."
+  },
+  {
+    "id": "repo:pandas-dev/pandas",
+    "frozen_locators": [
+      "skills/skills/1842/github",
+      "skills/skills/3147/github",
+      "skills/skills/3148/github",
+      "tools/tools/1111/github"
+    ],
+    "canonical_repository": "pandas-dev/pandas",
+    "publisher_source": "https://github.com/pandas-dev/pandas/blob/a49fc3a293b7bce555b32a6b70314a50349ff465/README.md",
+    "readme_blob": "9c759350971e68ffd2d8b26e1b49b832a475ddf0",
+    "data": "Labeled tables, indexes and missing values",
+    "platform": "Python runtime",
+    "analysis": "Index alignment is central to pandas operations. Validate uniqueness and join cardinality before summing results, since a many-to-many merge can silently multiply rows.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "83b30a11ca6a805793f06182650f22abb0dd8394",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:pandas",
+    "frozen_locators": [
+      "elements_index/elements/8092",
+      "tools/tools/1111"
+    ],
+    "canonical_repository": "pandas-dev/pandas",
+    "evidence_record": "repo:pandas-dev/pandas",
+    "publisher_source": "https://github.com/pandas-dev/pandas/blob/a49fc3a293b7bce555b32a6b70314a50349ff465/README.md",
+    "data": "Labeled tables, indexes and missing values",
+    "platform": "Python runtime",
+    "analysis": "Index alignment is central to pandas operations. Validate uniqueness and join cardinality before summing results, since a many-to-many merge can silently multiply rows."
+  },
+  {
+    "id": "repo:prefecthq/fastmcp",
+    "frozen_locators": [
+      "tools/tools/431/source_url"
+    ],
+    "canonical_repository": "prefecthq/fastmcp",
+    "publisher_source": "https://github.com/prefecthq/fastmcp/blob/1630ebd8afba36304826be991364d91db2cad672/README.md",
+    "readme_blob": "436e1a9d3d88404dcb5c2ec904d60c8a27e57d23",
+    "data": "Tool schemas, resource references, prompts and invocation data",
+    "platform": "Standalone Python framework with client/server interfaces",
+    "analysis": "Python functions can generate tool schemas and validation. A valid argument shape still does not establish caller authorization. The framework itself is distinct from the individual servers built with it.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "1bc6545eb226fe2dd3eb0c9273aed5fe4f02fb05",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:fastmcp",
+    "frozen_locators": [
+      "elements_index/elements/7412",
+      "tools/tools/431"
+    ],
+    "canonical_repository": "prefecthq/fastmcp",
+    "evidence_record": "repo:prefecthq/fastmcp",
+    "publisher_source": "https://github.com/prefecthq/fastmcp/blob/1630ebd8afba36304826be991364d91db2cad672/README.md",
+    "data": "Tool schemas, resource references, prompts and invocation data",
+    "platform": "Standalone Python framework with client/server interfaces",
+    "analysis": "Python functions can generate tool schemas and validation. A valid argument shape still does not establish caller authorization. The framework itself is distinct from the individual servers built with it."
+  },
+  {
+    "id": "repo:prometheus/prometheus",
+    "frozen_locators": [
+      "skills/skills/3064/github"
+    ],
+    "canonical_repository": "prometheus/prometheus",
+    "publisher_source": "https://github.com/prometheus/prometheus/blob/f4f7b0b9ce495c4ff266eb116d95c3be502ca307/README.md",
+    "readme_blob": "a3aca0783c2aa0ee679234c86e74fc934da08f9d",
+    "data": "Timestamped samples, metric labels, scrape targets and rules",
+    "platform": "Prometheus service with configured targets",
+    "analysis": "A metric name plus its labels identifies a time series. Aggregating away instance labels can conceal a failing target; distinguish missing scrape data from a measured zero.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "go.mod",
+        "git_blob": "b88c1a7637dad6d721c858376be25e87a7ae8bf6",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "repo:scikit-learn/scikit-learn",
+    "frozen_locators": [
+      "skills/skills/1066/github",
+      "skills/skills/1067/github",
+      "skills/skills/1997/github",
+      "skills/skills/3668/github",
+      "tools/tools/2795/github"
+    ],
+    "canonical_repository": "scikit-learn/scikit-learn",
+    "publisher_source": "https://github.com/scikit-learn/scikit-learn/blob/6593c3bca65069a3c4ccdc01a809da20aa87d1dc/README.rst",
+    "readme_blob": "fee88bc7dc5bbc622f124bfc80a62c836d7dac56",
+    "data": "Feature matrices, target labels, estimators and test folds",
+    "platform": "Python scientific-computing stack",
+    "analysis": "The package supplies learning algorithms. Comparisons need consistent train/test partitions and preprocessing fitted on training data; otherwise held-out scores can include information from the evaluation set.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "pyproject.toml",
+        "git_blob": "59b16d6319102631eef9175f0d228c44d5e26fa8",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:scikit-learn",
+    "frozen_locators": [
+      "elements_index/elements/9776",
+      "tools/tools/2795"
+    ],
+    "canonical_repository": "scikit-learn/scikit-learn",
+    "evidence_record": "repo:scikit-learn/scikit-learn",
+    "publisher_source": "https://github.com/scikit-learn/scikit-learn/blob/6593c3bca65069a3c4ccdc01a809da20aa87d1dc/README.rst",
+    "data": "Feature matrices, target labels, estimators and test folds",
+    "platform": "Python scientific-computing stack",
+    "analysis": "The package supplies learning algorithms. Comparisons need consistent train/test partitions and preprocessing fitted on training data; otherwise held-out scores can include information from the evaluation set."
+  },
+  {
+    "id": "repo:sqlite/sqlite",
+    "frozen_locators": [
+      "skills/skills/410/github",
+      "tools/tools/1144/github",
+      "tools/tools/2787/github"
+    ],
+    "canonical_repository": "sqlite/sqlite",
+    "publisher_source": "https://github.com/sqlite/sqlite/blob/691c35d794903a60e77974f4dfbc658cf2350452/README.md",
+    "readme_blob": "966bad3f8601d40d983e1e0e818562a41acb29e2",
+    "data": "Database files, SQL statements and database-engine source",
+    "platform": "Embedded database engine and optional command-line shell",
+    "analysis": "The frozen sqlite and sqlite3 tool records cite the same engine repository. The publisher traces source provenance to Fossil; distinguish the engine revision, CLI version and any language-specific wrapper.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": {
+        "path": "Makefile.in",
+        "git_blob": "b75e6de869d1205d7d4ca650826ce8fac028e7a1",
+        "download_pipe_shell": false,
+        "encoded_powershell": false
+      },
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:sqlite3",
+    "frozen_locators": [
+      "elements_index/elements/8125",
+      "tools/tools/1144"
+    ],
+    "canonical_repository": "sqlite/sqlite",
+    "evidence_record": "repo:sqlite/sqlite",
+    "publisher_source": "https://github.com/sqlite/sqlite/blob/691c35d794903a60e77974f4dfbc658cf2350452/README.md",
+    "data": "Database files, SQL statements and database-engine source",
+    "platform": "Embedded database engine and optional command-line shell",
+    "analysis": "The frozen sqlite and sqlite3 tool records cite the same engine repository. The publisher traces source provenance to Fossil; distinguish the engine revision, CLI version and any language-specific wrapper."
+  },
+  {
+    "id": "tool:sqlite",
+    "frozen_locators": [
+      "elements_index/elements/9768",
+      "tools/tools/2787"
+    ],
+    "canonical_repository": "sqlite/sqlite",
+    "evidence_record": "repo:sqlite/sqlite",
+    "publisher_source": "https://github.com/sqlite/sqlite/blob/691c35d794903a60e77974f4dfbc658cf2350452/README.md",
+    "data": "Database files, SQL statements and database-engine source",
+    "platform": "Embedded database engine and optional command-line shell",
+    "analysis": "The frozen sqlite and sqlite3 tool records cite the same engine repository. The publisher traces source provenance to Fossil; distinguish the engine revision, CLI version and any language-specific wrapper."
+  },
+  {
+    "id": "repo:streamlit/streamlit",
+    "frozen_locators": [
+      "tools/tools/2844/github"
+    ],
+    "canonical_repository": "streamlit/streamlit",
+    "publisher_source": "https://github.com/streamlit/streamlit/blob/43f6ee2cb14bd76a25bfa9fc7dce80ab86f9076f/README.md",
+    "readme_blob": "ba660c357cee979af4dd31a3d5aaf621faebac86",
+    "data": "Python script, widgets, application data and display state",
+    "platform": "Python runtime and browser; Windows and macOS installation documented",
+    "analysis": "Streamlit turns a data script into a web interface. Serving the app adds a user-facing execution path; verify that per-user selections and data access match the intended audience.",
+    "static_check": {
+      "readme_download_pipe_shell": false,
+      "readme_encoded_powershell": false,
+      "manifest": null,
+      "scope": "Text indicators only. Dependencies and binaries not scanned or executed."
+    }
+  },
+  {
+    "id": "tool:streamlit",
+    "frozen_locators": [
+      "elements_index/elements/9825",
+      "tools/tools/2844"
+    ],
+    "canonical_repository": "streamlit/streamlit",
+    "evidence_record": "repo:streamlit/streamlit",
+    "publisher_source": "https://github.com/streamlit/streamlit/blob/43f6ee2cb14bd76a25bfa9fc7dce80ab86f9076f/README.md",
+    "data": "Python script, widgets, application data and display state",
+    "platform": "Python runtime and browser; Windows and macOS installation documented",
+    "analysis": "Streamlit turns a data script into a web interface. Serving the app adds a user-facing execution path; verify that per-user selections and data access match the intended audience."
+  }
+]

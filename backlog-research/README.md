@@ -209,3 +209,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 046
 
 2294 of 42280 frozen IDs reconciled; 39986 open. Reviewed 37 prompt records, three video transcripts and Lottie Creator. Five incomplete records remain open. Three newly cataloged skills are in subsequent intake. Video credit belongs only to the individual analyses, not to transcript acquisition. No executable scanned or run.
+
+### Checkpoint after batch 047
+
+2343 of 42280 frozen IDs reconciled; 39937 open. Reviewed five frozen video transcripts and 44 prompt records. The graph demo identifies Flask only as the sample repository. Five incomplete or paraphrased prompts remain open. Starting main matched batch 046; no subsequent additions in that interval. All evidence paths for this batch resolve at the frozen revision.

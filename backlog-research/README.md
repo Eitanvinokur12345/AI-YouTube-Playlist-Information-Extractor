@@ -221,3 +221,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 049
 
 2392 of 42280 frozen IDs reconciled; 39888 open. Reviewed 18 design publisher READMEs, linking 17 previously open repository IDs to those findings. Recovered RetroUI through its renamed repository. Two IDs for one inaccessible portfolio remain open. Static checks cover only the listed text files. Subsequent changes include 301 added element-index IDs and 84 added social URLs. The 39 changed pending video records supplied no transcript flagged as such and received no credit.
+
+### Checkpoint after batch 050
+
+2422 of 42280 frozen IDs reconciled; 39858 open. Reviewed 12 publisher repositories, linked eight tool records, and analyzed ten prompt records. Verified FastAPI and Uvicorn repository redirects and the retirement of the Logfire STDIO MCP server. The conflicting Pydantic AI catalog record, an unavailable repository, and six truncated prompts remain open. Text inspection only. Starting main matched batch 049; no intervening intake.

@@ -1,0 +1,460 @@
+[
+  {
+    "id": "repo:encode/uvicorn",
+    "locators": [
+      "tools/tools/3461/github"
+    ],
+    "source": "https://github.com/Kludex/uvicorn/blob/36a5daab93e52bc570185a8e9dd0a860fca7724e/README.md",
+    "excerpt": "ASGI web server",
+    "analysis": "The old encode URL resolves to Kludex. Uvicorn handles the protocol boundary and passes requests into an ASGI application; the app defines routes and business logic. Optional standard extras change the dependency footprint.",
+    "data": "HTTP requests, responses and WebSocket traffic",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.11\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:jupyterlab/jupyter-ai",
+    "locators": [
+      "tools/tools/1585/github"
+    ],
+    "source": "https://github.com/jupyterlab/jupyter-ai/blob/63c2e541c87317720eaeb42cb94162bff8947074/README.md",
+    "excerpt": "two packages",
+    "analysis": "The native notebook chat and the terminal-agent integration share a core package. Notebook contents available to an external agent therefore depend on the integration and selected provider; the extension is not itself a model.",
+    "data": "Notebook cells, execution outputs and agent messages",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "Not declared in root manifest",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": [
+          "subprocess."
+        ]
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:numpy/numpy",
+    "locators": [
+      "tools/tools/3999/github"
+    ],
+    "source": "https://github.com/numpy/numpy/blob/744cbe9133741f740da7a548d1ef6f873c4b0fcf/README.md",
+    "excerpt": "scientific computing",
+    "analysis": "NumPy supplies numerical arrays and operations plus interfaces to compiled code. It can process numerical inputs after extraction, but discovering a URL or interpreting prose requires other components.",
+    "data": "Typed arrays, shapes and numeric results",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.13\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:psf/requests",
+    "locators": [
+      "skills/skills/829/github",
+      "tools/tools/1123/github"
+    ],
+    "source": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/README.md",
+    "excerpt": "HTTP/1.1",
+    "analysis": "Requests handles HTTP transport and response decoding. A successful fetch can still contain an error page or irrelevant content, so a collector must validate the body before treating it as source evidence.",
+    "data": "Request URLs, headers, optional credentials and response bodies",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.10\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:pydantic/logfire-mcp",
+    "locators": [
+      "connectors/connectors/843/url",
+      "connectors/connectors/843/github"
+    ],
+    "source": "https://github.com/pydantic/logfire-mcp/blob/1e11c2ce193050a11fc956151a2adc78966518c1/README.md",
+    "excerpt": "repository is archived",
+    "analysis": "The pinned README retires the local STDIO implementation and points to the publisher’s hosted MCP setup. Reproducing an old local installation and connecting a current client require different deployment and authorization assumptions.",
+    "data": "Logfire telemetry and MCP queries",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.11\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test.",
+    "publisher_guide": "https://pydantic.dev/docs/logfire/guides/mcp-server/"
+  },
+  {
+    "id": "repo:pydantic/pydantic",
+    "locators": [
+      "tools/tools/555/github"
+    ],
+    "source": "https://github.com/pydantic/pydantic/blob/10737eebc71a7d079cbd8f8522315c912e89a029/README.md",
+    "excerpt": "Pydantic V2",
+    "analysis": "Pydantic Validation turns annotated Python models into validation constraints. Schema validation can catch field or type errors while leaving unsupported source claims untouched. The V1/V2 distinction matters when integrating existing schemas.",
+    "data": "Python objects, fields and validation errors",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "'>=3.11'",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:pydantic/pydantic-ai",
+    "locators": [
+      "tools/tools/555/source_url",
+      "_pending/MTZXi31eoN8.json#links",
+      "_pending/MTZXi31eoN8.json#description"
+    ],
+    "source": "https://github.com/pydantic/pydantic-ai/blob/170682c5e9efbdf6a46f07b117cefd8dd04463ca/README.md",
+    "excerpt": "typed end to end",
+    "analysis": "Pydantic AI orchestrates model interactions and optional capabilities. Its example grants a coding harness access to files and shell; those capabilities are separate from type validation and depend on what the host enables.",
+    "data": "Model requests, typed results and enabled tool inputs",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.11\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:pypa/pip",
+    "locators": [
+      "tools/tools/2978/github"
+    ],
+    "source": "https://github.com/pypa/pip/blob/0d0a297457c29ebde0dad0341ed66ca36ad7db67/README.rst",
+    "excerpt": "package installer",
+    "analysis": "pip installs packages from PyPI or another configured index. Choosing a package, resolving dependencies and checking artifact provenance are separate decisions; the installer alone does not establish a package’s safety.",
+    "data": "Package names, index configuration and distribution artifacts",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.10\"",
+    "static_checks": [
+      {
+        "file": "README.rst",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:pytest-dev/pytest",
+    "locators": [
+      "tools/tools/3306/github"
+    ],
+    "source": "https://github.com/pytest-dev/pytest/blob/f0b067d1921ab1fcb96aa484aa9ce0574e1fe8c0/README.rst",
+    "excerpt": "complex functional testing",
+    "analysis": "pytest uses ordinary assertions and exposes failure context. A test result only supports what its inputs and assertions cover; running an existing test suite would also execute project and plugin code.",
+    "data": "Tests, fixtures and failure reports",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.10\"",
+    "static_checks": [
+      {
+        "file": "README.rst",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:python-pillow/pillow",
+    "locators": [
+      "tools/tools/2692/github"
+    ],
+    "source": "https://github.com/python-pillow/pillow/blob/ed0ca1c4ccb01c3339aaef1e3a686ce88dff042d/README.md",
+    "excerpt": "image processing capabilities",
+    "analysis": "Pillow decodes image formats into pixel representations and provides image operations. Successful decoding is evidence about an image file, not the identity or accuracy of what the image depicts.",
+    "data": "Image files, pixel data and converted images",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.11\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:scrapy/scrapy",
+    "locators": [
+      "skills/skills/828/github",
+      "skills/skills/929/github",
+      "skills/skills/963/github",
+      "skills/skills/1070/github",
+      "skills/skills/1456/github",
+      "skills/skills/1507/github",
+      "skills/skills/3291/github"
+    ],
+    "source": "https://github.com/scrapy/scrapy/blob/d890731bd74d2da560df5d1e77e7004400fc1e82/README.rst",
+    "excerpt": "extract structured data",
+    "analysis": "Scrapy provides a crawler framework that produces structured records from pages. The spider determines selectors and item mapping; retrieving a page does not establish the quality or completeness of extracted records.",
+    "data": "URLs, responses and extracted fields",
+    "os": "Cross-platform per README",
+    "python_at_reviewed_revision": "\">=3.11\"",
+    "static_checks": [
+      {
+        "file": "README.rst",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "repo:tiangolo/fastapi",
+    "locators": [
+      "skills/skills/608/github",
+      "tools/tools/430/github",
+      "tools/tools/982/github"
+    ],
+    "source": "https://github.com/fastapi/fastapi/blob/1cdd87318767c3737a9d3afe8bea346f2892738a/README.md",
+    "excerpt": "standard Python type hints",
+    "analysis": "The legacy tiangolo URL resolves to the fastapi organization. Type-annotated endpoints define the API, while a server such as Uvicorn hosts the application. The two frozen records describe complementary runtime roles.",
+    "data": "Endpoint parameters, request bodies, response schemas",
+    "os": "Host OS compatibility not independently tested",
+    "python_at_reviewed_revision": "\">=3.11\"",
+    "static_checks": [
+      {
+        "file": "README.md",
+        "indicators": []
+      },
+      {
+        "file": "pyproject.toml",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Named text files only. No build, binary scan or runtime test."
+  },
+  {
+    "id": "tool:numpy",
+    "locators": [
+      "elements_index/elements/10980",
+      "tools/tools/3999"
+    ],
+    "same_publisher_analysis": "repo:numpy/numpy",
+    "source": "https://github.com/numpy/numpy/blob/744cbe9133741f740da7a548d1ef6f873c4b0fcf/README.md"
+  },
+  {
+    "id": "tool:requests",
+    "locators": [
+      "elements_index/elements/11079",
+      "tools/tools/4098"
+    ],
+    "same_publisher_analysis": "repo:psf/requests",
+    "source": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/README.md"
+  },
+  {
+    "id": "tool:pillow",
+    "locators": [
+      "elements_index/elements/9673",
+      "tools/tools/2692"
+    ],
+    "same_publisher_analysis": "repo:python-pillow/pillow",
+    "source": "https://github.com/python-pillow/pillow/blob/ed0ca1c4ccb01c3339aaef1e3a686ce88dff042d/README.md"
+  },
+  {
+    "id": "tool:pip",
+    "locators": [
+      "elements_index/elements/9959",
+      "tools/tools/2978"
+    ],
+    "same_publisher_analysis": "repo:pypa/pip",
+    "source": "https://github.com/pypa/pip/blob/0d0a297457c29ebde0dad0341ed66ca36ad7db67/README.rst"
+  },
+  {
+    "id": "tool:pytest",
+    "locators": [
+      "elements_index/elements/10287",
+      "tools/tools/3306"
+    ],
+    "same_publisher_analysis": "repo:pytest-dev/pytest",
+    "source": "https://github.com/pytest-dev/pytest/blob/f0b067d1921ab1fcb96aa484aa9ce0574e1fe8c0/README.rst"
+  },
+  {
+    "id": "tool:fastapi",
+    "locators": [
+      "elements_index/elements/7963",
+      "tools/tools/982"
+    ],
+    "same_publisher_analysis": "repo:tiangolo/fastapi",
+    "source": "https://github.com/fastapi/fastapi/blob/1cdd87318767c3737a9d3afe8bea346f2892738a/README.md"
+  },
+  {
+    "id": "tool:uvicorn",
+    "locators": [
+      "elements_index/elements/10442",
+      "tools/tools/3461"
+    ],
+    "same_publisher_analysis": "repo:encode/uvicorn",
+    "source": "https://github.com/Kludex/uvicorn/blob/36a5daab93e52bc570185a8e9dd0a860fca7724e/README.md"
+  },
+  {
+    "id": "tool:jupyter-ai",
+    "locators": [
+      "elements_index/elements/8566",
+      "tools/tools/1585"
+    ],
+    "same_publisher_analysis": "repo:jupyterlab/jupyter-ai",
+    "source": "https://github.com/jupyterlab/jupyter-ai/blob/63c2e541c87317720eaeb42cb94162bff8947074/README.md"
+  },
+  {
+    "id": "prompt:scheduled-summary-confirmation",
+    "locators": [
+      "elements_index/elements/12809",
+      "prompts/prompts/1516"
+    ],
+    "prompt_text": "Send the summary at 8:30 AM every morning",
+    "source_url": "https://www.youtube.com/watch?v=043s5796HD0",
+    "analysis": "Adds a recurring delivery time to the preceding portfolio summary. Time zone, market calendar and delivery channel determine when that instruction would run."
+  },
+  {
+    "id": "prompt:plain-english-portfolio-description",
+    "locators": [
+      "elements_index/elements/12810",
+      "prompts/prompts/1517"
+    ],
+    "prompt_text": "I own a Alphabet Inc, Apple Inc, Nvidia Corporation, Microsoft Corporation, Amazon.com, Meta Platforms, and Broadcom Inc",
+    "source_url": "https://www.youtube.com/watch?v=043s5796HD0",
+    "analysis": "Names seven holdings but supplies no quantities, basis, dates or account value. It can seed a watchlist; exposure and returns cannot be derived from names alone."
+  },
+  {
+    "id": "prompt:humanize-text-with-voice-calibration",
+    "locators": [
+      "elements_index/elements/12811",
+      "prompts/prompts/1518"
+    ],
+    "prompt_text": "Here's a sample of my writing for voice matching: [paste 2-3 paragraphs of your own writing]\nNow humanize this text: [paste AI text to humanize]",
+    "source_url": "https://www.youtube.com/watch?v=09zvIpBI-YM",
+    "analysis": "Separates a writing sample from the target text, providing a style reference while preserving two distinct input roles. Both are placeholders in the saved template."
+  },
+  {
+    "id": "prompt:codebase-architecture-analysis",
+    "locators": [
+      "elements_index/elements/12812",
+      "prompts/prompts/1519"
+    ],
+    "prompt_text": "analyze the source code structure of openclaw-channel-main. read through the entire codebase and give me: overall architecture and folder structure what the main plugin does and how it works key files and their responsibilities how the plugin is currently registered and initialized any dependencies or external integrations",
+    "source_url": "https://www.youtube.com/watch?v=0WEKa3gp7jI",
+    "analysis": "Asks for repository architecture, plugin registration and dependencies. A directory name alone cannot identify the publisher or establish initialization order without the actual source tree."
+  },
+  {
+    "id": "prompt:beta-update-and-ticket-filing",
+    "locators": [
+      "elements_index/elements/12814",
+      "prompts/prompts/1521"
+    ],
+    "prompt_text": "How's the beta going? Put together an update and file tickets for the top customer requests.",
+    "source_url": "https://www.youtube.com/watch?v=0mCRGaC20dI",
+    "analysis": "A beta summary is a read operation; filing issues writes project state. Ranking requests requires feedback data, a definition of priority and deduplication against existing tickets."
+  },
+  {
+    "id": "prompt:build-professional-business-website",
+    "locators": [
+      "prompts/prompts/1522"
+    ],
+    "prompt_text": "Build me a professional website for this business [paste all business info including name, address, phone, photos, reviews, hours].",
+    "source_url": "https://www.youtube.com/watch?v=0poe8IvH3Dk",
+    "analysis": "Business information, reviews and photos are supplied as one placeholder. An implementation needs to preserve attribution and distinguish actual opening hours from generated copy."
+  },
+  {
+    "id": "prompt:humanize-text-alternative",
+    "locators": [
+      "prompts/prompts/1523"
+    ],
+    "prompt_text": "Please humanize this text: [your text]",
+    "source_url": "https://www.youtube.com/watch?v=0vEkyRDkZm8",
+    "analysis": "Single-input rewrite template with no style exemplar. It belongs to the same humanizing workflow as the calibrated prompt but specifies a different input contract."
+  },
+  {
+    "id": "prompt:humanize-file",
+    "locators": [
+      "prompts/prompts/1524"
+    ],
+    "prompt_text": "Humanize the prose in docs/launch-post.md",
+    "source_url": "https://www.youtube.com/watch?v=0vEkyRDkZm8",
+    "analysis": "Targets an existing Markdown file. Rewriting prose must preserve paths, links and structural markup, and requires workspace file access."
+  },
+  {
+    "id": "prompt:voice-calibration",
+    "locators": [
+      "prompts/prompts/1525"
+    ],
+    "prompt_text": "/humanizer Here's a sample of my writing for voice matching: [paste 2-3 paragraphs of your own writing]",
+    "source_url": "https://www.youtube.com/watch?v=0vEkyRDkZm8",
+    "analysis": "This fragment supplies the voice reference for a slash invocation. It contains neither the target prose nor proof that a particular installed skill handles the command."
+  },
+  {
+    "id": "prompt:humanize-ai-text-with-voice-calibration",
+    "locators": [
+      "prompts/prompts/1526"
+    ],
+    "prompt_text": "Now humanize this text: [paste AI text to humanize]",
+    "source_url": "https://www.youtube.com/watch?v=0vEkyRDkZm8",
+    "analysis": "Provides the target-text half of the two-part voice-calibration example. Its relation to the preceding sample should be retained when comparing prompt variants."
+  }
+]

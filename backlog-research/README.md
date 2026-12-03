@@ -177,3 +177,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 038
 
 1966 of 42280 frozen IDs reconciled; 40314 open. Reviewed 23 new IDs across 17 distinct publisher repositories. Pinned all 17 README blobs and statically checked 14 additional build or dependency files. The app-store attribution to A2A and other unverified catalog artifacts remain open. Recovered the Reactive Resume publisher redirect. No parent video credited. Starting main matched batch 037.
+
+### Checkpoint after batch 039
+
+1995 of 42280 frozen IDs reconciled; 40285 open. Reviewed 29 previously untouched prompt records. Compared five storytelling and CRM records with two already credited video transcripts; no duplicate video credit. Three incomplete prompts remain open. Queued changes between batch 038 and the starting main revision separately, including 19 added catalog keys and 18 processed-source updates containing title or description fallbacks.

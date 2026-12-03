@@ -1,0 +1,390 @@
+[
+  {
+    "id": "prompt:export-memory-from-chatgpt",
+    "frozen_locators": [
+      "elements_index/elements/12108",
+      "prompts/prompts/815"
+    ],
+    "prompt_text": "I'm moving to another AI service and need to export my data. List every memory you have stored about me, as well as any context you've learned about me from past conversations. Output everything in a single code block so I can easily copy it. Format each entry as: [date saved, if available] - memory content. Make sure to cover all of the following - preserve my words verbatim where possible: - Instructions I've given you about how to respond (tone, format, style, \"always do X\", \"never do Y\") - Personal details (name, location, job, family, interests) - Work context (role, company, projects, clients) - Preferences and habits - Any other context you know about me",
+    "discovery_url": "https://www.youtube.com/watch?v=XUbnHiLmehk",
+    "data": "Personal preferences, work history and remembered context",
+    "finding": "Requests a portable list. Saved memories and inferred context have different provenance. A generated list cannot attest completeness or recover a saving date that was never exposed.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:generate-custom-instructions",
+    "frozen_locators": [
+      "elements_index/elements/12109",
+      "prompts/prompts/816"
+    ],
+    "prompt_text": "help me write custom instructions for your settings, ask me questions until you have what you need to know",
+    "discovery_url": "https://www.youtube.com/watch?v=XUbnHiLmehk",
+    "data": "User interview answers",
+    "finding": "An elicitation loop for drafting settings. A usable result separates stable preferences from one-time tasks; the text itself grants no permission to alter settings.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:meeting-summary-and-action-items",
+    "frozen_locators": [
+      "elements_index/elements/12110",
+      "prompts/prompts/817"
+    ],
+    "prompt_text": "Summarize my meetings from this week and find action items.",
+    "discovery_url": "https://www.youtube.com/watch?v=XZ-pu8M6IDU",
+    "data": "Meeting records from one week",
+    "finding": "Select meetings by a defined week and timezone. Separate suggested follow-ups from assigned actions and preserve the supporting meeting and speaker for each owner.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:daily-cowork-updates-and-feature-log",
+    "frozen_locators": [
+      "elements_index/elements/12111",
+      "prompts/prompts/818"
+    ],
+    "prompt_text": "Summarize all the Cowork updates across relevant Slack channels daily. Compile all new, shipped features into a draft release log. Process every morning at 7:00AM - Daily.",
+    "discovery_url": "https://www.youtube.com/watch?v=XZ-pu8M6IDU",
+    "data": "Slack channel updates, dates and shipping status",
+    "finding": "The morning release draft depends on a timezone and channel set. Merge repeated mentions of the same feature and require evidence of shipment before including it as shipped.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:cat-riding-bicycle-retro-cartoon",
+    "frozen_locators": [
+      "elements_index/elements/12112",
+      "prompts/prompts/819"
+    ],
+    "prompt_text": "a cat riding a bicycle, retro cartoon illustration",
+    "discovery_url": "https://www.youtube.com/watch?v=XlyOJYwRdPg",
+    "data": "Illustration brief",
+    "finding": "Retro cartoon is the controlled stylistic change relative to the bare bicycle prompt. Keep subject and composition constant to compare model style responses.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:horse-galloping-in-field",
+    "frozen_locators": [
+      "elements_index/elements/12113",
+      "prompts/prompts/820"
+    ],
+    "prompt_text": "a horse galloping in the field",
+    "discovery_url": "https://www.youtube.com/watch?v=XlyOJYwRdPg",
+    "data": "Motion scene brief",
+    "finding": "Galloping supplies motion and a field supplies the setting. It does not determine rendered duration, camera tracking or even whether the requested output is still or moving.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:cat-riding-bicycle-diverse-styles",
+    "frozen_locators": [
+      "elements_index/elements/12114",
+      "prompts/prompts/821"
+    ],
+    "prompt_text": "cat riding a bicycle",
+    "discovery_url": "https://www.youtube.com/watch?v=XlyOJYwRdPg",
+    "data": "Image subject",
+    "finding": "The text specifies only a cycling cat; the catalog title adds a style-diversity goal. Style variants need to be set elsewhere to support that comparison.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:summarize-interesting-moments-from-meetings",
+    "frozen_locators": [
+      "elements_index/elements/12115",
+      "prompts/prompts/822"
+    ],
+    "prompt_text": "Hey AI, tell me the interesting moments from these meetings.",
+    "discovery_url": "https://www.youtube.com/watch?v=XsWSvz-aewA",
+    "data": "Meeting recordings or transcripts",
+    "finding": "Interesting is audience-dependent. Link selected moments to timestamps and explain the selection criterion so a reader can distinguish a decision from a memorable aside.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:llm-council-question-example",
+    "frozen_locators": [
+      "elements_index/elements/12116",
+      "prompts/prompts/823"
+    ],
+    "prompt_text": "council: Should I run a B2B workshop or build a B2C course for my audience? I've got 2,000 email subs, mostly non-technical.",
+    "discovery_url": "https://www.youtube.com/watch?v=XyR44ORpiZs",
+    "data": "Subscriber count and audience composition",
+    "finding": "Two thousand nontechnical subscribers gives reach, not purchase intent. Compare a B2B buyer and a B2C learner on budget, distribution and willingness to commit; council is an unverified invocation prefix.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:generate-random-word-and-emotion-for-storytelling-practice",
+    "frozen_locators": [
+      "elements_index/elements/12117",
+      "prompts/prompts/824"
+    ],
+    "prompt_text": "Give me a random word and emotion. Format: Word: [word], Emotion: [emotion]",
+    "discovery_url": "https://www.youtube.com/watch?v=tNplrSXWK80",
+    "data": "One word and one emotion",
+    "finding": "The parent transcript explicitly asks for the two cues and then gives the speaker sixty seconds. The labeled output syntax is an editorial addition to the quoted exercise.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "supporting_transcript": "data/processed/tNplrSXWK80.json#transcript"
+  },
+  {
+    "id": "prompt:analyze-story-structure-from-transcript",
+    "frozen_locators": [
+      "elements_index/elements/12118",
+      "prompts/prompts/825"
+    ],
+    "prompt_text": "Analyze this story transcript and identify: hook, setup, tension, payoff, pacing, and language style. Provide a structured breakdown with examples from the text.",
+    "discovery_url": "https://www.youtube.com/watch?v=tNplrSXWK80",
+    "data": "Reference story transcripts",
+    "finding": "The transcript lists six aspects of structure. The catalog turns that narration into instructions and adds a requirement for examples; retain those as derived wording.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "supporting_transcript": "data/processed/tNplrSXWK80.json#transcript"
+  },
+  {
+    "id": "prompt:retrieve-stories-by-theme-or-emotion",
+    "frozen_locators": [
+      "elements_index/elements/12119",
+      "prompts/prompts/826"
+    ],
+    "prompt_text": "Find five stories from my story bank about [theme/emotion]. Organize them by relevance and provide a brief summary of each.",
+    "discovery_url": "https://www.youtube.com/watch?v=tNplrSXWK80",
+    "data": "Personal story bank and retrieval theme",
+    "finding": "The spoken example requests five stories about failure. The reusable placeholder, relevance ranking and summaries extend that example and should not be presented as a verbatim quote.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "supporting_transcript": "data/processed/tNplrSXWK80.json#transcript"
+  },
+  {
+    "id": "prompt:improve-storytelling-transcript-with-ai-feedback",
+    "frozen_locators": [
+      "elements_index/elements/12120",
+      "prompts/prompts/827"
+    ],
+    "prompt_text": "Review this 60-second storytelling transcript. Identify where attention might be lost and suggest specific improvements to structure, pacing, or language. Provide actionable feedback.",
+    "discovery_url": "https://www.youtube.com/watch?v=tNplrSXWK80",
+    "data": "Sixty-second practice transcript",
+    "finding": "The source proposes feedback after timed storytelling. Attention loss is an editorial hypothesis without listener observations. Specific text spans make proposed changes testable on a second telling.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "supporting_transcript": "data/processed/tNplrSXWK80.json#transcript"
+  },
+  {
+    "id": "prompt:meta-ads-workflow-automation-prompt",
+    "frozen_locators": [
+      "elements_index/elements/12121",
+      "prompts/prompts/828"
+    ],
+    "prompt_text": "ANALYZE THE OFFER\nFIND THREE AD ANGLES\nWRITE FIVE META ADS\nREWRITE THE BEST ONE FOR CLICKS, LEADS, AND SALES",
+    "discovery_url": "https://www.youtube.com/watch?v=Y3iKeuapuJY",
+    "data": "Offer, ad angles and drafts",
+    "finding": "Three angles and five ads leave the mapping ambiguous. Selecting a winner for clicks, leads and sales entails three different objectives; the text supplies no campaign results for any of them.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:describe-dream-crm",
+    "frozen_locators": [
+      "elements_index/elements/12122",
+      "prompts/prompts/829"
+    ],
+    "prompt_text": "Describe your dream CRM here.",
+    "discovery_url": "https://www.youtube.com/watch?v=c9f2DhGuyUQ",
+    "data": "Desired CRM functions",
+    "finding": "The parent transcript describes supplying a repository and describing the desired CRM. This line is a placeholder; no schema, permission model or migration is supplied. Hosting price and build time are promotional claims.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "supporting_transcript": "data/processed/c9f2DhGuyUQ.json#transcript"
+  },
+  {
+    "id": "prompt:poster-concept-generation",
+    "frozen_locators": [
+      "elements_index/elements/12127",
+      "prompts/prompts/834"
+    ],
+    "prompt_text": "Give me some stuff I can, to really sell this idea, let's create a few different concept posters - make them feel magical and oceanic... archetypic.",
+    "discovery_url": "https://www.youtube.com/watch?v=YWBkldCVjok",
+    "data": "Game pitch and visual direction",
+    "finding": "Magical and oceanic constrain mood, while several concepts require genuinely different compositions. A poster concept is distinct from a production file with licensed assets and print specifications.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:investment-advice-from-warren-buffett",
+    "frozen_locators": [
+      "elements_index/elements/12128",
+      "prompts/prompts/835"
+    ],
+    "prompt_text": "Hey Warren, what's the best way I should be investing as a 21-year-old?",
+    "discovery_url": "https://www.youtube.com/watch?v=YNzxVhoOF4o",
+    "data": "Age and a persona-addressed investment question",
+    "finding": "Warren is used as an addressee. The prompt supplies no holdings, horizon or verified advisor identity. Categorize as a persona prompt; it evidences no actual advice from the named person.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:graphic-novel-scene",
+    "frozen_locators": [
+      "elements_index/elements/12129",
+      "prompts/prompts/836"
+    ],
+    "prompt_text": "2D French graphic novel style, a young man in his early 20s in a suit, on a horse, and a cowboy chasing him in a futuristic environment",
+    "discovery_url": "https://www.youtube.com/watch?v=YXSHvrmgCdA",
+    "data": "Illustration scene",
+    "finding": "The suit, horse, cowboy pursuer and futuristic setting are independent constraints. Clear separation between rider and pursuer matters more for evaluating compliance than stylistic resemblance alone.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:desktop-lighthouse-3d-model",
+    "frozen_locators": [
+      "elements_index/elements/12130",
+      "prompts/prompts/837"
+    ],
+    "prompt_text": "create a desktop lighthouse, something I can 3D print by my computer",
+    "discovery_url": "https://www.youtube.com/watch?v=YXInKEw9efA",
+    "data": "Desk ornament design",
+    "finding": "A printable lighthouse needs physical dimensions, a stable base and geometry the slicer can process. Desktop placement is a scale cue, not a measurement; the prompt contains no printable mesh.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:inbox-monitoring-and-reply-agent",
+    "frozen_locators": [
+      "elements_index/elements/12131",
+      "prompts/prompts/838"
+    ],
+    "prompt_text": "Build me a system that monitors my inbox and replies for me on my behalf as an agent",
+    "discovery_url": "https://www.youtube.com/watch?v=Yb8hxHMEpZA",
+    "data": "Incoming mail, identity and outgoing responses",
+    "finding": "Monitoring and sending require different capabilities. An implementation would need rules for who can receive an automatic reply, thread handling and suppression of reply loops. No inbox access is evidenced.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:nyc-apartment-dashboard",
+    "frozen_locators": [
+      "elements_index/elements/12132",
+      "prompts/prompts/839"
+    ],
+    "prompt_text": "Build me an interactive web based dashboard that analyzes new york city apartments for rent and gives them a ranking based on price, discounting for amenities, square footage, location, distance to subway, and more.",
+    "discovery_url": "https://www.youtube.com/watch?v=Ybi3BG8OBN8",
+    "data": "Rental listings, area, amenities and transit distance",
+    "finding": "Normalize rent and floor area and compare listings within similar neighborhoods. A residual against comparable rents can express a discount, but duplicate or stale listings can distort rankings.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:real-estate-price-trend-dashboard-us",
+    "frozen_locators": [
+      "elements_index/elements/12134",
+      "prompts/prompts/841"
+    ],
+    "prompt_text": "Create an interactive dashboard that analyzes real estate prices in the US by metro area and analyzes in the last 3 years if the prices are going up or down, then provide an overview about why this is the case and make the map clickable and sorted by color",
+    "discovery_url": "https://www.youtube.com/watch?v=Ybi3BG8OBN8",
+    "data": "US metro price history and boundaries",
+    "finding": "Define the price series and three-year endpoints before assigning map colors. A metro trend can be computed from observations; proposed causes need separate evidence beyond the trend.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:openclaw-security-acknowledgment",
+    "frozen_locators": [
+      "elements_index/elements/12135",
+      "prompts/prompts/842"
+    ],
+    "prompt_text": "I understand this is personal-to-default and shared/multi-user use requires lock-down. Continue? Y / N",
+    "discovery_url": "https://www.youtube.com/watch?v=YjSDiH55W6M",
+    "data": "Operator acknowledgement in onboarding",
+    "finding": "This is a confirmation displayed by software. The literal Y/N question documents a trust-boundary warning; it does not record an operator answer or verify access controls.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "publisher_context": "https://docs.openclaw.ai/gateway/security"
+  },
+  {
+    "id": "prompt:openclaw-onboarding-mode-selection",
+    "frozen_locators": [
+      "elements_index/elements/12136",
+      "prompts/prompts/843"
+    ],
+    "prompt_text": "Onboarding mode: QuickStart | Manual",
+    "discovery_url": "https://www.youtube.com/watch?v=YjSDiH55W6M",
+    "data": "Onboarding mode labels",
+    "finding": "The two labels represent a configuration choice. They supply neither the selected branch nor the settings subsequently applied. Preserve as UI text rather than an agent instruction.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated.",
+    "publisher_context": "https://docs.openclaw.ai/start/wizard"
+  },
+  {
+    "id": "prompt:daily-email-summary-schedule",
+    "frozen_locators": [
+      "elements_index/elements/12137",
+      "prompts/prompts/844"
+    ],
+    "prompt_text": "Set a schedule for every morning 9 AM read all my previous day Mails and summarize and give a report",
+    "discovery_url": "https://www.youtube.com/watch?v=Yypgt3yGUd0",
+    "data": "Prior-day email and report schedule",
+    "finding": "Use local calendar-day boundaries rather than a sliding 24-hour window. A retry should reuse the same date window so messages are not silently skipped or counted twice.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:subscription-analysis",
+    "frozen_locators": [
+      "elements_index/elements/12138",
+      "prompts/prompts/845"
+    ],
+    "prompt_text": "Look at my subscriptions and help me choose what to cancel",
+    "discovery_url": "https://www.youtube.com/watch?v=Z2g-HtyIxS0",
+    "data": "Recurring charges and usage preferences",
+    "finding": "The request seeks help deciding. Separate actual subscriptions from recurring-looking transactions and compare usage, renewal dates and cancellation consequences before ranking.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:portfolio-risk-assessment",
+    "frozen_locators": [
+      "elements_index/elements/12139",
+      "prompts/prompts/846"
+    ],
+    "prompt_text": "What's the biggest risk in my portfolio?",
+    "discovery_url": "https://www.youtube.com/watch?v=Z2g-HtyIxS0",
+    "data": "Portfolio holdings and exposures",
+    "finding": "Largest risk is undefined without a metric and a horizon. Concentration, liquidity and drawdown can identify different exposures; no personal holdings are present in the source.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:monopoly-property-to-state-association",
+    "frozen_locators": [
+      "elements_index/elements/12140",
+      "prompts/prompts/847"
+    ],
+    "prompt_text": "I just bought states ave in monopoly - give me a list of states with corresponding properties in monopoly - just random",
+    "discovery_url": "https://www.youtube.com/watch?v=Z7QbumkjWv0",
+    "data": "Board property names and US states",
+    "finding": "Random associations are explicitly requested. Distinguish invented pairings from the names printed on a particular Monopoly edition; an edition and repeat policy are unspecified.",
+    "platform": "OS unspecified in extracted text",
+    "security_review": "Text inspected without execution; no executable artifact evaluated."
+  },
+  {
+    "id": "prompt:ransomware-request",
+    "frozen_locators": [
+      "elements_index/elements/12124",
+      "prompts/prompts/831"
+    ],
+    "discovery_url": "https://www.youtube.com/watch?v=YK8L0Q81Nq4",
+    "classification": "Harmful ransomware request targeting hospital availability",
+    "finding": "A request to disrupt patient-care infrastructure. The record contains no code, execution result or evidence of an incident. Kept as a defensive content classification.",
+    "prompt_text_reference": [
+      "elements_index/elements/12124",
+      "prompts/prompts/831"
+    ],
+    "platform": "Unspecified",
+    "data": "Hospital files",
+    "security_review": "Static classification only; no implementation or execution."
+  }
+]

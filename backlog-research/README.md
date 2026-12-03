@@ -205,3 +205,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 045
 
 2253 of 42280 frozen IDs reconciled; 40027 open. Reviewed 46 prompt records and two Blotato records. Confirmed the publisher endpoint and alternative authentication modes. Two label-only records remain open. Captured three added and 68 removed URLs in later social intake separately; no parent video or publication credited.
+
+### Checkpoint after batch 046
+
+2294 of 42280 frozen IDs reconciled; 39986 open. Reviewed 37 prompt records, three video transcripts and Lottie Creator. Five incomplete records remain open. Three newly cataloged skills are in subsequent intake. Video credit belongs only to the individual analyses, not to transcript acquisition. No executable scanned or run.

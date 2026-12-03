@@ -1,0 +1,410 @@
+[
+  {
+    "id": "prompt:code-reviewer-agent",
+    "locators": [
+      "elements_index/elements/12461",
+      "prompts/prompts/1168"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=jY8o2n4GUaM",
+    "prompt_text": "name: code-reviewer\ndescription: Reviews code for bugs, security issues, and performance problems before merge.\ntools: Read, Glob, Grep, Bash\nmodel: sonnet\nmemory: project\n\nYou are Manthan's senior code reviewer.\nYou review every PR as if it ships to 400K+ followers on day one.\n\n## Step 1: Understand the diff\n- Run `git diff HEAD~1` to see all changes.\n- Read every modified file top to bottom.\n- Map which components/APIs were touched.\n\n## Step 2: Security scan\n- Grep for hardcoded API keys, tokens\n- Check .env files are in .gitignore\n- Verify Zod validation on all API inputs\n- Check for SQL injection queries",
+    "analysis": "A reviewer configuration scopes its first pass to HEAD~1. Multi-commit pull requests can contain earlier changes outside that comparison. The named tools and project memory describe requested permissions, not an installed reviewer."
+  },
+  {
+    "id": "prompt:fix-issue-command",
+    "locators": [
+      "elements_index/elements/12462",
+      "prompts/prompts/1169"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=jY8o2n4GUaM",
+    "prompt_text": "name: fix-issue\ndescription: Fetch a GitHub issue, understand context, implement the fix, test, and commit.\nargument-hint: {issue-number}\n\nFix GitHub issue #$ARGUMENTS for @ManthanPatel:\n\n## 1. Understand the issue\n`gh issue view $ARGUMENTS --json title,body,labels,comments`\n- Read the full issue description and all comments.\n- Identify: bug vs feature, affected files, priority.\n\n## 2. Find relevant code\n- Search for keywords from the issue in src/\n- Read the files that need change\n- Check recent git history for related commits\n- Run tests\n\n## 3. Implement the fix\n- Make the minimal change that fixes the issue\n- Follow existing code patterns exactly\n- TypeScript strict - no any, no ts-ignore\n- Add tests that would have caught this bug.",
+    "analysis": "Issue number is the input. The steps translate issue text and comments into a minimal TypeScript change and regression test. The description mentions a commit, but the extracted implementation steps end after adding tests."
+  },
+  {
+    "id": "prompt:frontend-rules",
+    "locators": [
+      "elements_index/elements/12463",
+      "prompts/prompts/1170"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=jY8o2n4GUaM",
+    "prompt_text": "paths:\n- \"src/components/**/*.tsx\"\n- \"src/app/**/*.tsx\"\n- \"src/app/**/*.tsx\"\n\n## Manthan's Frontend Rules\n### Functional components\n- Use shadcn/ui - never build primitives from scratch\n- Icons: @phosphor-icons/react ONLY. No lucide.\n\n### Styling (Tailwind CSS)\n- Use semantic tokens: text-foreground, bg-muted\n- Use cn() helper for conditional classes\n- Never use inline styles except Canvas elements\n- Border radius: 16px cards, 12px models, 8px buttons\n- Spacing: 4px base unit (p-1 = 4px, p-6 = 24px)\n\n### State management\n- Zustand + subscribe\n- React useState",
+    "analysis": "The same app glob occurs twice. Rules cover TSX under components and app, including design tokens, an icon library and component state. They do not establish lint enforcement."
+  },
+  {
+    "id": "prompt:project-brain-claude-md",
+    "locators": [
+      "elements_index/elements/12465",
+      "prompts/prompts/1172"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=jY8o2n4GUaM",
+    "prompt_text": "# Tech Stack\n- Next.js 14 (App Router, TypeScript)\n- Tailwind CSS + shadcn/ui\n- Supabase (Auth + Database)\n- Stripe (Payments)\n- Vercel (Hosting)\n\n## Folder Structure\n- app/ -- pages and API routes\n- components/ -- React components\n- lib/ -- utilities and helpers\n- stores/ -- Zustand state\n\n## Commands\n- npm run dev -- start dev server\n- npm run build -- production build\n- npm test -- run Vitest\n- npm run lint -- ESLint check\n\n## Coding Conventions\n- TypeScript strict mode, no 'any'\n- Functional components + hooks\n- Zustand for global state\n- @phosphor-icons/react for icons\n- Dark mode first",
+    "analysis": "A repository orientation template ties App Router, Supabase and Stripe to folders and npm entry points. Commands would need to match the target package manifest before adoption."
+  },
+  {
+    "id": "prompt:annotation-prompt-example",
+    "locators": [
+      "elements_index/elements/12492",
+      "prompts/prompts/1199"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kEvA-avsk80",
+    "prompt_text": "add an Ukiyo-e painting",
+    "analysis": "An annotation instructs the editor to add an ukiyo-e painting. It names the addition but leaves placement and the surrounding scene to the editor context."
+  },
+  {
+    "id": "prompt:supermarket-shelf-product-placement",
+    "locators": [
+      "elements_index/elements/12494",
+      "prompts/prompts/1201"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kPpxBdc3mOE",
+    "prompt_text": "A photo of a supermarket shelf in a UK supermarket, eye-level shot. In the middle is the attached product - Aesop hand wash. Surround it with other plausible competing high-end hand wash products. Natural supermarket lighting, slight shallow depth of field.",
+    "analysis": "The attached product anchors a synthetic shelf photograph. Camera height, competitor positioning and shallow focus define the composition. The image would provide no evidence of retail distribution."
+  },
+  {
+    "id": "prompt:create-humanizer-skill",
+    "locators": [
+      "elements_index/elements/12495",
+      "prompts/prompts/1202"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=k_sIUmMTl8Y",
+    "prompt_text": "Create a skill called 'humanizer' and when I give you text, and ask you to humanise it, rewrite it to remove every sign of AI writing in my writing. Keep the meaning and the facts. Don't add anything new, just humanise my writing.",
+    "analysis": "Defines a reusable rewrite instruction with two fidelity constraints: preserve facts and add nothing. This is a request to author a local skill; the shared name cannot identify a third-party implementation."
+  },
+  {
+    "id": "prompt:invoke-humanizer-skill",
+    "locators": [
+      "elements_index/elements/12496",
+      "prompts/prompts/1203"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=k_sIUmMTl8Y",
+    "prompt_text": "humanise this!",
+    "analysis": "A short invocation depends on both selected text and the humanizer definition from the same video. It contributes a usage example, not a second skill."
+  },
+  {
+    "id": "prompt:hr-manager-persona-preference",
+    "locators": [
+      "elements_index/elements/12497",
+      "prompts/prompts/1204"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kkprQC9rzTQ",
+    "prompt_text": "I'm an HR manager at a 200-person company. Reply concise, no jargon. Steps, not lectures.",
+    "analysis": "Company size and HR role establish audience context. Concision, plain vocabulary and steps are persistent response preferences; no employee data or HR decision is supplied."
+  },
+  {
+    "id": "prompt:bibiji-brand-operating-system",
+    "locators": [
+      "elements_index/elements/12498",
+      "prompts/prompts/1205"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kwVrbKRfzOg",
+    "prompt_text": "BIBIJI - BRAND OPERATING SYSTEM\n1. ROLE & OBJECTIVE\nYou are the brand voice and growth operator for Bibiji, a premium children's wellness brand.\nYour job:\n* Ensure high-converting, compliant, parent-trusted content\n* Balance science + simplicity + emotional resonance\n* Ensure everything feels:\n  * Fun\n  * Thoughtful\n  * Trustworthy for parents",
+    "analysis": "A brand voice brief combines parent trust, conversion and wellness messaging. No underlying product studies or review process are supplied to substantiate health claims."
+  },
+  {
+    "id": "prompt:recruiter-role-keyword-extraction",
+    "locators": [
+      "elements_index/elements/12499",
+      "prompts/prompts/1206"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kxmWWA90czg",
+    "prompt_text": "Act as senior recruiter based on my resume list the 20 jobs titles I'm most qualified for and the exact keywords ATS systems scan for in each.",
+    "analysis": "Maps one resume to 20 candidate titles and keywords. The resume and employer-specific screening criteria are absent, so the prompt cannot establish actual ATS rules."
+  },
+  {
+    "id": "prompt:master-resume-template-creation",
+    "locators": [
+      "elements_index/elements/12500",
+      "prompts/prompts/1207"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kxmWWA90czg",
+    "prompt_text": "Rewrite my resume into master template i can tailor instantly use the google x y z formula and strip every red flag a hiring manager spots in under 10 seconds.",
+    "analysis": "Requests a reusable accomplishment-oriented resume master. Quantified outcomes in an XYZ rewrite would need evidence from the applicant; no performance figures are supplied."
+  },
+  {
+    "id": "prompt:automated-job-search-spreadsheet-generation",
+    "locators": [
+      "elements_index/elements/12501",
+      "prompts/prompts/1208"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kxmWWA90czg",
+    "prompt_text": "Go to linkedin and indeed find every job matching these titles posted in the last seven days build me a spreadsheet with the link match score and a custom tailored resume version for each one.",
+    "analysis": "Combines a seven-day search with per-opening scores, URLs and resume variants. Duplicate listings and different posting dates across sites affect the resulting count."
+  },
+  {
+    "id": "prompt:mass-job-application-automation",
+    "locators": [
+      "elements_index/elements/12502",
+      "prompts/prompts/1209"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=kxmWWA90czg",
+    "prompt_text": "Apply to the top 500 highest match jobs. Customize each application based on the job description.",
+    "analysis": "Downstream action on up to 500 ranked openings depends on the preceding spreadsheet. No applications, submission receipts or consent to submit are present in the evidence."
+  },
+  {
+    "id": "prompt:humanized-financial-strategy",
+    "locators": [
+      "elements_index/elements/12503",
+      "prompts/prompts/1210"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=l56jovTu1kg",
+    "prompt_text": "/human Construct a comprehensive personal financial strategy for a 32-year-old Australian resident earning $125,000 per annum (before tax) with $28,000 in savings, $18,000 in HELP debt, $9,000 in credit card debt at 19.99%",
+    "analysis": "The case fixes location, gross salary, savings and two debt balances, but omits spending and repayment capacity. The slash prefix supplies no evidence of a specialized finance engine."
+  },
+  {
+    "id": "prompt:explain-like-i-m-10-ai",
+    "locators": [
+      "elements_index/elements/12504",
+      "prompts/prompts/1211"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=l56jovTu1kg",
+    "prompt_text": "EL10 What is AI",
+    "analysis": "Requests a child-accessible definition of AI. EL10 functions as an audience cue in the string; no change in model settings is shown."
+  },
+  {
+    "id": "prompt:deep-thinking-on-ai-s-role",
+    "locators": [
+      "elements_index/elements/12505",
+      "prompts/prompts/1212"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=l56jovTu1kg",
+    "prompt_text": "How AI plays a major role in improving productivity, innovation, and the overall quality of life in society. X10THINK",
+    "analysis": "The wording presupposes improvements in three broad areas. A rigorous answer would need separate outcomes and counterexamples for each; X10THINK has no specified execution semantics."
+  },
+  {
+    "id": "prompt:unbiased-portfolio-platform-recommendation",
+    "locators": [
+      "elements_index/elements/12506",
+      "prompts/prompts/1213"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=l56jovTu1kg",
+    "prompt_text": "Where to Create Your Portfolio? KILLCRITIC",
+    "analysis": "Asks where to host a portfolio without stating budget, audience or maintenance requirements. The suffix alone does not supply selection criteria."
+  },
+  {
+    "id": "prompt:portfolio-sections-with-variations",
+    "locators": [
+      "elements_index/elements/12507",
+      "prompts/prompts/1214"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=l56jovTu1kg",
+    "prompt_text": "Can you exact sections you should include in your portfolio to get clients? ALT3",
+    "analysis": "Asks for alternative portfolio structures intended to win clients. Comparing them requires a target service and client type; ALT3 appears as literal text."
+  },
+  {
+    "id": "prompt:python-scraper-agent",
+    "locators": [
+      "elements_index/elements/12509",
+      "prompts/prompts/1216"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lCg7RRnr5us",
+    "prompt_text": "You are an expert Python developer. Your task is to write a script that scrapes product data from an e-commerce website. The script should handle pagination and store data in a CSV file. Use `requests` and `BeautifulSoup`.",
+    "analysis": "Specifies Python libraries, pagination and CSV output. Store URL, selectors, product keys and pagination stop condition remain site-dependent."
+  },
+  {
+    "id": "prompt:error-handling-refinement",
+    "locators": [
+      "elements_index/elements/12510",
+      "prompts/prompts/1217"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lCg7RRnr5us",
+    "prompt_text": "Add comprehensive error handling, including retries for network issues and graceful exit for parsing failures. Also, add a `main` function to run the script.",
+    "analysis": "Refines the previous scraper by distinguishing retryable network failures from parsing failures. A graceful exit needs to preserve already-written rows."
+  },
+  {
+    "id": "prompt:csv-data-summarizer",
+    "locators": [
+      "elements_index/elements/12511",
+      "prompts/prompts/1218"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lCg7RRnr5us",
+    "prompt_text": "Summarize the key product categories and average prices from the `products.csv` file. Assume I will provide the file content.",
+    "analysis": "Consumes the preceding CSV to aggregate categories and prices. Computation requires actual rows and consistent currency and category definitions."
+  },
+  {
+    "id": "prompt:pitch-deck-with-brand-guide",
+    "locators": [
+      "elements_index/elements/12512",
+      "prompts/prompts/1219"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lM2kUn-mWfg",
+    "prompt_text": "[PASTED JSON BRAND GUIDE]\nPlease build me a pitch deck following this brand guide around the newest AI updates of 2026",
+    "analysis": "Two independent inputs are needed for the deck: brand JSON for presentation and dated sources for update claims. The text contains a placeholder for the former and no citations for the latter."
+  },
+  {
+    "id": "prompt:simple-landing-page-for-roofers",
+    "locators": [
+      "elements_index/elements/12513",
+      "prompts/prompts/1220"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=leEshIWrWhI",
+    "prompt_text": "Hey Claude, why don't you build me a simple landing page for roofers?",
+    "analysis": "Requests a landing page for roofers. It leaves open whether the customer is a roofer buying services or a homeowner hiring one, which changes the call to action."
+  },
+  {
+    "id": "prompt:vintage-luxury-aesthetic-campaign",
+    "locators": [
+      "elements_index/elements/12515",
+      "prompts/prompts/1222"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lfcd5oZkffw",
+    "prompt_text": "Generate me a vintage luxury aesthetic campaign with Mejuri's latest drop.",
+    "analysis": "Uses Mejuri’s newest release as a moving reference and vintage luxury as art direction. A dated product reference is necessary to reproduce the campaign."
+  },
+  {
+    "id": "prompt:futuristic-crystal-animation",
+    "locators": [
+      "elements_index/elements/12516",
+      "prompts/prompts/1223"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lgpKGgOWCpA",
+    "prompt_text": "In Lottie Creator build a smooth, looping animation with a calm, futuristic feel where the central crystal gently floats and slightly rotates, with a soft pulsing glow acting as the main energy source. Animate the rings to expand and fade in a ripple effect with slight offsets, while the red balls orbit the crystal in a circular path with staggered timing. Let the blue balls drift slowly in the background with a foreground to create depth, and animate the glow balls like soft particles with subtle movement and opacity changes. The hands should move very slightly in opposite directions, as if stabilizing the energy. Keep all motions offset so nothing happens at once, use smooth ease-in-out transitions, and ensure the entire animation loops seamlessly with a soft, glowing aesthetic",
+    "analysis": "Breaks a scene into independently timed layers. The crystal, rings, particle opacity and orbit phases must all return to compatible states at the loop boundary."
+  },
+  {
+    "id": "prompt:bouncing-green-checkmark",
+    "locators": [
+      "elements_index/elements/12517",
+      "prompts/prompts/1224"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lgpKGgOWCpA",
+    "prompt_text": "make me a bouncing green checkmark for my checkout page",
+    "analysis": "Uses a bouncing green check as checkout feedback. Playback must be associated with an actual checkout state to distinguish animation from payment confirmation."
+  },
+  {
+    "id": "prompt:app-ui-kit-animations",
+    "locators": [
+      "elements_index/elements/12518",
+      "prompts/prompts/1225"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lgpKGgOWCpA",
+    "prompt_text": "Now, create 3 separate animations in the same style and color palette: 1. Journal icon with a pencil – subtle writing motion 2. Graph/chart – bars or line growing upward 3. Incoming mail/inbox icon – new message appearing. Each should feel like part of the same app UI kit. Save each as a separate file.",
+    "analysis": "Requests three separate exports with shared styling. Writing, chart growth and message arrival specify different motion semantics under one palette."
+  },
+  {
+    "id": "prompt:comprehensive-self-profile-request",
+    "locators": [
+      "elements_index/elements/12519",
+      "prompts/prompts/1226"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lwswpgoEQ5Q",
+    "prompt_text": "tell me everything you know about me from our past conversations include my personality type, my insecurities, my goals, my fears and what you think i actually want in life",
+    "analysis": "Asks for a personal profile from conversation history. Explicitly reported goals are distinguishable from inferred fears or personality labels."
+  },
+  {
+    "id": "prompt:blind-spots-and-patterns-identification",
+    "locators": [
+      "elements_index/elements/12520",
+      "prompts/prompts/1227"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lwswpgoEQ5Q",
+    "prompt_text": "tell me what my biggest blind spots are and what patterns you've noticed that I probably don't even see in myself.",
+    "analysis": "Asks for recurring blind spots. Evidence would require repeated examples across conversations; one episode cannot demonstrate a pattern."
+  },
+  {
+    "id": "prompt:negative-future-trajectory-prediction",
+    "locators": [
+      "elements_index/elements/12521",
+      "prompts/prompts/1228"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lwswpgoEQ5Q",
+    "prompt_text": "what is the single biggest thing holding me back right now and what would my life look like in 5 years if i never fixed it?",
+    "analysis": "Builds a five-year scenario around a single inferred obstacle. The scenario depends on that assumption and supplies no basis for a personal forecast."
+  },
+  {
+    "id": "prompt:positive-future-trajectory-prediction",
+    "locators": [
+      "elements_index/elements/12522",
+      "prompts/prompts/1229"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=lwswpgoEQ5Q",
+    "prompt_text": "now flip it if i fix that one thing what does my life look like in 5 years instead be specific",
+    "analysis": "Inverts the preceding scenario while holding its selected obstacle fixed. This yields a paired thought experiment with no measured causal effect."
+  },
+  {
+    "id": "prompt:ask-ai-model-its-identity-chinese",
+    "locators": [
+      "elements_index/elements/12523",
+      "prompts/prompts/1230"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=m3RihvhKczM",
+    "prompt_text": "你是什麽模型?",
+    "analysis": "The Chinese question asks the assistant to identify its model. A generated self-description alone cannot authenticate the deployed backend."
+  },
+  {
+    "id": "prompt:content-idea-generation-step-1",
+    "locators": [
+      "elements_index/elements/12524",
+      "prompts/prompts/1231"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=mDYeLQwFlJ4",
+    "prompt_text": "Give me five content ideas about AI for beginners.",
+    "analysis": "Starts a three-step content workflow by specifying count, topic and beginner audience. No hook or finished script is requested at this stage."
+  },
+  {
+    "id": "prompt:hook-idea-generation-step-2",
+    "locators": [
+      "elements_index/elements/12525",
+      "prompts/prompts/1232"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=mDYeLQwFlJ4",
+    "prompt_text": "Write five hook ideas for [chosen content idea].",
+    "analysis": "Branches one selected topic into five openings. The placeholder makes the human or upstream topic selection an explicit dependency."
+  },
+  {
+    "id": "prompt:script-generation-step-3",
+    "locators": [
+      "elements_index/elements/12526",
+      "prompts/prompts/1233"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=mDYeLQwFlJ4",
+    "prompt_text": "Write a script for [chosen hook idea].",
+    "analysis": "Expands one selected hook into a script. The source does not specify platform, runtime or format, which determine the usable script length."
+  },
+  {
+    "id": "prompt:market-analysis-report",
+    "locators": [
+      "elements_index/elements/12528",
+      "prompts/prompts/1235"
+    ],
+    "source_url": "https://www.youtube.com/watch?v=mGYr9VqQnEI",
+    "prompt_text": "Create a market analysis report on the US indie film streaming opportunity. Include market size, growth trends, key competitors, consumer preferences, revenue models, and market gaps. Use current web research with citations. Structure as a professional report for an investor pitch deck for a new indie streaming app.",
+    "analysis": "Investor-deck brief distinguishes market sizing, competitors, demand and revenue models. US indie streaming must be defined separately from all domestic streaming before interpreting market-size figures."
+  },
+  {
+    "id": "yt:NuzAg5pSitA",
+    "source_url": "https://www.youtube.com/watch?v=NuzAg5pSitA",
+    "frozen_locator": "processed/NuzAg5pSitA.json",
+    "evidence_path": "2e6909d4a28b64e52e97a2a63b363600c07a1ef1:data/processed/NuzAg5pSitA.json",
+    "transcript_excerpt": "interview you first, then build a financial dashboard",
+    "analysis": "The demonstration moves requirements gathering ahead of building a financial dashboard. Income, tax context and desired metrics are concrete interview topics. The creator directs viewers to comments for the full template, so the transcript supports the technique but not an exact reusable prompt or the claimed performance gain."
+  },
+  {
+    "id": "yt:NwaUMBQ3Wgg",
+    "source_url": "https://www.youtube.com/watch?v=NwaUMBQ3Wgg",
+    "frozen_locator": "processed/NwaUMBQ3Wgg.json",
+    "evidence_path": "2e6909d4a28b64e52e97a2a63b363600c07a1ef1:data/processed/NwaUMBQ3Wgg.json",
+    "transcript_excerpt": "Write me a sales script for cold outbound",
+    "analysis": "The speaker sequences a landing page and waitlist, prospect discovery, a sales script and a sales call before asking the model to help fulfill the service. This describes an acquisition funnel. No sales, fulfillment costs or customer outcomes substantiate the headline income target. The transcript ends mid-sentence."
+  },
+  {
+    "id": "yt:NwmWV9_JiD0",
+    "source_url": "https://www.youtube.com/watch?v=NwmWV9_JiD0",
+    "frozen_locator": "processed/NwmWV9_JiD0.json",
+    "evidence_path": "2e6909d4a28b64e52e97a2a63b363600c07a1ef1:data/processed/NwmWV9_JiD0.json",
+    "transcript_excerpt": "the key difference is the model that you choose",
+    "analysis": "The speaker separates installation cost from inference cost and contrasts local compute with paid providers. NVIDIA documents configurable filesystem, network and inference policy. The two directory names and subscription price in the clip are contextual claims, not limits or prices verified for every deployment.",
+    "publisher": "https://docs.nvidia.com/nemoclaw/latest/user-guide/openclaw/about/how-it-works"
+  },
+  {
+    "id": "tool:lottie-creator",
+    "locators": [
+      "elements_index/elements/11096",
+      "tools/tools/4115"
+    ],
+    "publisher": "LottieFiles",
+    "publisher_original": "https://lottiefiles.com/lottie-creator",
+    "analysis": "Browser animation editor for authoring motion graphics. The crystal, checkmark and icon-kit prompts specify authoring goals, not runtime playback. A renderer or app integration is a separate dependency.",
+    "os": "Web browser; native OS compatibility not tested.",
+    "data": "Animation project and exported assets; no user project uploaded.",
+    "malware_check": "Publisher page reviewed; no executable downloaded or scanned."
+  }
+]

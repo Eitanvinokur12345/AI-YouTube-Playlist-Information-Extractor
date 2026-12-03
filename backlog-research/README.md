@@ -197,3 +197,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 043
 
 2167 of 42280 frozen IDs reconciled; 40113 open. Reviewed 36 distinct frozen IDs across 19 publisher repositories; includes 17 linked tool and connector records. Static checks cover 19 README files and 18 additional manifests. 16 skill attributions remain open. Recorded 88 later catalog row additions, six removed keys and 42 changed pending-video paths separately; no video analysis credited.
+
+### Checkpoint after batch 044
+
+2205 of 42280 frozen IDs reconciled; 40075 open. Reviewed 33 prompt records and five software records across two publisher repositories. Linked duplicate globe wording and recovered the full Tiltit text from the prompt catalog. One truncated robot brief remains open. Recorded 144 distinct new feed URLs across four views and a changed channel suggestion separately. No parent videos or runtime outcomes credited.

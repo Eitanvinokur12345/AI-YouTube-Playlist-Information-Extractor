@@ -1,0 +1,470 @@
+[
+  {
+    "id": "repo:crewaiinc/crewai-tools",
+    "locators": [
+      "tools/tools/3858/github",
+      "connectors/connectors/1961/github"
+    ],
+    "source": "https://github.com/crewaiinc/crewai-tools/blob/62f4d7efd1ea61ec11e5c0922eee01b444b6c6d2/README.md",
+    "excerpt": "repository is deprecated",
+    "analysis": "The standalone tool catalog points to the maintained crewAI monorepo package. Its manifest declares concrete dependencies and a bounded Python range. Treat the two locations as a migration rather than two independently supported distributions.",
+    "runtime": "Python 3.10–3.13 at the reviewed successor revision",
+    "data": "Tool configuration and inputs specific to each integration",
+    "os": "Host OS compatibility not tested",
+    "successor_manifest": "https://github.com/crewaiinc/crewai/blob/61a0d1efeb5133fc63ab4d2b86012ea7c7ba1213/lib/crewai-tools/pyproject.toml",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:dagster-io/skills",
+    "locators": [
+      "skills/skills/2349/github"
+    ],
+    "source": "https://github.com/dagster-io/skills/blob/a1d89d1750b474150307e5bcde54c93d008e1c32/README.md",
+    "excerpt": "release-stable",
+    "analysis": "The weekly release branch moves, so reproducing a skill requires a commit. The current skill distinguishes persistent assets from components that generate definitions; an old plugin with the same skill name can shadow the actual instructions.",
+    "runtime": "Agent Skills-compatible client and Dagster CLI",
+    "data": "Project definitions, assets and integration references",
+    "os": "Host OS compatibility not tested",
+    "skill_file": "https://github.com/dagster-io/skills/blob/a1d89d1750b474150307e5bcde54c93d008e1c32/plugins/dagster/skills/dagster-expert/SKILL.md",
+    "instruction_excerpt": "When integrating with ANY external tool or service, read the [Integration libraries index](./references/integrations/INDEX.md).",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "plugins/dagster/skills/dagster-expert/SKILL.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:flowiseai/flowise",
+    "locators": [
+      "tools/tools/433/github",
+      "tools/tools/433/source_url"
+    ],
+    "source": "https://github.com/flowiseai/flowise/blob/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb/README.md",
+    "excerpt": "Flowise has been archived",
+    "analysis": "The publisher now marks the repository archived. A working historical Docker or local setup documents an implementation path, but does not establish that its dependencies will continue receiving fixes.",
+    "runtime": "Node.js or Docker; browser UI",
+    "data": "Flow definitions, model credentials and inputs",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"postinstall\":"
+        ]
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:langchain-ai/deepagents",
+    "locators": [
+      "tools/tools/3875/github"
+    ],
+    "source": "https://github.com/langchain-ai/deepagents/blob/ac1df9f056dd5a182320abc1ff7e03533854fc38/README.md",
+    "excerpt": "Model-agnostic",
+    "analysis": "The harness supplies multi-step agent defaults while requiring a model capable of tool calling. The harness alone does not determine model charges or the permissions of tools attached to an agent.",
+    "runtime": "Agent harness with compatible model",
+    "data": "Conversation state, tool calls and tool results",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:langchain-ai/langchain",
+    "locators": [
+      "social_intake/items/178",
+      "discovered_elements/elements/114",
+      "skills/skills/1184/homepage",
+      "skills/skills/1184/github",
+      "tools/tools/439/source_url"
+    ],
+    "source": "https://github.com/langchain-ai/langchain/blob/392c1c847ccb7692653cc605d025059aacbe93b1/README.md",
+    "excerpt": "interoperable components",
+    "analysis": "LangChain composes model and tool integrations. Two workflows can use identical framework code and reach different providers or data stores; reproducible records must retain those concrete choices.",
+    "runtime": "Python framework",
+    "data": "Prompts, provider configurations and tool payloads",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:langchain-ai/langgraph",
+    "locators": [
+      "tools/tools/440/source_url"
+    ],
+    "source": "https://github.com/langchain-ai/langgraph/blob/8f3d009ae01c640eba5c39c9b52ba1b89069ecdd/README.md",
+    "excerpt": "Durable execution",
+    "analysis": "The graph framework supplies persistence for long-running workflows. After resumption, a checkpoint can establish the last recorded step, but effects already committed to another system still need independent confirmation.",
+    "runtime": "Python orchestration runtime",
+    "data": "Graph state, checkpoints and execution history",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:langfuse/langfuse",
+    "locators": [
+      "tools/tools/517/github",
+      "tools/tools/517/source_url"
+    ],
+    "source": "https://github.com/langfuse/langfuse/blob/9faf776bf645d809f586417c20c14f9fdc95e68e/README.md",
+    "excerpt": "trace and evaluate",
+    "analysis": "Tracing shows which model and tool calls occurred; evaluation adds a criterion for assessing results. Cost and latency traces can diagnose waste without proving that an extraction was factually correct.",
+    "runtime": "Hosted or self-hosted platform",
+    "data": "Traces, evaluation data, usage and costs",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": [
+          "\"postinstall\":",
+          "child_process",
+          "\"preinstall\":"
+        ]
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:langfuse/mcp-server-langfuse",
+    "locators": [
+      "connectors/connectors/844/url",
+      "connectors/connectors/844/github"
+    ],
+    "source": "https://github.com/langfuse/mcp-server-langfuse/blob/0359eb1537162ad2d55bd5add9a7c92f48b55594/README.md",
+    "excerpt": "prompts/list",
+    "analysis": "The legacy server lists and retrieves versioned prompt objects. It treats arguments as optional because variable specifications are absent. The replacement built into Langfuse also exposes traces, scores and write operations, changing the scope of access.",
+    "runtime": "Legacy MCP process or hosted/self-hosted endpoint",
+    "data": "Prompt text, argument bindings and broader project data on the replacement",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "package.json",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:langgenius/dify",
+    "locators": [
+      "social_intake/items/174",
+      "discovered_elements/elements/118",
+      "tools/tools/427/source_url"
+    ],
+    "source": "https://github.com/langgenius/dify/blob/ea5631b595e8c872ae9c3317693eb59377dad80f/README.md",
+    "excerpt": "visual canvas",
+    "analysis": "A Dify workflow describes how nodes pass data between them. Recreating its diagram does not recreate provider credentials or deployment settings. The documented update path preserves environment configuration for existing installations.",
+    "runtime": "Container deployment and browser",
+    "data": "Workflow definitions, environment configuration and model inputs",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "package.json",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:mlflow/mlflow",
+    "locators": [
+      "skills/skills/916/github",
+      "skills/skills/1774/github",
+      "skills/skills/2890/github",
+      "tools/tools/530/github"
+    ],
+    "source": "https://github.com/mlflow/mlflow/blob/710200beaef0266483629ace7e4055537e01d968/README.md",
+    "excerpt": "tracing",
+    "analysis": "MLflow combines instrumentation with model and agent evaluation. A trace is evidence of execution, while a claim of improved extraction quality needs a dataset, a baseline and a scoring rule.",
+    "runtime": "Python tooling and tracking service",
+    "data": "Traces, experiment metrics, models and artifacts",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": [
+          "curl"
+        ]
+      },
+      {
+        "path": "pyproject.toml",
+        "indicators": [
+          "subprocess."
+        ]
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:run-llama/llama_index",
+    "locators": [
+      "tools/tools/522/source_url"
+    ],
+    "source": "https://github.com/run-llama/llama_index/blob/abf5e30743f8c2c46fce69c9a935091e10423fb9/README.md",
+    "excerpt": "chosen set of integrations",
+    "analysis": "The framework is assembled from a core and optional integrations. The README separately identifies LlamaParse as an enterprise service. Citing the framework repository does not prove that hosted parsing was used or included.",
+    "runtime": "Python core and optional integrations",
+    "data": "Documents, parsed chunks, index entries and queries",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:temporalio/temporal",
+    "locators": [
+      "tools/tools/451/github",
+      "tools/tools/451/source_url"
+    ],
+    "source": "https://github.com/temporalio/temporal/blob/27c2e82f97a05a0f89e09aa8fbf9012a8fa7b095/README.md",
+    "excerpt": "durable execution platform",
+    "analysis": "Temporal coordinates durable workflows. Retrying an activity after an interrupted response can repeat external work unless the activity reconciles the prior attempt. A completed workflow should link to the independently saved output.",
+    "runtime": "Service and language-specific worker SDK",
+    "data": "Workflow history, activity inputs and results",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "README.md",
+        "indicators": []
+      },
+      {
+        "path": "go.mod",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:wandb/wandb",
+    "locators": [
+      "tools/tools/3119/github"
+    ],
+    "source": "https://github.com/wandb/wandb/blob/6dd799853902f9f0d9521978ef84c0045e306ac5/README.md",
+    "excerpt": "wandb.init()",
+    "analysis": "The SDK creates experiment runs and logs metrics and artifacts under those runs. Retain dataset and run identifiers alongside scores so repeated trials remain distinguishable. Logging results can transmit information to the configured service.",
+    "runtime": "Python SDK",
+    "data": "Run configuration, datasets, metrics and credentials",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "repo:wandb/weave",
+    "locators": [
+      "tools/tools/3120/github"
+    ],
+    "source": "https://github.com/wandb/weave/blob/30f07a1c8297c75676f770f174349a09294f824c/README.md",
+    "excerpt": "Trace functions",
+    "analysis": "The publisher distinguishes agent traces from function calls recorded by a decorator. A tool invocation and its nested model call can represent one task, so counting trace spans would overcount analyzed items.",
+    "runtime": "Python instrumentation and tracing service",
+    "data": "Messages, function arguments, model outputs and tool results",
+    "os": "Host OS compatibility not tested",
+    "static_checks": [
+      {
+        "path": "pyproject.toml",
+        "indicators": []
+      },
+      {
+        "path": "README.md",
+        "indicators": []
+      }
+    ],
+    "check_scope": "Text patterns only in the named files. No binary scan, installation or execution."
+  },
+  {
+    "id": "tool:dify",
+    "locators": [
+      "elements_index/elements/7408",
+      "tools/tools/427"
+    ],
+    "same_publisher_analysis": "repo:langgenius/dify",
+    "source": "https://github.com/langgenius/dify/blob/ea5631b595e8c872ae9c3317693eb59377dad80f/README.md"
+  },
+  {
+    "id": "tool:flowise",
+    "locators": [
+      "elements_index/elements/7414",
+      "tools/tools/433"
+    ],
+    "same_publisher_analysis": "repo:flowiseai/flowise",
+    "source": "https://github.com/flowiseai/flowise/blob/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb/README.md"
+  },
+  {
+    "id": "tool:langchain",
+    "locators": [
+      "elements_index/elements/7420",
+      "tools/tools/439"
+    ],
+    "same_publisher_analysis": "repo:langchain-ai/langchain",
+    "source": "https://github.com/langchain-ai/langchain/blob/392c1c847ccb7692653cc605d025059aacbe93b1/README.md"
+  },
+  {
+    "id": "tool:langgraph",
+    "locators": [
+      "elements_index/elements/7421",
+      "tools/tools/440"
+    ],
+    "same_publisher_analysis": "repo:langchain-ai/langgraph",
+    "source": "https://github.com/langchain-ai/langgraph/blob/8f3d009ae01c640eba5c39c9b52ba1b89069ecdd/README.md"
+  },
+  {
+    "id": "tool:temporal",
+    "locators": [
+      "elements_index/elements/7432",
+      "tools/tools/451"
+    ],
+    "same_publisher_analysis": "repo:temporalio/temporal",
+    "source": "https://github.com/temporalio/temporal/blob/27c2e82f97a05a0f89e09aa8fbf9012a8fa7b095/README.md"
+  },
+  {
+    "id": "tool:langfuse",
+    "locators": [
+      "elements_index/elements/7498",
+      "tools/tools/517"
+    ],
+    "same_publisher_analysis": "repo:langfuse/langfuse",
+    "source": "https://github.com/langfuse/langfuse/blob/9faf776bf645d809f586417c20c14f9fdc95e68e/README.md"
+  },
+  {
+    "id": "tool:llamaindex",
+    "locators": [
+      "elements_index/elements/7503",
+      "tools/tools/522"
+    ],
+    "same_publisher_analysis": "repo:run-llama/llama_index",
+    "source": "https://github.com/run-llama/llama_index/blob/abf5e30743f8c2c46fce69c9a935091e10423fb9/README.md"
+  },
+  {
+    "id": "tool:mlflow",
+    "locators": [
+      "elements_index/elements/7511",
+      "tools/tools/530"
+    ],
+    "same_publisher_analysis": "repo:mlflow/mlflow",
+    "source": "https://github.com/mlflow/mlflow/blob/710200beaef0266483629ace7e4055537e01d968/README.md"
+  },
+  {
+    "id": "tool:weave",
+    "locators": [
+      "elements_index/elements/10101",
+      "tools/tools/3120"
+    ],
+    "same_publisher_analysis": "repo:wandb/weave",
+    "source": "https://github.com/wandb/weave/blob/30f07a1c8297c75676f770f174349a09294f824c/README.md"
+  },
+  {
+    "id": "tool:deep-agents",
+    "locators": [
+      "elements_index/elements/10856",
+      "tools/tools/3875"
+    ],
+    "same_publisher_analysis": "repo:langchain-ai/deepagents",
+    "source": "https://github.com/langchain-ai/deepagents/blob/ac1df9f056dd5a182320abc1ff7e03533854fc38/README.md"
+  },
+  {
+    "id": "repo:hwchase17/langchain",
+    "locators": [
+      "skills/skills/442/github",
+      "skills/skills/494/github",
+      "skills/skills/939/github",
+      "skills/skills/977/github",
+      "skills/skills/1088/github",
+      "skills/skills/2170/homepage",
+      "skills/skills/2170/github",
+      "skills/skills/2292/github",
+      "skills/skills/2299/github",
+      "skills/skills/2496/github",
+      "skills/skills/2528/homepage",
+      "skills/skills/2528/github",
+      "skills/skills/2716/github",
+      "skills/skills/2748/github",
+      "tools/tools/439/github"
+    ],
+    "same_publisher_analysis": "repo:langchain-ai/langchain",
+    "old_url": "https://github.com/hwchase17/langchain",
+    "source": "https://github.com/langchain-ai/langchain/blob/392c1c847ccb7692653cc605d025059aacbe93b1/README.md",
+    "analysis": "GitHub redirects the historical repository URL to the cited publisher repository."
+  },
+  {
+    "id": "repo:jerryjliu/llama_index",
+    "locators": [
+      "skills/skills/147/github",
+      "skills/skills/2822/homepage",
+      "skills/skills/2822/github",
+      "tools/tools/522/github",
+      "tools/tools/2535/github",
+      "connectors/connectors/1172/github"
+    ],
+    "same_publisher_analysis": "repo:run-llama/llama_index",
+    "old_url": "https://github.com/jerryjliu/llama_index",
+    "source": "https://github.com/run-llama/llama_index/blob/abf5e30743f8c2c46fce69c9a935091e10423fb9/README.md",
+    "analysis": "GitHub redirects the historical repository URL to the cited publisher repository."
+  }
+]

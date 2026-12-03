@@ -237,3 +237,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 053
 
 2509 of 42280 frozen IDs reconciled; 39771 open. Reviewed 16 repository IDs, ten tool records and eight connector records. Three connector analyses use additional publisher READMEs. Recorded differences in package identity, transport and read/write scope. Static checks cover named files only. Starting main matched batch 052; no intervening additions.
+
+### Checkpoint after batch 054
+
+2535 of 42280 frozen IDs reconciled; 39745 open. Reviewed 14 publisher repositories, ten tool records and 2 additional historical repository IDs. Verified the CrewAI Tools successor manifest and Dagster skill file, and recorded the Langfuse MCP replacement. The historical W&B client source remains open. Recorded subsequent file changes separately. No software executed or video credited.

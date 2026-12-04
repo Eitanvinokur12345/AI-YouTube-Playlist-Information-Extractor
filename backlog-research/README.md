@@ -293,3 +293,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 067
 
 3107 of 42280 frozen IDs reconciled; 39173 open. Reviewed 42 historical formats, the Richard Yu Base44 transcript and its tool record. The demo requests a placeholder checkout button, contradicting a stronger catalog description. Traced four spoken prompts to exact transcript offsets, flagged inconsistent annual pricing and unsourced generated social proof. Checked publisher payment guidance and Claude Code hook documentation. No live payment, executable scan or OS test. Starting main matched batch 066; no intervening intake.
+
+### Checkpoint after batch 068
+
+3155 of 42280 frozen IDs reconciled; 39125 open. Reviewed ten author abstracts from frozen research links and 38 catalog format entries. Recorded the actual evidence surface separately from each canonical paper URL; nine direct-access failures were recovered through mirrored abstracts. Abstract-level findings do not certify full-text review or reproduction. The local-first chat record permits external inference in its own rebuild hint, and the compositing record reverses the effect of a transparent upper layer. No video or installation credited. Since 067 only timestamps in catch_up.json and data_guard.json changed through 4bb18adff7a8bb7d9f69cfe28d165ed0cc7ec100; no new intake identifiers.

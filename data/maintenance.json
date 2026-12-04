@@ -1,14 +1,26 @@
 {
-  "generated_at": "2026-12-04T07:01:03.507305+00:00",
-  "health_score": 74,
+  "generated_at": "2026-12-04T11:44:11.019790+00:00",
+  "health_score": 72,
   "grade": "C",
-  "issue_count": 3,
+  "issue_count": 4,
   "issues": [
+    {
+      "severity": "high",
+      "area": "pipeline",
+      "issue": "Pipeline lanes overdue — retrieval/analysis may have stalled",
+      "count": 3,
+      "fix": "Check the workflow logs for these lanes; re-dispatch if blocked.",
+      "sample": [
+        "Gemini watch (audio+visual)",
+        "External mining",
+        "Self-improvement review"
+      ]
+    },
     {
       "severity": "medium",
       "area": "data",
       "issue": "Discovered items have a real link but no description yet (already hidden from the brain graph/vault, not a display bug -- just waiting on enrichment)",
-      "count": 208,
+      "count": 212,
       "fix": "Backfill a one-line description (deep_retrieve / github_meta_enrich) so these become real graph nodes instead of staying invisible.",
       "sample": [
         "AI Finance Agent",
@@ -22,7 +34,7 @@
       "severity": "low",
       "area": "data",
       "issue": "Connectors with no URL/source can't be installed or verified",
-      "count": 755,
+      "count": 756,
       "fix": "Resolve each connector's repo/package URL (or drop it).",
       "sample": [
         "Alexa + Claude Integration",

@@ -301,3 +301,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 069
 
 3203 of 42280 frozen IDs reconciled; 39077 open. Reviewed 46 historical formats and two frozen LibreChat identities sharing one verified upstream. Compared the historical redirect, manifest and Compose file, with pinned blob identifiers. Flagged an inverted completion condition in a catalog loop diagram. No runtime, platform test, antivirus scan or video credit. Eight added social URLs and twelve publisher-index entries are preserved in subsequent/069-changes.json.
+
+### Checkpoint after batch 070
+
+3249 of 42280 frozen IDs reconciled; 39031 open. Reviewed 46 extracted format descriptions across 92 catalog locations. Distinguished a reusable prompt outline from a quoted pitch-deck rebuild example. Checked React Flow terminology and W3C PDF reading-order guidance. No new video or software installation credit. Subsequent intake and outstanding delta checks are in subsequent/070-changes.json.

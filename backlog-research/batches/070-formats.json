@@ -1,0 +1,840 @@
+[
+  {
+    "id": "format:multi-pane-code-editor-layout",
+    "occurrences": [
+      "elements_index/elements/20257",
+      "formats/formats/488"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/488",
+      "description": "A common layout for Integrated Development Environments (IDEs) or advanced code editors, featuring multiple resizable panes for displaying code, file navigation, terminal output, and debugging information simultaneously.",
+      "rebuild_hint": "Implement a flexible split-pane layout using a UI framework. Integrate a code editor component (e.g., Monaco Editor, CodeMirror) with syntax highlighting and dark theme. Add a file tree view and an embedded terminal/output console.",
+      "discovery_url": "https://www.youtube.com/watch?v=DN-19EhBEpM"
+    },
+    "finding": "The split panes share the active file as context. Keep terminal working directory and editor selection explicit when a second pane points to a different project.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:multi-platform-download-section",
+    "occurrences": [
+      "elements_index/elements/20250",
+      "formats/formats/481"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/481",
+      "description": "A section providing download options for different platforms (Desktop, Terminal, Mobile) with corresponding buttons.",
+      "rebuild_hint": "Create distinct sections for each platform, including a title, brief description, and a download/install button. Use a dark theme.",
+      "discovery_url": "https://www.youtube.com/watch?v=DBOovR23v4Y"
+    },
+    "finding": "Desktop, terminal and mobile represent distribution routes. A terminal command can target the same OS as a desktop binary. Store delivery method independently of platform support.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:multi-platform-social-media-dashboard",
+    "occurrences": [
+      "elements_index/elements/19968",
+      "formats/formats/199"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/199",
+      "description": "A central interface for managing multiple social media accounts, displaying a grid of platform icons, a primary post creation action, and a left-hand navigation for various management features like calendar, posts, inbox, analytics, and reviews.",
+      "rebuild_hint": "Design a dashboard with a header for user/account info, a main content area featuring a grid of clickable social platform icons, a prominent 'Create Post' button, and a persistent left-hand navigation menu.",
+      "discovery_url": "https://www.youtube.com/watch?v=6UWCaWq-fbg"
+    },
+    "finding": "A single compose button obscures the publishing destination. Bind drafts to selected accounts and track the delivery result per account when posting across platforms.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:multi-section-personalized-text-plan",
+    "occurrences": [
+      "elements_index/elements/20364",
+      "formats/formats/595"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/595",
+      "description": "A structured text output, typically from an AI, presenting a detailed plan or advice broken down into logical sections with headings, sub-headings, and bullet points. It demonstrates personalization based on user context.",
+      "rebuild_hint": "Generate text content with markdown or rich text formatting. Use bold for section titles and sub-titles, and bullet points for lists. Incorporate dynamic content based on user-specific data or past interactions.",
+      "discovery_url": "https://www.youtube.com/watch?v=HsPXJXm663Q"
+    },
+    "finding": "The headings make the plan scannable, but personalization comes from the user inputs. Preserve which input supports each recommendation so edits can invalidate stale sections.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:multi-series-line-graph",
+    "occurrences": [
+      "elements_index/elements/20512",
+      "formats/formats/743"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/743",
+      "description": "A line graph displaying multiple data series over time, with distinct colors for each series and markers for specific events or model releases. Features a dark grid background.",
+      "rebuild_hint": "Use a charting library (e.g., Chart.js, D3.js) to plot multiple lines on a dark grid background. Ensure clear labeling for axes and data series.",
+      "discovery_url": "https://www.youtube.com/watch?v=NDeyhGnNECc"
+    },
+    "finding": "Compare series on aligned timestamps with explicit units. A missing sample should interrupt the line when connecting adjacent samples would imply an observed trend.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:multi-step-ai-task-prompt",
+    "occurrences": [
+      "elements_index/elements/20333",
+      "formats/formats/564"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/564",
+      "description": "A structured prompt format that breaks down a complex task into multiple sequential steps, includes detailed instructions, output requirements, and important notes for the AI to follow. Designed for continuous, cohesive output.",
+      "rebuild_hint": "Use a structured text area with clear headings for 'Task Overview', 'Instructions', 'Step-by-Step Actions', 'Output Requirements', 'Important'. Utilize bullet points and placeholders for user input.",
+      "discovery_url": "https://www.youtube.com/watch?v=GiTSayT1KCY"
+    },
+    "finding": "The row supplies a prompt outline, with placeholders and output constraints. The exact task body and an example response are missing, so credit only the reusable structure.",
+    "prompt_text": null,
+    "prompt_status": "Outline only",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:multi-step-progress-list",
+    "occurrences": [
+      "elements_index/elements/19876",
+      "formats/formats/107"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/107",
+      "description": "A UI pattern showing a list of steps or sections, with visual indicators (e.g., checkmarks, loading spinners) for their completion status.",
+      "rebuild_hint": "Implement as an ordered or unordered list. Each list item should include a label and an icon/component to represent its state (completed, in progress, pending).",
+      "discovery_url": "https://www.youtube.com/watch?v=3Z5opS1E0bg"
+    },
+    "finding": "Completed, active and pending form a display vocabulary. A stalled step needs its own state or a spinner can misrepresent a failed operation as ongoing.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:natural-language-routine-configuration",
+    "occurrences": [
+      "elements_index/elements/20442",
+      "formats/formats/673"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/673",
+      "description": "A conversational flow where the system asks a series of questions (e.g., 'What should the agent do?', 'Which repo(s)?', 'Schedule?', 'Model?') and the user provides natural language answers to configure an agentic workflow.",
+      "rebuild_hint": "Design a conversational agent that prompts users with specific questions to gather workflow parameters. Use natural language processing to interpret user responses and configure the routine.",
+      "discovery_url": "https://www.youtube.com/watch?v=Ka-N1DSQhN0"
+    },
+    "finding": "Convert the answers into explicit schedule, timezone and action fields. Echo the resolved routine before saving, particularly when relative phrases produce several interpretations.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:negative-parallelisms-not-just-x-but-also-y",
+    "occurrences": [
+      "elements_index/elements/20022",
+      "formats/formats/253"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/253",
+      "description": "AI constantly uses the structure 'it's not just X, it's also Y' or 'not only... but also...' to appear balanced and thoughtful, often without adding substantial new information.",
+      "rebuild_hint": "Rephrase sentences to avoid this specific parallel structure unless it genuinely adds clarity or contrast. Consider direct statements instead.",
+      "discovery_url": "https://www.youtube.com/watch?v=7Bqx8909pCc"
+    },
+    "finding": "The paired construction is worth editing when its second clause repeats the first. Its occurrence alone provides no evidence of who authored a passage.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:network-graph-visualization",
+    "occurrences": [
+      "elements_index/elements/19873",
+      "formats/formats/104"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/104",
+      "description": "A dynamic graph structure where nodes represent entities (people, files) and edges represent relationships or activities between them. Features glowing effects and continuous motion.",
+      "rebuild_hint": "Use a force-directed graph layout algorithm with glowing node and edge rendering. Implement real-time data updates to animate changes in connections and node states. Incorporate a legend for node types/colors and a timeline for activity progression.",
+      "discovery_url": "https://www.youtube.com/watch?v=3VA-aBM4Pjs"
+    },
+    "finding": "The timeline makes edges time-dependent. Record when a relationship began and ended, or replay will show current links in historical snapshots.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:new-homepage-paradigm",
+    "occurrences": [
+      "elements_index/elements/20491",
+      "formats/formats/722"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/722",
+      "description": "A three-stage progression showing the evolution of a homepage from 'Human-readable' to 'Agent-readable' to 'Agent-actionable', detailing the content and functionality at each stage.",
+      "rebuild_hint": "Use a linear progression of three distinct content blocks. Each block should list characteristics relevant to its stage. Use arrows to indicate flow and evolution.",
+      "discovery_url": "https://www.youtube.com/watch?v=MlptIfpoLlw"
+    },
+    "finding": "The arrows express a proposed sequence of homepage designs. Label observable features for each stage separately from the claim that sites must evolve through all three.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:news-article-layout",
+    "occurrences": [
+      "elements_index/elements/20228",
+      "formats/formats/459"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/459",
+      "description": "A standard web layout for a news article, featuring a prominent headline, author/date information, a main content area, and a persistent top navigation bar.",
+      "rebuild_hint": "Utilize a responsive grid for content, clear sans-serif typography for body and headings, and a sticky header for site navigation. Maintain ample white space for readability.",
+      "discovery_url": "https://www.youtube.com/watch?v=CQsCAEFYl6A"
+    },
+    "finding": "Byline and publication date identify the article even when navigation changes. Preserve both as article metadata when extracting the body from the page.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:newspaper-page-layout",
+    "occurrences": [
+      "elements_index/elements/20335",
+      "formats/formats/566"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/566",
+      "description": "Traditional multi-column layout for news articles, headlines, images, and masthead. Includes sections for weather and edition details.",
+      "rebuild_hint": "Implement a multi-column grid, distinct typography for headlines and body text, and dedicated areas for masthead, date, and supplementary information.",
+      "discovery_url": "https://www.youtube.com/watch?v=GjuZtcklK7E"
+    },
+    "finding": "The masthead and date apply to the issue, while headlines belong to individual articles. On a narrow screen, keep each headline with its own column text.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:nightly-ai-cleanup-and-learning",
+    "occurrences": [
+      "elements_index/elements/20329",
+      "formats/formats/560"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/560",
+      "description": "An automated process where the AI second brain reviews all written notes, tidies them up, links related notes, and flags disagreements, becoming smarter and cleaner overnight without user intervention.",
+      "rebuild_hint": "Schedule a daily script that uses an LLM to process new and existing notes, perform entity recognition for linking, summarize, refactor, and identify conflicting information.",
+      "discovery_url": "https://www.youtube.com/watch?v=GX2b7WvtNVg"
+    },
+    "finding": "Entity linking and summarizing are different changes to the notes. Store inferred relationships with source passages and expose contradictions before replacing either account.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:node-based-graph-layout",
+    "occurrences": [
+      "elements_index/elements/20077",
+      "formats/formats/308"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/308",
+      "description": "A visual representation where entities are nodes and their relationships are depicted by connecting lines, forming a network or 'brain' structure.",
+      "rebuild_hint": "Use a graph visualization library (e.g., D3.js, React Flow) to create interactive nodes and edges. Implement a central node with radiating connections to categorize and display related information. Nodes should support text, icons, and dynamic data like percentages or monetary values. Apply dark mode styling with glowing elements for visual emphasis.",
+      "discovery_url": "https://www.youtube.com/watch?v=8s5YqzkT47I"
+    },
+    "finding": "A radial node graph can display money and percentages at once. Associate each metric with its node and unit, and distinguish hierarchy edges from other relationships.",
+    "supporting_reference": "https://reactflow.dev/learn/concepts/terms-and-definitions",
+    "reference_scope": "Publisher defines handles as connection points. No evidence that the depicted app used React Flow.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:node-based-workflow",
+    "occurrences": [
+      "elements_index/elements/20052",
+      "formats/formats/283"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/283",
+      "description": "A visual programming interface where different processing steps (nodes) are connected to define a workflow, often used for complex creative tasks.",
+      "rebuild_hint": "Implement a canvas with draggable/connectable nodes. Each node represents a function (e.g., image input, prompt, image generation, video generation). Data flows along connections.",
+      "discovery_url": "https://www.youtube.com/watch?v=7pIXbk_4Mqk"
+    },
+    "finding": "Canvas connections identify where data should flow. A runnable graph also needs compatible port types, an execution order and a way to surface a failed upstream node.",
+    "supporting_reference": "https://reactflow.dev/learn/concepts/terms-and-definitions",
+    "reference_scope": "Publisher defines handles as connection points. No evidence that the depicted app used React Flow.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:notes-to-podcast-conversion",
+    "occurrences": [
+      "elements_index/elements/20031",
+      "formats/formats/262"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/262",
+      "description": "A subsequent AI process that converts the generated study notes and key points into an audio podcast format, enabling users to consume the information audibly.",
+      "rebuild_hint": "Integrate a text-to-speech (TTS) engine with the note generation system. The TTS should be capable of converting the structured text from the study cards into spoken audio, which can then be compiled into a podcast-like audio file.",
+      "discovery_url": "https://www.youtube.com/watch?v=7CZmNRlj9QY"
+    },
+    "finding": "Speech synthesis consumes already summarized notes. Preserve the note revision beside the audio so a listener can trace omissions to the note or to the narration.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:numbered-listicle-with-icons",
+    "occurrences": [
+      "elements_index/elements/19867",
+      "formats/formats/98"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/98",
+      "description": "A vertical list format where each item is numbered, includes a unique icon, a main title, and a brief explanatory subtitle. Used for presenting a series of distinct points.",
+      "rebuild_hint": "Use a flexbox or grid layout for each item, with an icon on the left, and stacked title/subtitle on the right. Apply distinct background colors to the number circles for visual separation.",
+      "discovery_url": "https://www.youtube.com/watch?v=2rjlVrgZmVY"
+    },
+    "finding": "Numbers can identify entries while icons identify topics. The text heading must carry the topic even when the icon is unavailable.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:numbered-step-by-step-list",
+    "occurrences": [
+      "elements_index/elements/20076",
+      "formats/formats/307"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/307",
+      "description": "A visual format for presenting sequential steps or topics. Each step is represented by a numbered box containing a short title, which then expands or is accompanied by a descriptive text. The background features a dark grid pattern with a purple glow, giving it a tech-futuristic vibe.",
+      "rebuild_hint": "Create a dark background with a subtle grid overlay and a central purple light source. Design rectangular boxes for each step, featuring a large number and a title. Animate the appearance of these boxes and their associated descriptive text in sequence.",
+      "discovery_url": "https://www.youtube.com/watch?v=8ln-TF1kll8"
+    },
+    "finding": "An animated sequence hides later instructions until their reveal. Keep steps in logical document order and offer the full sequence for checking dependencies.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:numbered-tiered-information-display",
+    "occurrences": [
+      "elements_index/elements/20472",
+      "formats/formats/703"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/703",
+      "description": "A layout pattern for presenting hierarchical or tiered information using numbers, bold titles, and descriptive text, often on a contrasting background.",
+      "rebuild_hint": "Utilize a flexbox or grid layout for numbered items. Apply distinct typography for titles and descriptions. Use a dark background for visual impact.",
+      "discovery_url": "https://www.youtube.com/watch?v=M6FzIqoQYFA"
+    },
+    "finding": "Numbering can encode rank or nesting. Give each tier an explicit level and parent so exporting to plain text preserves its meaning.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:nvidia-ai-infrastructure-partner-ecosystem-display",
+    "occurrences": [
+      "elements_index/elements/20372",
+      "formats/formats/603"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/603",
+      "description": "A presentation slide layout featuring a dark background, a large title 'NVIDIA AI Infrastructure in United Kingdom', and two sections: 'ISVs' and 'Compute, Storage, Networking'. Each section displays multiple company logos in a grid-like arrangement.",
+      "rebuild_hint": "Use a dark background. Place a large, prominent title at the top. Divide the lower section into two columns with sub-headings. Arrange partner logos in a clean, organized grid under each sub-heading.",
+      "discovery_url": "https://www.youtube.com/watch?v=IBvsUhbOKqg"
+    },
+    "finding": "Two logo groups convey the categories chosen by the slide author. A logo supplies insufficient evidence for a current commercial relationship or technical integration.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:object-augmentation-replacement",
+    "occurrences": [
+      "elements_index/elements/20268",
+      "formats/formats/499"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/499",
+      "description": "The ability to replace or augment specific objects within a video using a text prompt, maintaining consistency across frames.",
+      "rebuild_hint": "Utilize object detection and segmentation models to identify and isolate objects. Integrate a generative AI model that can create new object visuals based on text prompts and seamlessly blend them into the video, preserving motion and lighting.",
+      "discovery_url": "https://www.youtube.com/watch?v=DsyI4SFOTOU"
+    },
+    "finding": "Replacing an object in one frame does not establish consistency across a clip. Inspect occlusion boundaries, movement and lighting when the object leaves and returns.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:object-detection-with-bounding-boxes-and-keypoints",
+    "occurrences": [
+      "elements_index/elements/20279",
+      "formats/formats/510"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/510",
+      "description": "Visual representation of detected objects with rectangular bounding boxes and labeled keypoints (e.g., left eye, right hip) connected by lines, often used for pose estimation.",
+      "rebuild_hint": "Use a computer vision library (like OpenCV or PyTorch) with a pre-trained model for object detection and pose estimation. Draw rectangles for bounding boxes and circles/lines for keypoints on the image/video frame.",
+      "discovery_url": "https://www.youtube.com/watch?v=E2-e_AkT56g"
+    },
+    "finding": "A bounding box locates an object, while keypoints describe parts of it. Preserve frame, coordinate convention and point confidence before comparing poses across sizes.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:object-tracking-with-bounding-boxes-and-ids",
+    "occurrences": [
+      "elements_index/elements/20280",
+      "formats/formats/511"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/511",
+      "description": "Visual representation of tracked objects over time, showing bounding boxes with unique identifiers (IDs) and sometimes movement trails.",
+      "rebuild_hint": "Implement an object tracking algorithm (e.g., SORT, DeepSORT) on top of an object detection model. Assign unique IDs to detected objects and draw bounding boxes with these IDs, potentially adding historical paths.",
+      "discovery_url": "https://www.youtube.com/watch?v=E2-e_AkT56g"
+    },
+    "finding": "Persistent IDs link detections across frames. Inspect crossings and occlusions for ID switches before using a path to calculate an individual's trajectory.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:official-statement-layout",
+    "occurrences": [
+      "elements_index/elements/20349",
+      "formats/formats/580"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/580",
+      "description": "A clean, minimalist layout designed for official announcements, prioritizing readability and brand identity with a simple logo and clear text.",
+      "rebuild_hint": "Use a single-column layout with ample whitespace. Employ a simple, legible font. Place a brand logo prominently at the top. Ensure clear headings and paragraphs.",
+      "discovery_url": "https://www.youtube.com/watch?v=HFjH2Qcf17A"
+    },
+    "finding": "A logo and clean typography convey a formal tone. Verify the issuing organization and dated publication URL before attributing the statement.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:old-web-vs-agent-web-comparison",
+    "occurrences": [
+      "elements_index/elements/20487",
+      "formats/formats/718"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/718",
+      "description": "A two-column comparison layout showing the differences between the 'Old Web' (human-centric) and 'Agent Web' (machine-centric) paradigms.",
+      "rebuild_hint": "Use two distinct content blocks with a connecting arrow. Highlight key actions and underlying customer desires for each paradigm.",
+      "discovery_url": "https://www.youtube.com/watch?v=MlptIfpoLlw"
+    },
+    "finding": "The two columns combine user goals and interface behavior. Compare the same task in both columns and label any assumed machine capability separately.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:open-ended-agentic-workflow-diagram",
+    "occurrences": [
+      "elements_index/elements/20296",
+      "formats/formats/527"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/527",
+      "description": "A circular workflow centered around an 'Agent', with 'Plan', 'Observe', and 'Adapt' as iterative processes. The agent utilizes 'Search', 'Retrieve', 'Execute', and 'Analyze' tools, leading to 'Evaluate' and 'Deliver' outcomes.",
+      "rebuild_hint": "Design a cyclical agentic workflow with a central agent, iterative planning/observation/adaptation, and integrated tools for search, retrieval, execution, and analysis, culminating in evaluation and delivery.",
+      "discovery_url": "https://www.youtube.com/watch?v=EtiuabPH28o"
+    },
+    "finding": "The return edge from observation to planning needs a stopping rule. Keep evaluation evidence and a maximum retry count so failed evaluations cannot cycle indefinitely.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:operator-task-breakdown",
+    "occurrences": [
+      "elements_index/elements/19829",
+      "formats/formats/60"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/60",
+      "description": "Visual representation of tasks handled by an operator: Strategy, Customer relationships, Distribution, Quality control.",
+      "rebuild_hint": "Use text labels connected by dashed lines to a central point representing the operator.",
+      "discovery_url": "https://www.youtube.com/watch?v=1lF8eyP7a0k"
+    },
+    "finding": "The hub groups strategy, relationships, distribution and quality under one operator. The spokes describe responsibilities and establish neither their timing nor delegation order.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:orbit-shot-video",
+    "occurrences": [
+      "elements_index/elements/20051",
+      "formats/formats/282"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/282",
+      "description": "A video sequence that rotates around a central object, showcasing it from multiple angles.",
+      "rebuild_hint": "Generate a series of images of an object from incrementally rotating angles, then stitch them into a video. Can be automated with AI video generation tools.",
+      "discovery_url": "https://www.youtube.com/watch?v=7pIXbk_4Mqk"
+    },
+    "finding": "Stitching generated viewpoints approximates camera motion. Inspect the start/end seam and stationary object details for changes introduced between viewpoints.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:outcome-based-pricing-diagram",
+    "occurrences": [
+      "elements_index/elements/19833",
+      "formats/formats/64"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/64",
+      "description": "Illustrates how automating a process saves money for the customer, allowing the product to capture a portion of that saved value.",
+      "rebuild_hint": "Use icons for 'company' and 'product box', connected by dashed lines, with money icons representing savings and captured value. Text overlays explain the win-win scenario.",
+      "discovery_url": "https://www.youtube.com/watch?v=1lF8eyP7a0k"
+    },
+    "finding": "The diagram allocates a share of claimed savings. Compute comparable baseline cost, residual operating cost and attribution before treating the depicted share as a price.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:overuse-of-em-dashes",
+    "occurrences": [
+      "elements_index/elements/20026",
+      "formats/formats/257"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/257",
+      "description": "AI output uses em dashes more often than nonprofessional human-written text, often in places where humans would use commas, parentheses, or colons. They are used in a formulaic, 'punched up' sales-like writing style.",
+      "rebuild_hint": "Use em dashes sparingly and appropriately. Prefer commas, parentheses, or colons for clarity and standard punctuation.",
+      "discovery_url": "https://www.youtube.com/watch?v=7Bqx8909pCc"
+    },
+    "finding": "Dash frequency is a stylistic observation about a sample. Edit according to sentence meaning and avoid using punctuation as a classifier for human or machine authorship.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:parallel-agent-architecture",
+    "occurrences": [
+      "elements_index/elements/19925",
+      "formats/formats/156"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/156",
+      "description": "A system where a single input is processed by multiple specialized sub-agents running in parallel to produce various outputs.",
+      "rebuild_hint": "Design a system with a central orchestrator that distributes tasks to specialized AI models (sub-agents) concurrently, then collects and integrates their outputs.",
+      "discovery_url": "https://www.youtube.com/watch?v=5GZLh2A7_gk"
+    },
+    "finding": "Parallel workers can receive the same input and return conflicting claims. Preserve branch provenance and reconcile disagreements explicitly before composing the final result.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:parallel-fixes-and-judge-workflow",
+    "occurrences": [
+      "elements_index/elements/19954",
+      "formats/formats/185"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/185",
+      "description": "A dynamic workflow that explores multiple solutions in parallel and uses an AI agent to judge and select the best outcome.",
+      "rebuild_hint": "Create a central node for the problem. Branch out to multiple parallel nodes representing different solutions. Converge these branches into a 'Judge' node. Use lines and arrows to show flow.",
+      "discovery_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y"
+    },
+    "finding": "The judge workflow selects among candidate fixes. Give every candidate the same acceptance test and allow the judge to reject all candidates when none passes.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:partner-location-list-with-logos",
+    "occurrences": [
+      "elements_index/elements/19823",
+      "formats/formats/54"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/54",
+      "description": "A vertical list of names, some accompanied by small logos, presented in white text against a dark background.",
+      "rebuild_hint": "A simple unordered list with text and inline image elements, styled with white text on a dark background.",
+      "discovery_url": "https://www.youtube.com/watch?v=1UhoR5CeYCI"
+    },
+    "finding": "Optional logos should remain attached to the corresponding location name when sorting. A listed site and a verified partnership are separate assertions.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:pdf",
+    "occurrences": [
+      "elements_index/elements/19908",
+      "formats/formats/139"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/139",
+      "description": "A digital document, typically an informational product, sold as a one-time purchase.",
+      "rebuild_hint": "",
+      "discovery_url": "https://www.youtube.com/watch?v=4Qw4kyW8Ux8"
+    },
+    "finding": "This row describes a one-off information product. PDF identifies a container, while the price model, license and contents require product-specific evidence.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:pdf-starter-guide",
+    "occurrences": [
+      "elements_index/elements/20379",
+      "formats/formats/610"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/610",
+      "description": "A multi-page PDF document with a clean, professional layout, strong titles, clear tables, and callout boxes. Includes sections like 'THE BRIEF', 'Cost & Revenue Summary', and 'Inside This Guide'.",
+      "rebuild_hint": "Use a modern document layout tool (e.g., Figma, Adobe InDesign, or even advanced markdown to PDF conversion) to create a multi-page document with clear typography, structured sections, tables for data, and visually distinct callout boxes. Ensure consistent spacing and subtle color palette. Convert to PDF.",
+      "discovery_url": "https://www.youtube.com/watch?v=IgIlIWqeT-I"
+    },
+    "finding": "The callout boxes and cost table need a logical reading order after export. Test tag order against the intended sequence, including table and sidebar transitions.",
+    "supporting_reference": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3",
+    "reference_scope": "PDF3 explains how complex layouts can lose intended reading order during conversion.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:pdf-to-study-cards-transformation",
+    "occurrences": [
+      "elements_index/elements/20030",
+      "formats/formats/261"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/261",
+      "description": "An AI process that ingests a PDF document and automatically extracts, summarizes, and reformats its content into a collection of structured digital study cards. These cards include summaries, key points, and potentially visual data representations.",
+      "rebuild_hint": "Implement a document parsing and natural language processing (NLP) pipeline to extract text from PDFs, identify main ideas, generate summaries, and structure information into a card-based format. Utilize text highlighting and iconographic representation for clarity.",
+      "discovery_url": "https://www.youtube.com/watch?v=7CZmNRlj9QY"
+    },
+    "finding": "Splitting a PDF into cards can detach a qualifier or unit from the fact being learned. Store the original page and check each answer against its supporting passage.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:performance-gauge-progress-bar",
+    "occurrences": [
+      "elements_index/elements/20103",
+      "formats/formats/334"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/334",
+      "description": "Visual representation of a percentage score or progress, either as a circular gauge or a horizontal bar.",
+      "rebuild_hint": "For a gauge, use SVG circles with stroke-dasharray/stroke-dashoffset for progress. For a bar, use a div with a background color and adjust its width. Add text labels for percentage and description.",
+      "discovery_url": "https://www.youtube.com/watch?v=9UpLmjlDgPg"
+    },
+    "finding": "A quality score and completion fraction can both display 80 percent. Label the metric and denominator so users can tell what reaching 100 would mean.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:performance-tracking-dashboard-bar-chart",
+    "occurrences": [
+      "elements_index/elements/20199",
+      "formats/formats/430"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/430",
+      "description": "A dashboard component displaying a bar chart to visualize a metric (e.g., review minutes per task) over time, showing trends.",
+      "rebuild_hint": "Use a charting library to create a bar chart that plots a chosen metric (e.g., time spent on reviews) against a time axis (e.g., weeks), showing a clear trend.",
+      "discovery_url": "https://www.youtube.com/watch?v=BY6ZoqnRyxo"
+    },
+    "finding": "Review minutes per task is a ratio. Aggregate weekly total minutes divided by the number of tasks and retain task counts when comparing weeks.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:personal-data-exposure-list",
+    "occurrences": [
+      "elements_index/elements/20507",
+      "formats/formats/738"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/738",
+      "description": "A list of personal data points (e.g., home address, phone number) each accompanied by an 'EXPOSED' tag, indicating sensitive information found.",
+      "rebuild_hint": "Use a vertical list with each item containing a label (e.g., 'home address') and a red-colored 'EXPOSED' tag. Include an icon next to the label.",
+      "discovery_url": "https://www.youtube.com/watch?v=N6L6xIn9W4A"
+    },
+    "finding": "A category labelled exposed is a claim requiring a dated observation. Keep evidence access restricted and display a masked value when the category is sufficient.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:pipeline-view",
+    "occurrences": [
+      "elements_index/elements/19997",
+      "formats/formats/228"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/228",
+      "description": "A Kanban-style board displaying deals or tasks categorized into stages (e.g., New, Proposal, Follow-up, Closed), with each item showing a name and value.",
+      "rebuild_hint": "Use a grid or flexbox layout for columns representing pipeline stages. Each column should contain draggable card components for individual deals, displaying key information like name and value.",
+      "discovery_url": "https://www.youtube.com/watch?v=6nuwKlxJKDM"
+    },
+    "finding": "Moving a deal across stages changes the totals for two columns. Key the deal by immutable ID so a retry cannot double-count the same value.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:pitch-deck-layout",
+    "occurrences": [
+      "elements_index/elements/19985",
+      "formats/formats/216"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/216",
+      "description": "A multi-slide presentation format characterized by a dark blue background, contrasting orange and white text, bold headings, and clear, structured content. It includes sections for problem statements, solutions, key benefits, and calls to action, all adhering to a consistent brand identity.",
+      "rebuild_hint": "After generating a Design.MD document, instruct Claude to 'create a pitch deck for [topic] matching our branding' using the previously generated design document as a reference.",
+      "discovery_url": "https://www.youtube.com/watch?v=6YS1264GXcg"
+    },
+    "finding": "The design document supplies branding while the topic supplies content. The rebuild hint contains a short example instruction and does not establish the wording used in the video.",
+    "prompt_text": "create a pitch deck for [topic] matching our branding",
+    "prompt_provenance": "Catalog rebuild example",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:plain-language-sop-file",
+    "occurrences": [
+      "elements_index/elements/20408",
+      "formats/formats/639"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/639",
+      "description": "A text file displaying a Standard Operating Procedure (SOP) written in natural language, typically with bullet points for instructions.",
+      "rebuild_hint": "Render a text block resembling a code editor or document, with a file name header and a bulleted list of instructions.",
+      "discovery_url": "https://www.youtube.com/watch?v=Jh551lxK61I"
+    },
+    "finding": "A filename and bulleted instructions communicate a procedure. Record the procedure version and inputs so a run can later be attributed to the rules it followed.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:plan-review-execute-workflow",
+    "occurrences": [
+      "elements_index/elements/20389",
+      "formats/formats/620"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/620",
+      "description": "Before making any changes, the AI generates a detailed, step-by-step plan, which the user reviews and approves before execution.",
+      "rebuild_hint": "Integrate a planning phase into the AI's workflow where it outlines proposed actions. Present this plan to the user for explicit approval, then proceed with execution only after confirmation, ensuring human-in-the-loop control.",
+      "discovery_url": "https://www.youtube.com/watch?v=JPENegawvyQ"
+    },
+    "finding": "The approval applies to a specific plan. Bind it to the reviewed revision, and require a fresh decision if the proposed actions materially change.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:plugin-directory",
+    "occurrences": [
+      "elements_index/elements/19987",
+      "formats/formats/218"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/218",
+      "description": "A list of plugins with descriptions and install actions, filterable and searchable.",
+      "rebuild_hint": "Implement a list or grid of cards, each with plugin details and an action button, alongside search and filter components.",
+      "discovery_url": "https://www.youtube.com/watch?v=6hj6i-0oxMo"
+    },
+    "finding": "Search and filtering help discover extensions. To distinguish installation from discovery, keep the publisher identity, version and installation result with the selected listing.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  },
+  {
+    "id": "format:plugin-marketplace-browser",
+    "occurrences": [
+      "elements_index/elements/19866",
+      "formats/formats/97"
+    ],
+    "kind": "extracted_format_analysis",
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/97",
+      "description": "A section of an application UI dedicated to discovering and managing integrations or extensions (plugins). It features a list of installed plugins (often as icons) and a categorized list of available plugins with descriptions and installation options.",
+      "rebuild_hint": "Create a main content area with two sub-sections: 'Installed' and 'Featured'. The 'Installed' section should display a horizontal scrollable list of small icons representing active plugins. The 'Featured' section should list available plugins, grouped by categories (e.g., 'Productivity', 'Communication'). Each plugin entry should include an icon, name, short description, and an 'Add' button. Implement a search bar for filtering plugins.",
+      "discovery_url": "https://www.youtube.com/watch?v=20i00Liubsc"
+    },
+    "finding": "Featured and installed use different membership criteria. Reconcile both lists by publisher and package ID so adding a featured item updates its installed state exactly once.",
+    "review_scope": "Frozen catalog text only. No application or OS testing, malware scan, package assessment or video credit. Publisher references identified individually."
+  }
+]

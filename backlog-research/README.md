@@ -265,3 +265,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 060
 
 2795 of 42280 frozen IDs reconciled; 39485 open. Analyzed 35 extracted records. Identified the retirement of hosted Opal, located the publisher's Picsart generation endpoint, and reconciled three overlapping Adobe extension tips. Checked publisher documentation, without executing or scanning an installer. Later catalog changes are in subsequent/060-changes.json. The 18 updated video records expose 16 descriptions and two titles in their transcript fields. No video credited.
+
+### Checkpoint after batch 061
+
+2837 of 42280 frozen IDs reconciled; 39443 open. Reviewed three newly readable English transcripts for existing frozen videos and 39 untouched format records. The three videos cover agent tool interfaces, Chrome-based job search, and project/connector/personalization setup. Historical format reviews preserve the extracted description and reconstruction hint; their linked videos receive no credit from that text. Linked overlapping format variants and separated the spoken job-search prompt and the extracted summarization template. Text-only review; no software installation, executable scan or live account action. Seven publisher entries added to the index since the last run are recorded separately alongside the transcript refresh.

@@ -285,3 +285,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 065
 
 3010 of 42280 frozen IDs reconciled; 39270 open. Analyzed 41 historical formats, one AI Master transcript and three Playwright MCP aliases referring to one publisher implementation. Identified Chrome DevTools commentary attached to the wrong tool. Verified three publisher blobs and documented package hooks, build-time download, platforms and browser profile data. No artifact execution or antivirus clearance. The spoken four-part landing-page brief is stored separately. Starting main matched the preceding research commit; no intervening intake.
+
+### Checkpoint after batch 066
+
+3063 of 42280 frozen IDs reconciled; 39217 open. Analyzed 47 format records, one spoken transcript and five tool/connector records. The creator’s explicit Manus link corrects a Manifold AI transcription and catalog attribution for this video. Isolated eight spoken prompt examples and the calendar-audit prompt in the description. Checked publisher documentation for Wide Research, Gmail, Google Calendar and Telegram. No live account or executable inspected. All 40 intervening pending-video updates supplied fallback text (37 descriptions, three titles); these artifacts received zero analysis credit. See exceptions/066-video-refresh.json and subsequent/066-changes.json.

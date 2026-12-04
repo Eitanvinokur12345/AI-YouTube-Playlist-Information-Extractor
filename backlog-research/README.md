@@ -277,3 +277,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 063
 
 2919 of 42280 frozen IDs reconciled; 39361 open. Reviewed 36 untouched format records and one complete English transcript from Dan Martell. The review separates a spoken refinement prompt, framing terms and form labels from the analyst’s findings. Compared the Claude configuration and skill documentation patterns with publisher references. Historical layout descriptions do not establish operational integrations. Subsequent feed and extracted catalog candidates are in subsequent/063-changes.json. No executable was obtained or scanned, and no OS compatibility test was run.
+
+### Checkpoint after batch 064
+
+2965 of 42280 frozen IDs reconciled; 39315 open. Reviewed 45 historical format records and one previously uncredited Dan Martell transcript. All four book segments were readable; the final promotional sentence is clipped. The review distinguishes measurable bottlenecks, time audits and preparation routines from anecdotal income claims. Verified the platform and data notes for ChatGPT custom instructions against publisher documentation. No executable scan or OS test. Later social candidates and intervening catalog changes are recorded in subsequent/064-changes.json.

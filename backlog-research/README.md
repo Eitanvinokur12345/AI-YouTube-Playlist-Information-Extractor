@@ -269,3 +269,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 061
 
 2837 of 42280 frozen IDs reconciled; 39443 open. Reviewed three newly readable English transcripts for existing frozen videos and 39 untouched format records. The three videos cover agent tool interfaces, Chrome-based job search, and project/connector/personalization setup. Historical format reviews preserve the extracted description and reconstruction hint; their linked videos receive no credit from that text. Linked overlapping format variants and separated the spoken job-search prompt and the extracted summarization template. Text-only review; no software installation, executable scan or live account action. Seven publisher entries added to the index since the last run are recorded separately alongside the transcript refresh.
+
+### Checkpoint after batch 062
+
+2882 of 42280 frozen IDs reconciled; 39398 open. Analyzed three previously uncredited frozen video transcripts, 38 format records and four historical tool/connector identities referring to one publisher. The creator's description resolves Viralo to Virlo, and publisher documentation resolves the MCP endpoint left open in batch 059. One linked prompt collection remains unreadable; its missing texts receive no credit. Recorded intervening catalog and video changes separately. Of the 41 changed pending video files, 37 contained descriptions and four titles in their transcript fields; none of those changes earned video credit. Documentation review only for the connector.

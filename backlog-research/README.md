@@ -253,3 +253,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 057
 
 2675 of 42280 frozen IDs reconciled; 39605 open. Reviewed 39 ChatGPT and three NotebookLM extracted tips. Linked shorthand variants and prior related records; literal prompt fragments are separate fields. The publisher documents transcript-only ingestion of captioned public videos. Whole-playlist ingestion is unsubstantiated in the cited guide. Four ChatGPT data-control claims are qualified against publisher documentation. Source materials were text only; no installer, malware scan, user-data upload, account change, video analysis or platform test was involved. Starting main matched batch 056; no intervening intake.
+
+### Checkpoint after batch 058
+
+2719 of 42280 frozen IDs reconciled; 39561 open. Reviewed 44 Claude Code practice records. Ten findings cite six publisher guides; other findings assess the historical advice and its evidentiary limits. Linked overlapping records, preserved literal prompt examples separately, and qualified the claims about billing, eager instruction imports, side questions, worktrees and rewind. Source materials were text only. No installation or executable malware scan, OS compatibility test, user-data transfer or video analysis was credited. Starting main matched batch 057; no intervening intake.

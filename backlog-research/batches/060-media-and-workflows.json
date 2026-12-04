@@ -1,0 +1,552 @@
+[
+  {
+    "id": "tip:d82c22e05a7cc2e06d7c50e93ec938dbf62fd16e30f4b154d4678429ae3195b4",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/0",
+      "extracted_text": "Give Manus a goal and it opens tabs, clicks, fills forms and sends emails autonomously, like a digital employee."
+    },
+    "analysis": "Separate access to a browser session from permission to send mail. Check the account, recipient and delivery receipt independently of whether the agent reached a confirmation screen."
+  },
+  {
+    "id": "tip:5025b9e798f3da3d437204b2e2850deb02b104d7afb675071d0c15a53ad5d221",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/1",
+      "extracted_text": "It's strong for lead-gen scraping and wide research with zero code."
+    },
+    "analysis": "Wide Research can split independent searches across workers. For a lead list, deduplicate by organization and verify each cited business page before comparing coverage with manual research.",
+    "publisher_references": [
+      "https://help.manus.im/en/articles/11960169-what-is-wide-research"
+    ]
+  },
+  {
+    "id": "tip:ffdb1365380dd9ca34902303c0723b9c8380aa817eada24972269e79cad72ce1",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/2",
+      "extracted_text": "Use voice-to-text (the mic icon) to dictate prompts instead of typing for faster, more natural input."
+    },
+    "analysis": "Dictation helps when the bottleneck is text entry. Inspect names, numbers and negations in the recognized prompt before letting them determine a downstream action."
+  },
+  {
+    "id": "tip:563217c59d68f54f7fdb07f29d02c9fd4eabf3b30813a4bd9f2b3c0addaa4d87",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/3"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/3",
+      "extracted_text": "Always add 'Ask me questions if anything is unclear before you start' to prevent wrong direction."
+    },
+    "analysis": "Clarification is valuable when two plausible interpretations would produce different deliverables. Keep the literal request as a prompt fragment and let low-impact ambiguities proceed under stated assumptions.",
+    "prompt_fragment_verbatim": "Ask me questions if anything is unclear before you start"
+  },
+  {
+    "id": "tip:56e4b0585ac384404504d3850e6c9b8f0317b5612d93760db3b9737983c4719e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/4"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/4",
+      "extracted_text": "Stay inside Manus once it starts working — use it to do the next thing immediately."
+    },
+    "analysis": "Continuity can reuse earlier evidence but also carry forward mistakes. Before the next step, reference the exact prior artifact and any unresolved question on which it depends."
+  },
+  {
+    "id": "tip:d510f1b2ec42519231515850468037db802b8be8b9c0d44bfd7cb1fdb5f41f12",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/5"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/5",
+      "extracted_text": "Chain multi-step workflows in a single conversation: research → synthesis → formatting → Slack delivery."
+    },
+    "analysis": "Treat delivery as a distinct step after research, synthesis and formatting. Preserve claim-level citations in the formatted result, and record channel and message identifier only after delivery."
+  },
+  {
+    "id": "tip:0add1838185f410691e1a07c051fd70a4cad7e2c2e7786ba1f789e5eff002817",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/6"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/6",
+      "extracted_text": "Connect the Gmail connector to enable Manus to send emails directly from your inbox."
+    },
+    "analysis": "The publisher lists Gmail read and response actions through authorized integration. A draft, approved send and delivered message are different outcomes. Use recipient and thread identity to reconcile them.",
+    "publisher_references": [
+      "https://open.manus.im/docs/v1/connectors/overview"
+    ]
+  },
+  {
+    "id": "tip:7cd401785c9e658947e4767463ef52f41c73688ff05ad5ae70dcc23a4902d32b",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/7"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/7",
+      "extracted_text": "Use the Google Calendar connector to schedule recurring agents that run audits automatically."
+    },
+    "analysis": "Calendar access supports event data. Recurring execution is a Manus scheduling feature; a calendar entry alone does not prove an audit ran. Verify each run against its own output.",
+    "publisher_references": [
+      "https://open.manus.im/docs/v1/connectors/overview",
+      "https://www.manus.im/cs/blog/manus-schedules"
+    ]
+  },
+  {
+    "id": "tip:c86107a87556ecb26d0a58912b8a1fe15892015c397434b5118ffc811476a838",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/8"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/8",
+      "extracted_text": "Connect Telegram to Manus for mobile access and proactive daily morning briefings."
+    },
+    "analysis": "A mobile message channel and a recurring briefing require separate setup. Check timezone and delivery destination, then distinguish a missed trigger from an undelivered completed report."
+  },
+  {
+    "id": "tip:b540a6dc880cd82ead7009f423706d59011200c147c986276987621f16f07d17",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/9"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/9",
+      "extracted_text": "Build 'disposable apps' for specific project weeks rather than committing to full development."
+    },
+    "analysis": "A short-lived app still needs a defined data owner and expiry. For a one-week project, test the essential workflow and provide an export path before the app is retired."
+  },
+  {
+    "id": "tip:93bb6fbefcef8f3ec2be6734e66efa01a5947dfab59f92ad1ca37c61a53a27df",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus AI/10"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus AI/10",
+      "extracted_text": "Test outreach campaigns with 10 sends first, measure reply rates, iterate, then scale."
+    },
+    "analysis": "Ten outbound messages can uncover broken delivery or a confusing pitch, but one extra reply changes the observed rate by ten percentage points. Treat this as an initial operational check rather than a stable conversion estimate."
+  },
+  {
+    "id": "tip:7865cff4b69690429added4028f6451dda11520294510dd892775c46639f852a",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus/0",
+      "extracted_text": "Use the task-to-skill feature to convert completed Manus tasks into reusable automated workflows."
+    },
+    "analysis": "Manus documents packaging a completed workflow into a skill. Replace identifiers tied to the original run with inputs and replay it on a different example to distinguish reusable instructions from a saved result.",
+    "publisher_references": [
+      "https://manus.im/blog/manus-skills"
+    ]
+  },
+  {
+    "id": "tip:22f102fa1c6b200c6a96ff4b4a31748efdd6ef3f27f22eec54f2539a11057b04",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus/1",
+      "extracted_text": "Remote computer control via phone allows triggering Manus workflows without being at your desktop."
+    },
+    "analysis": "Distinguish issuing a remote request from the machine actually performing it. Record the intended host and whether a disconnected machine leaves the request pending, failed or already completed."
+  },
+  {
+    "id": "tip:efcb1f96dfc8a8852c8196cfbe2282879598e9ef175fbcb1ddc86180aad4e90d",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Manus/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Manus/2",
+      "extracted_text": "Manus can generate product shots and ad creatives directly, eliminating separate design tool steps."
+    },
+    "analysis": "Review generated product imagery against the physical item's geometry, color and markings. A persuasive creative can misrepresent the advertised item even when no separate editor was needed."
+  },
+  {
+    "id": "tip:998c4a07ef5fe3b37cbc3b55abfb2c7e90270006754c63f290f6a89c9f0b31e5",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Google Stitch/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Google Stitch/0",
+      "extracted_text": "Upload a screenshot of any app or website to let Stitch analyze and recreate or remix its design."
+    },
+    "analysis": "The publisher describes screenshots and sketches as visual inputs for UI generation. Inspect responsive behavior and missing states separately; a screenshot supplies no event handlers or data model.",
+    "publisher_references": [
+      "https://developers.googleblog.com/stitch-a-new-way-to-design-uis/"
+    ]
+  },
+  {
+    "id": "tip:ae42dd36e6f6325950b8454547c68bc754c0836c798316aa5dfaf8874dfb9fbe",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Google Stitch/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Google Stitch/1",
+      "extracted_text": "Iterate on generated UI in real time with plain-language commands like make this button red or add a column."
+    },
+    "analysis": "Natural-language iteration can update a visual draft. Compare the requested change against the previous revision at small and large widths so unrelated controls do not regress.",
+    "publisher_references": [
+      "https://developers.googleblog.com/stitch-a-new-way-to-design-uis/"
+    ],
+    "prompt_fragments_verbatim": [
+      "make this button red",
+      "add a column"
+    ]
+  },
+  {
+    "id": "tip:3f6846c17498b6ecd94f6c4181ce2c98888660fec9e1b5ba2897c6f0cb1df70d",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Google Stitch/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Google Stitch/2",
+      "extracted_text": "Connect directly to Google Firebase from within Stitch to get a deployable backend alongside the generated UI."
+    },
+    "analysis": "The cited launch guide covers UI and frontend output. Backend deployment additionally requires an identified Firebase project, access rules and a successful integration test. The frozen claim supplies no such evidence.",
+    "publisher_references": [
+      "https://developers.googleblog.com/stitch-a-new-way-to-design-uis/"
+    ]
+  },
+  {
+    "id": "tip:103f40882535adfdd508f34e1172d3d8b018511b810559b775ca9dce77a03852",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Gemini/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Gemini/2",
+      "extracted_text": "Use Gemini Canvas to transform boring documents and notes into polished presentations instantly"
+    },
+    "analysis": "Turning notes into slides requires selecting evidence, sequencing claims and checking that each chart still has a source and unit. The word 'instantly' gives no measure of editing time through an acceptable deck."
+  },
+  {
+    "id": "tip:802579583995e800e45e0e5dcf10079241968a8731d932801659cc74da248dc2",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Gemini/3"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Gemini/3",
+      "extracted_text": "Use Google Opal for workflow automation as a free, Google-native alternative to n8n"
+    },
+    "analysis": "Google retired the hosted Opal service on November 17, 2026. Drive files retain original prompts, but rebuilding a multistep workflow in Gemini requires reconstructing its dependencies; an old shared URL no longer runs it.",
+    "publisher_references": [
+      "https://developers.google.com/opal/faq"
+    ]
+  },
+  {
+    "id": "tip:5c5646cab1bd8d6940618c8bc02cfd6c49d7780e644bb77ace070743a707a5ef",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Higgsfield AI/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Higgsfield AI/0",
+      "extracted_text": "Use the viral presets feature to match your video style to a proven viral format in seconds without manual editing."
+    },
+    "analysis": "A preset reproduces style choices. Test watch-through against a comparable clip and audience before crediting the preset with the original format's reach."
+  },
+  {
+    "id": "tip:749d6525c410578aeb5e1d49bb33a2c2c3421b1c098ec1a3054de033e63eb717",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Higgsfield AI/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Higgsfield AI/1",
+      "extracted_text": "Use Higgsfield MCP to run the full UGC campaign pipeline (trend research → content plan → video generation → Meta Ads scheduling) inside a single Claude chat session."
+    },
+    "analysis": "Separate creative generation from ad scheduling. A returned video is evidence only of asset production; publication needs an authorized ad account, campaign settings and a separate delivery record."
+  },
+  {
+    "id": "tip:ad0d9a7be178a1b6223fabf611f6dec5acfd63136c6a8de95d8ddf5c27eb5ffe",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Higgsfield AI/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Higgsfield AI/2",
+      "extracted_text": "Use Higgsfield's Adobe plugin to fix footage errors, update client assets, and change scenes without reshoots — directly inside your Adobe editing workflow."
+    },
+    "analysis": "Higgsfield documents generating or editing selected footage inside Premiere Pro and After Effects. Compare the modified frames with the approved client asset before treating a generated correction as a substitute for a reshoot.",
+    "publisher_references": [
+      "https://higgsfield.ai/enterprise-help-center/platform/plugins"
+    ],
+    "host": "macOS or Windows with Adobe Premiere Pro or After Effects 2025+",
+    "artifact_check": "Publisher documentation review only; installer not downloaded or scanned."
+  },
+  {
+    "id": "tip:19ee26494d8b8fc7c05418214807d86b8340de603fccf5d0f91b6205482f032c",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Higgsfield AI/3"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Higgsfield AI/3",
+      "extracted_text": "Use Higgsfield's Premiere Pro plugin to uncrop frames and generate alternative camera angles non-destructively without reshoots"
+    },
+    "analysis": "The publisher describes reframing for another aspect ratio. Content beyond the captured frame or from a new camera position is synthesized; preserve the original take and compare continuity across adjacent frames.",
+    "publisher_references": [
+      "https://higgsfield.ai/enterprise-help-center/platform/plugins"
+    ],
+    "host": "macOS or Windows with Adobe Premiere Pro or After Effects 2025+",
+    "artifact_check": "Publisher documentation review only; installer not downloaded or scanned.",
+    "related_frozen_id": "tip:ad0d9a7be178a1b6223fabf611f6dec5acfd63136c6a8de95d8ddf5c27eb5ffe"
+  },
+  {
+    "id": "tip:78256e4f30d78aa70c600f65030c56b2e4b78777181f3f33ae7ee084c61d954c",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Higgsfield AI/4"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Higgsfield AI/4",
+      "extracted_text": "Higgsfield's free Premiere & After Effects extension enables instant frame uncropping, alternative camera angle generation, and background removal without reshoots"
+    },
+    "analysis": "The publisher confirms background isolation and reframing, and lists Adobe 2025 or newer. Installer availability does not establish a free generation allowance or identical features across every host.",
+    "publisher_references": [
+      "https://higgsfield.ai/enterprise-help-center/platform/plugins"
+    ],
+    "host": "macOS or Windows with Adobe Premiere Pro or After Effects 2025+",
+    "artifact_check": "Publisher documentation review only; installer not downloaded or scanned.",
+    "related_frozen_id": "tip:ad0d9a7be178a1b6223fabf611f6dec5acfd63136c6a8de95d8ddf5c27eb5ffe"
+  },
+  {
+    "id": "tip:4c1ce2f0a145f73c5237813690ea86afefd5b683169152d8ea8779c926bcc91e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Cinema Studio 2/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Cinema Studio 2/0",
+      "extracted_text": "Use character sheets in Cinema Studio 2 to keep characters visually consistent across AI-generated shots."
+    },
+    "analysis": "A character sheet specifies identity anchors such as wardrobe and silhouette. Check them across wide shots, profiles and lighting changes, where a single reference angle may be insufficient."
+  },
+  {
+    "id": "tip:36c08159ddd612406e8f5f5deb8297091e32ab2761dfc22f0bb7e61891825c24",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Cinema Studio 2/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Cinema Studio 2/1",
+      "extracted_text": "Combine Handheld Camera mode with a Horror genre preset to drastically shift mood without rewriting prompts."
+    },
+    "analysis": "Camera motion and genre preset are two simultaneous changes. Compare four combinations on the same shot to attribute a mood shift to the camera, the grade or their interaction."
+  },
+  {
+    "id": "tip:f1cbe7321c0d3d758607d717ffe81f78e2b09a90f38f3a8dc49e2a5dd675d094",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/ScrapeGraph AI/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/ScrapeGraph AI/0",
+      "extracted_text": "Use SmartScraperGraph for single-page extraction with a natural language prompt"
+    },
+    "analysis": "The publisher distinguishes SmartScraperGraph's single input from its multipage graph. Preserve page URL, capture date and source passage for each extracted field; missing data should remain empty.",
+    "publisher_references": [
+      "https://github.com/ScrapeGraphAI/Scrapegraph-ai"
+    ]
+  },
+  {
+    "id": "tip:c2c1e52e8076cbd04305132a643389a4dcf91018a649311f492642d458595af4",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/ScrapeGraph AI/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/ScrapeGraph AI/1",
+      "extracted_text": "Works with ChatGPT, Claude, Gemini, and Ollama backends"
+    },
+    "analysis": "The publisher describes hosted APIs and local Ollama models. These routes expose different data: a hosted model may receive extracted page text, while a local model still needs web access for a remote input page. Verify provider support on the installed version.",
+    "publisher_references": [
+      "https://github.com/ScrapeGraphAI/Scrapegraph-ai"
+    ]
+  },
+  {
+    "id": "tip:078c75508a79c7bdf44763901867c0ead7d46748eba894f0e8f3bc07607ec0b1",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/N8N/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/N8N/0",
+      "extracted_text": "Reserve n8n for workflows where every step is known and the AI should operate within a strict, constrained node."
+    },
+    "analysis": "Use a deterministic node for a known transformation and isolate the model where interpretation is needed. An execution record lets a reviewer trace which step changed a field.",
+    "publisher_references": [
+      "https://docs.n8n.io/workflows/executions/all-executions/"
+    ]
+  },
+  {
+    "id": "tip:abb5ea301ae6893b714efbd80f68617378f057b7531ad47c21bc5828c65f0bc6",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/N8N/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/N8N/1",
+      "extracted_text": "Connect Claude Code to n8n via the n8n MCP server to generate complete automation workflows from a single prompt — the MCP provides knowledge of all 1,851+ n8n nodes."
+    },
+    "analysis": "The node count does not identify a specific MCP publisher or version. Distinguish schema lookup, workflow creation and permission to execute it; a generated graph still needs credential mapping and a test run."
+  },
+  {
+    "id": "tip:a3b9c91de5a95370496db25c8db8f1d081412d0a47070c30e36a96da34b9beda",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Perplexity/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Perplexity/0",
+      "extracted_text": "Use Perplexity as your AI-powered search engine to get direct answers with citations for research tasks"
+    },
+    "analysis": "Follow each answer citation to its underlying passage and verify whether it supports the exact claim, including date and scope. Repeated citations to the same reporting chain count as one source."
+  },
+  {
+    "id": "tip:fb8ba49ebec42d32db7af50c421d598439bf34057f8fa9fb72300a585272c2c1",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Perplexity/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Perplexity/1",
+      "extracted_text": "Use Perplexity Computer for automated workflows: landing pages, competitor intelligence, sales briefs, slides, and contract review"
+    },
+    "analysis": "A landing page, a slide deck and a competitor brief have different acceptance tests. Verify the page at its target URL, the exported deck's rendering and the brief's dated sources individually."
+  },
+  {
+    "id": "tip:f11b23d49cff2498211c55557b3879367a866e2e6c00ac4d2cdf32692745bb1d",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Nexos.ai/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Nexos.ai/0",
+      "extracted_text": "Use Nexos.ai to access ChatGPT, Claude, and Gemini models under one subscription instead of paying for separate plans."
+    },
+    "analysis": "A shared gateway can simplify access, but a subscription claim says nothing about model versions, message limits or feature parity. Compare the specific workflows and data recipients before replacing separate plans."
+  },
+  {
+    "id": "tip:b4b94fd56893b9d5eb26032a52c804283dc40fa6eaccfb44bd3f4e222c23f603",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Nexos.ai/1"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Nexos.ai/1",
+      "extracted_text": "Test your Nexos.ai agent with a real run before saving to confirm it is pulling live data — not hallucinating."
+    },
+    "analysis": "Use a known mutable test record with a timestamp and verify the returned value against its origin. A plausible answer on a live run can still come from cached or invented data."
+  },
+  {
+    "id": "tip:0883161ff7b3f63453129a0fe4bcf67466941a83c15b74d77c54e27eb0cb2918",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/by_tool/Claude Code/55"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/by_tool/Claude Code/55",
+      "extracted_text": "Install the Picsart MCP server to get AI image generation, background removal, and effects directly in Claude Code"
+    },
+    "analysis": "Picsart publishes the same remote Gen AI MCP endpoint captured by the later screen-URL lane. Its generation service and its enterprise documentation MCP serve different purposes. Prompts and selected media go to Picsart; the separate Remove Background REST guide proves API availability but not the exact MCP tool list for a particular account.",
+    "publisher_references": [
+      "https://picsart.com/gen-ai-mcp/",
+      "https://docs.picsart.io/docs/creative-apis-remove-background-example"
+    ]
+  }
+]

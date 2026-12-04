@@ -261,3 +261,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 059
 
 2760 of 42280 frozen IDs reconciled; 39520 open. Reviewed 41 previously untouched Claude tips. Twelve findings reference publisher guides covering connector access, files, usage, personalization, project knowledge, skills and artifacts. Preserved six prompt cues separately, and linked related reviews across groups. The Viralo mention supplies no verified service endpoint; the finding credits only review of the extracted tip. The reviewed inputs were catalog text and documentation. No executable artifact was installed or scanned, OS compatibility tested, private records transferred or videos credited. Starting main matched batch 058; no intervening intake.
+
+### Checkpoint after batch 060
+
+2795 of 42280 frozen IDs reconciled; 39485 open. Analyzed 35 extracted records. Identified the retirement of hosted Opal, located the publisher's Picsart generation endpoint, and reconciled three overlapping Adobe extension tips. Checked publisher documentation, without executing or scanning an installer. Later catalog changes are in subsequent/060-changes.json. The 18 updated video records expose 16 descriptions and two titles in their transcript fields. No video credited.

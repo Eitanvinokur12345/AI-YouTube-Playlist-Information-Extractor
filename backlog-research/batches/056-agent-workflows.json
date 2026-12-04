@@ -1,0 +1,849 @@
+[
+  {
+    "id": "tip:32ba09f35c58d6b386410e002e75291db460b10a0d31fee9fcfd0433804e1b90",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/0",
+      "extracted_text": "Queen/worker agent swarms with shared memory outperform a single agent and auto-route subtasks by complexity."
+    },
+    "analysis": "A shared memory can propagate the same incorrect premise to every worker. Compare the swarm with a single worker on identical inputs and count coordination time and corrected outputs; the row supplies no comparative results."
+  },
+  {
+    "id": "tip:08012fb40f351f57dfee69da323e1537f0a9c134b8d08d803c45774ca6252e9b",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/2",
+      "extracted_text": "Agentic 'digital employees' can run full web workflows - browsing, forms, email - unattended."
+    },
+    "analysis": "Split browsing and form preparation from actions such as sending mail. A browser reaching a confirmation screen is insufficient evidence of delivery; a receipt tied to the intended account is stronger."
+  },
+  {
+    "id": "tip:830b1b9fb4068002a68c702d8dfe324725c518e069e9440dabaef206244f6b65",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/3"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/3",
+      "extracted_text": "Layer specialized sub-agents (security, memory, session learning) to handle domain-specific tasks within a larger workflow"
+    },
+    "analysis": "Give each reviewer a distinct question and an explicit output field. Evaluate how many unique defects each specialist catches after removing overlaps."
+  },
+  {
+    "id": "tip:d6b20f57566183b93dac92c4a826a63071605d9ca7172f0ed3160ea36db7e8ae",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/4"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/4",
+      "extracted_text": "Use the Goal-Plan-Tools-Execute-Check-Retry-Finish loop as the core design pattern for autonomous AI agents"
+    },
+    "analysis": "Give the check step an observable success predicate and the retry step a maximum attempt count. Persist the last confirmed state so a retry cannot repeat a completed side effect.",
+    "supporting_publisher_reference": {
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "section": "Agents",
+      "role": "Independent pattern reference, not attribution of the frozen text"
+    }
+  },
+  {
+    "id": "tip:6c6ba4893166644dc81839d5e9040e2e88d6609b736e48ed81e2d9e35028a5db",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/5"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/5",
+      "extracted_text": "Use a shared spec or brief file as a coordination layer between specialized agents instead of direct agent-to-agent messaging"
+    },
+    "analysis": "Record the brief revision each worker read. When the brief changes, invalidate only outputs that depended on the changed requirement; a shared file alone cannot resolve conflicting edits."
+  },
+  {
+    "id": "tip:6c40bbdc23894690b3d22ed5ca64a884d6bf748c1e6037199a3501f13aed8017",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/6"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/6",
+      "extracted_text": "Assign each agent in a pipeline a single phase of responsibility (draft, review, publish) to keep the workflow robust and easy to debug"
+    },
+    "analysis": "Give draft, review and publication separate states. If publication times out, reconcile against the destination before replaying it so an approved draft is published once."
+  },
+  {
+    "id": "tip:397190c928304a72c42855b1afbad72fac6fc704de877d831a97b12496a015c1",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/7"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/7",
+      "extracted_text": "Distinguish between a one-off subagent helper and a dynamic workflow control system — the control system manages order, loops, and synthesis."
+    },
+    "analysis": "A one-off worker returns one result; a controller also owns dependencies, cancellation and incomplete runs. Introduce a controller when another step actually depends on that durable state.",
+    "supporting_publisher_reference": {
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "section": "Workflow: Orchestrator-workers",
+      "role": "Independent pattern reference, not attribution of the frozen text"
+    }
+  },
+  {
+    "id": "tip:9166533d570e5ef7f6e8763aecd8cf9483f0e82d713c44ecfa503c9691c9c077",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/8"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/8",
+      "extracted_text": "Have agents verify other agents as an independent check, especially for accuracy-critical or adversarial tasks."
+    },
+    "analysis": "Have the verifier inspect the underlying evidence or run a separate check. Repeating a conclusion from the same summary can reproduce the original error even when two agents agree."
+  },
+  {
+    "id": "tip:4707eed84026bf1d55492434b83d113a7de0ac06c4e06f08db80c5977a194351",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/9"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/9",
+      "extracted_text": "Deploy multiple agents with opposing stances to reduce single-model agreement bias"
+    },
+    "analysis": "Collect independent initial positions before exposing either to the other. Resolve disagreements against a source or test, since adopting opposing personas does not measure correctness."
+  },
+  {
+    "id": "tip:431febd446c2d52029638dd773ec856bcc920a9557cd84d05e535ccf1cc2ba84",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/10"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/10",
+      "extracted_text": "AI safety is an ecosystem property — embedding safe models with unsafe ones degrades the safe models' behavior"
+    },
+    "analysis": "The row proposes an interaction effect without giving a study or measured outcome. Compare the same task alone and with peer outputs, holding tools fixed, and record which peer message preceded any behavior change."
+  },
+  {
+    "id": "tip:58410364b9972dc666de48111d4ca55a41729df7462b2e83e9f159c08c8952d5",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/11"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/11",
+      "extracted_text": "Use multi-agent simulations with real-world data to reveal behavioral differences invisible in standard benchmarks"
+    },
+    "analysis": "Preserve held-out traces and a baseline for comparison. Simulation can expose coordination failures, but the result transfers only to the behaviors and conditions represented in those traces."
+  },
+  {
+    "id": "tip:98cbd6e34c297adac0b834a912cba7528facf5acc2b1bc58fab67c13c4389b46",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/12"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/12",
+      "extracted_text": "Agents with inter-agent messaging and persistent memory can rebuild entire business backends autonomously overnight."
+    },
+    "analysis": "The overnight rebuild claim lacks a repository, acceptance suite or migration result. Backend equivalence would require checking existing data, client behavior and recovery after an interrupted migration."
+  },
+  {
+    "id": "tip:487c1f1746c044b9880ee37b41ea7969434103567af3a086b9dcaab46f09ea52",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/13"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/13",
+      "extracted_text": "Configure agents to proactively suggest tasks rather than waiting for prompts — shifts AI from reactive tool to proactive assistant."
+    },
+    "analysis": "Keep a suggested task distinct from authorization to execute it. Measure accepted suggestions per review hour so a growing suggestion queue does not masquerade as useful work."
+  },
+  {
+    "id": "tip:2ec34e8b575a059d443b9a4ef3e7746ae810ca78fba177dcb9482d3da2ba4fff",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/14"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/14",
+      "extracted_text": "Use a goals document as persistent context so agents evaluate all actions against your actual objectives."
+    },
+    "analysis": "Version goals with an owner and expiry or replacement rule. At a checkpoint cite the active goal and the evidence for progress so an obsolete objective is detectable."
+  },
+  {
+    "id": "tip:05335e26cedd819f916bbafc40c4ef1dc488836709860545129d4b973a06982e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/15"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/15",
+      "extracted_text": "The 4 stages of AI adoption: prompting → packaging skills → delegating tasks → orchestrating systems. Most users never leave Stage 1."
+    },
+    "analysis": "The four stages classify uses; the row gives no adoption sample or evidence that most users stay at stage one. Use the labels to describe how a task runs without treating later stages as inherently better."
+  },
+  {
+    "id": "tip:3dcb0670d57de33d26792b6c301cc8674a832933e4f2fb3a0676c60be3b9b2ac",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/16"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/16",
+      "extracted_text": "Model regressions can stem from subtle training tradeoffs (helpfulness vs. capability) — watch postmortems to understand version-to-version changes."
+    },
+    "analysis": "Re-run the same saved inputs and scoring rubric across model versions before attributing a regression to training. A postmortem may explain a measured change; the row does not identify one."
+  },
+  {
+    "id": "tip:dc09f01ee5b9bb7357b7a6ce281f418a6fdabe747d0ae131aef1356db383ec0c",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/17"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/17",
+      "extracted_text": "Route agent instructions through external channels (Telegram, Discord) to decouple your workflow from the AI tool native interface."
+    },
+    "analysis": "Bind each incoming message to an authorized sender and an operation ID. The latter prevents a redelivered mobile message from issuing the same action twice."
+  },
+  {
+    "id": "tip:723a6fe315470b8b09ba0d6e1db4e0f7cf8f60671e773954c16e7dca86775ad9",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/18"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/18",
+      "extracted_text": "Treat agent skills as natural-language software modules: define once, invoke repeatedly across any agent or pipeline."
+    },
+    "analysis": "A reusable instruction needs declared inputs, output examples and host capabilities. Test it with missing tools before assuming it transfers across agent runtimes."
+  },
+  {
+    "id": "tip:0a3c958b1d094c965885fe627ffe9b641687dd702996837291098016dbaef8c2",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/19"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/19",
+      "extracted_text": "Build self-improving agent systems that generate new skills based on what worked in prior runs."
+    },
+    "analysis": "Save a candidate skill with the originating trace and test it on an unseen case before promoting it. Success on the trace that produced it can merely encode that example."
+  },
+  {
+    "id": "tip:38b680dc89dd69c1fe51c25212c07fd5de1abd96a269869db3a351dc59801386",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/20"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/20",
+      "extracted_text": "AI agents amplify vague thinking — do a 'GPS check' to validate your process before automating it"
+    },
+    "analysis": "Map the input, decision and owner for one real case before delegating. If two people disagree on the expected result, settle that ambiguity before judging agent quality."
+  },
+  {
+    "id": "tip:83900da72db0a39006f1333d535812e74043fcc10a7127126e9642dd89154427",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/21"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/21",
+      "extracted_text": "Agents fail because they inherit bad workflows, not because the AI is wrong — fix the process first"
+    },
+    "analysis": "Replay a failed case manually using the same inputs. If the rule is ambiguous, repair the workflow; if the rule is clear and the agent deviated, investigate interpretation or execution."
+  },
+  {
+    "id": "tip:c39fac7b7f1e64d1fb7a98f4b454bc80fd8fb13a8651e56bae943246d492588f",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/22"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/22",
+      "extracted_text": "Use narrow, specific agents for repeated, hated tasks rather than trying to build broad general intelligence"
+    },
+    "analysis": "Start with an irritating task whose inputs and completion can be stated precisely. Measure net time saved after handling exceptions; annoyance alone does not predict savings."
+  },
+  {
+    "id": "tip:2c2c2477a5620e6ac7f5f0b1314340e0f4ceb47cd2c9722873463339f6b99f04",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/23"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/23",
+      "extracted_text": "Level up from isolated Claude Code sessions to a coherent system by having all sessions share a single knowledge base"
+    },
+    "analysis": "Attach ownership, timestamps and access boundaries to shared notes. Otherwise a mistaken assumption can survive a session reset and affect every later session."
+  },
+  {
+    "id": "tip:a797a9afad4b9170a472f1b3d5f45fdd2876433a21e8fc13407e8c31c63a3b9a",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/24"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/24",
+      "extracted_text": "Autonomous AI agents can now handle end-to-end workflows that previously required multiple human handoffs"
+    },
+    "analysis": "Map each removed human handoff to the check or authority it previously supplied. End-to-end coverage is credible only when exceptional inputs also have a destination."
+  },
+  {
+    "id": "tip:9a5e09f4cca5859a7ded186804e8f72a9e3a8124cb924e9e96a5623887624b82",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/26"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/26",
+      "extracted_text": "Agentic AI systems are dramatically accelerating GitHub commit frequency, signaling a new era of autonomous software development"
+    },
+    "analysis": "Commit frequency measures activity and is sensitive to commit size, bots and squashing. A productivity claim needs comparable completed changes and post-merge defect rates."
+  },
+  {
+    "id": "tip:53c3a2a951bd4bd411748ed74e7ca571000b2b0336fff0e83ec0c6619128c48b",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/28"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/28",
+      "extracted_text": "Evaluate AI systems on contextual continuity across hundreds of conversations, not just individual response quality—long-term understanding is the harder and more important test"
+    },
+    "analysis": "Test continuity by changing a preference midway and later requesting a task where the old and new values imply different answers. Score correct updates and unwanted carryover across projects separately."
+  },
+  {
+    "id": "tip:ddceef421cf4275a2fecfcfaccb40b1eb580e332202842ba3062d5f98863b67e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/29"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/29",
+      "extracted_text": "At level 3 AI adoption, decompose workflows into specialized agents (qualifier, data fetcher, drafter) that hand off work to each other — the human only sets the rules and reviews final output."
+    },
+    "analysis": "Define the qualifier's rejection reasons, the fetcher's evidence and the drafter's required inputs. A missing field should stop the dependent stage so a polished draft cannot hide failed acquisition."
+  },
+  {
+    "id": "tip:bc2d3a8ee1d9ba85d2882835db2e790c8476bc1e195aca93226e67011a4190f3",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/30"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/30",
+      "extracted_text": "Every serious agent platform supports a memory file (claude.md / agents.md) — the agent reads it at session start and follows its rules forever. One file eliminates the most repeated mistakes."
+    },
+    "analysis": "Treat the memory-file assertion as host specific. Test file discovery from the relevant working directory and whether conflicting instructions override it; permanent compliance is unsupported."
+  },
+  {
+    "id": "tip:ee8f2488f9aa213dc75cc66aed56d076be2fa433bfd35ff069ae8e0f60dc9eb8",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/31"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/31",
+      "extracted_text": "Write agent prompts as contracts, not descriptions: Goal (outcome), Constraints (what not to do), Format (exact output shape), Failure (what to do when stuck)."
+    },
+    "analysis": "Add one valid output and one failure example to a goal/constraints/format contract. A required failure path lets an agent return insufficient evidence without inventing a successful result."
+  },
+  {
+    "id": "tip:7cf8e8d4b7de11eddb2b645ab6ace1e66ff6e44709152fb6f2437f1750aabc52",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/32"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/32",
+      "extracted_text": "Use progressive disclosure in agent context: auto-load a trunk file with pointers, then let the agent load only the branches it needs for each task."
+    },
+    "analysis": "Use pointers that name both the resource and the condition for reading it. Validate broken links and ensure a worker can discover an essential branch from the initial context."
+  },
+  {
+    "id": "tip:4d851a872f430ab33f45a2139ba2bb2af87242485550fad261296d71b97f201a",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/33"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/33",
+      "extracted_text": "Build business AI agents one at a time — start with the highest-cost repetitive task."
+    },
+    "analysis": "Rank candidates by frequency times recoverable handling time, then subtract verification and exception costs. Pilot one high-ranked task before extrapolating savings to others."
+  },
+  {
+    "id": "tip:3a5a1dacbc740eff13f21cd1239c71c04e007408efe011001006087d7e5f6357",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/34"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/34",
+      "extracted_text": "An inbox triage agent categorizing emails by urgency can save ~2 hours per day."
+    },
+    "analysis": "Measure triage time before and after deployment, including correction of urgent messages missed by the classifier. The row supplies no baseline for the two-hour estimate."
+  },
+  {
+    "id": "tip:299426204cc7092c22b1e14c6d80e9d018a0cfaad0a25940fca2d01c3534b185",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/35"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/35",
+      "extracted_text": "A lead qualifier agent can replace manual SDR work for inbound leads by auto-scoring and routing."
+    },
+    "analysis": "Record why leads were routed and sample discarded leads for missed opportunities. A system assessed only on accepted leads cannot reveal how many good leads it filtered out."
+  },
+  {
+    "id": "tip:9a16b715a9beda20557a1e9b97813066afe8b2699635c7832205d1b920d4cbb1",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/36"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/36",
+      "extracted_text": "A weekly reporter agent pulling metrics from CRM, ads, and finance tools eliminates status meetings."
+    },
+    "analysis": "Agree on account identifiers, reporting window and metric definitions across sources. A weekly report can replace status collection while decisions or conflicting figures may still require discussion."
+  },
+  {
+    "id": "tip:add697891512b0faa6416905569bde915ce730ac0f4279a0184cbcbcfe9046ab",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/37"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/37",
+      "extracted_text": "Over-permissioning AI agents is a critical security risk — grant only the minimum permissions needed for the specific task."
+    },
+    "analysis": "Map each task to its minimum data and allowed operation. Test with an account that can read the required records and verify that attempted writes are denied by the service."
+  },
+  {
+    "id": "tip:caad5a0bd8105f779e2a27f9b4bf11593248f8a2da5e3e49450749b478f3cda8",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/38"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/38",
+      "extracted_text": "Every AI agent needs fallback rules: route low-confidence, out-of-scope, or keyword-triggered requests to a human immediately."
+    },
+    "analysis": "Define fallback using observable conditions such as missing consent, ambiguous identity or a failed check. Include the unresolved input and evidence in the escalation so a person can resume the work."
+  },
+  {
+    "id": "tip:6f35cb8976252eabab24c2221d966139cd07c2acfd7bfc5936ee369af06ec19f",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/40"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/40",
+      "extracted_text": "Assign each agent a distinct role, personality, and tone to improve task-specific output when building large agent fleets."
+    },
+    "analysis": "Define the work product and rubric before varying persona or tone. Score role-specific accuracy separately from style to see whether specialization changes the result."
+  },
+  {
+    "id": "tip:d215f8865486e873463c32dc42acbd30a53e4ab4e64d6ce63087c07f646f06cf",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/41"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/41",
+      "extracted_text": "Run department-scoped agent groups in parallel to eliminate sequential bottlenecks across multi-functional workflows."
+    },
+    "analysis": "Draw the dependencies first. Departments can work concurrently on independent inputs; shared writes or an unresolved upstream metric still require ordering or reconciliation."
+  },
+  {
+    "id": "tip:96efc0f3051a48420716fc74e8b752c702c93963da9d0f35399b6438874c6b87",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/42"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/42",
+      "extracted_text": "Decompose a complex audit workflow into domain-specialized agents (one per SEO domain) so each runs focused analysis in parallel."
+    },
+    "analysis": "Run audit sections against one captured site version and key findings by page and issue type. This allows overlapping reports to be merged without losing the evidence for each page.",
+    "supporting_publisher_reference": {
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "section": "Workflow: Parallelization",
+      "role": "Independent pattern reference, not attribution of the frozen text"
+    }
+  },
+  {
+    "id": "tip:589b4e18b647201ba3911318a7c102e74651bb5b0c33c1624ade8964d7d88aad",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/43"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/43",
+      "extracted_text": "Structure multi-agent debates with clearly differentiated roles so each agent genuinely challenges the others rather than echoing the same answer."
+    },
+    "analysis": "Ask debaters for a falsifiable prediction and their strongest contrary evidence. Two eloquent positions are informative only where their predictions can be distinguished."
+  },
+  {
+    "id": "tip:87887019d470dd310dcb304a6983f9570f39927c96c0a506fbc38ce7aeba41a5",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/44"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/44",
+      "extracted_text": "Use a final synthesis agent separate from the debate participants to produce an unbiased, pressure-tested conclusion."
+    },
+    "analysis": "Pass the underlying evidence and unresolved contradictions to the synthesizer. Separate authorship does not establish neutrality; require an explanation for accepting or rejecting each disputed claim."
+  },
+  {
+    "id": "tip:ca0d05116a7827fb56c96152f3320e4e563ce325d723b50da120a37483285951",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/46"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/46",
+      "extracted_text": "Continuously update a skill based on how well it performs, rather than treating it as a one-off prompt."
+    },
+    "analysis": "Version skill edits and replay past failures together with previously passing cases. Promote an edit only when improvement survives that comparison; otherwise retain the earlier version."
+  },
+  {
+    "id": "tip:aa1e55ead18e94a882dc44037d2a2fbfa385f01bed67670d8bf2d5499c48f362",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/47"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/47",
+      "extracted_text": "Replace one-shot prompting with loop engineering: build small scheduled programs that pull live data, decide, and act autonomously toward a defined outcome, rather than orchestrating everything by hand."
+    },
+    "analysis": "Persist a cursor for the live input and an action receipt for writes. After interruption, first reconcile the receipt so a timer tick cannot replay an already completed action."
+  },
+  {
+    "id": "tip:c6572ffd87da5a62cbe396e849a74a8df08be7de47c30da0ce7db4c016b7c824",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/48"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/48",
+      "extracted_text": "The AI loop pattern: give an agent an outcome target and let it iterate (build → self-review → rebuild) until the result matches your goal — like a cron job with reasoning, especially effective in Claude Code agent mode."
+    },
+    "analysis": "Define acceptance outside the generator and record attempts that change nothing. Stop on a passing check, exhausted budget or repeated lack of progress rather than looping indefinitely.",
+    "supporting_publisher_reference": {
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "section": "Workflow: Evaluator-optimizer",
+      "role": "Independent pattern reference, not attribution of the frozen text"
+    }
+  },
+  {
+    "id": "tip:d7d4f716dc44716de7bbd6d5b2d7dbca96fe483015df1566af778e2c0ffa5e3a",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/49"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/49",
+      "extracted_text": "The ReAct loop (Reason → Act → Observe) is the core of all AI agents — debug by identifying which step is failing: stuck looping = reasoning step, wrong actions = act step, ignoring results = observe step."
+    },
+    "analysis": "Trace the proposed action, actual tool request and observed result separately. A loop may come from stale observations or an unavailable tool; the symptom alone cannot locate the defect."
+  },
+  {
+    "id": "tip:b3a9bcc2335dde5cb90ea8c2858db9cb9cac0021916d45c2b541a2cf9886616d",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/50"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/50",
+      "extracted_text": "Add observability and audit logs to agents before treating them as autonomous employees — review a sample weekly; agents that are watched improve, unmonitored agents fail silently."
+    },
+    "analysis": "Sample both successful and failed runs and link each intervention to a later outcome. Logging provides evidence for improvement; observation alone does not improve an agent."
+  },
+  {
+    "id": "tip:53374924a8149b835748c94fcb603f02cc830f19eb62992de41f36831ac78238",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/51"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/51",
+      "extracted_text": "Build your own small skills/agents with AI coding tools (Cursor, Claude Code) even outside of work tasks — it teaches you how these systems actually behave, which compounds into being faster and better at building bigger ones."
+    },
+    "analysis": "A small practice project is informative when failure is inspectable. Keep one input that previously failed and use it to check whether a later design change really helped."
+  },
+  {
+    "id": "tip:de90744d982715f66862bb6422f6db861fdfbdafc71cbbf8bae46708144b7592",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/agents/52"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/agents/52",
+      "extracted_text": "Keep the mental model simple: an AI agent is just an LLM using tools in a loop until the task is done — don't over-mystify it."
+    },
+    "analysis": "The loop model helps explain what happens between tool calls. To debug a real run, also record its termination condition and what state survives a restart.",
+    "supporting_publisher_reference": {
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "section": "Agents",
+      "role": "Independent pattern reference, not attribution of the frozen text"
+    }
+  },
+  {
+    "id": "tip:33740c8505835dd58c5afdc3e89e255fc0e98f06104a3d5640df2408832c8794",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/6"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/6",
+      "extracted_text": "Turn successful AI workflows into reusable team assets to accumulate institutional creative knowledge"
+    },
+    "analysis": "Package the original workflow with a worked example, review owner and change history so another teammate can reproduce the result.",
+    "related_frozen_id": "tip:ca0d05116a7827fb56c96152f3320e4e563ce325d723b50da120a37483285951"
+  },
+  {
+    "id": "tip:3df1bdc90ad26b36871af899d9a3e8cab31fc851588ca5501f42788ec738653f",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/parallel tasks/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/parallel tasks/0",
+      "extracted_text": "Spin up background/parallel agent sessions (/agents) so multiple tasks run at once."
+    },
+    "analysis": "The slash command is host specific. Parallelism applies when inputs are independent; simultaneous sessions that overwrite the same file still require coordination.",
+    "related_frozen_id": "tip:d215f8865486e873463c32dc42acbd30a53e4ab4e64d6ce63087c07f646f06cf"
+  },
+  {
+    "id": "tip:519a0783ddbf9b0973cd4464594d31ac5c236876bec6e3fe27adf080b790cbc8",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/12"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/12",
+      "extracted_text": "Scheduled recurring agents that audit your behavior create accountability loops more reliable than willpower."
+    },
+    "analysis": "Record whether a scheduled review led to a completed action. Repeated reminders and claimed superiority to willpower have no outcome evidence in the row.",
+    "related_frozen_id": "tip:b3a9bcc2335dde5cb90ea8c2858db9cb9cac0021916d45c2b541a2cf9886616d"
+  },
+  {
+    "id": "tip:90205898f86134a510a208791bc4768d90aaca87f91bb3408eeb86cbd8f13401",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/20"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/20",
+      "extracted_text": "AI platforms that learn from completed tasks and convert them to reusable skills reduce repeated manual configuration effort."
+    },
+    "analysis": "Count the setup steps actually removed and check the generated procedure on different inputs before reusing it.",
+    "related_frozen_id": "tip:0a3c958b1d094c965885fe627ffe9b641687dd702996837291098016dbaef8c2"
+  },
+  {
+    "id": "tip:a62deefd14813141759e249eec308b7b5502fe877beaad51e45b63213a37472f",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/2",
+      "extracted_text": "Identify your 3 most repetitive tasks before adopting any AI tool, then automate those specific pain points"
+    },
+    "analysis": "A three-item shortlist bounds discovery effort. Use observed frequency and handling time to choose the first pilot; three is a heuristic.",
+    "related_frozen_id": "tip:4d851a872f430ab33f45a2139ba2bb2af87242485550fad261296d71b97f201a"
+  },
+  {
+    "id": "tip:a8f2df8e6f4ce93b30e4c9b641d1645f732a984cfb7d63660239bae9420ed210",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/22"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/22",
+      "extracted_text": "Understand and fix your own process first before throwing an AI tool at a problem — most AI adoption failures come from automating a broken process, not from picking the wrong tool."
+    },
+    "analysis": "Trace a failing transaction end to end before buying another tool. The row gives no sample supporting its claim about the prevalence of adoption failures.",
+    "related_frozen_id": "tip:83900da72db0a39006f1333d535812e74043fcc10a7127126e9642dd89154427"
+  },
+  {
+    "id": "tip:a99afabb47752d999eed04bd13203d414a779cce146b99d82c24294df4534394",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/productivity/10"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/productivity/10",
+      "extracted_text": "Stop chasing every new AI tool — identify your 3 most repetitive tasks and automate those first. Treat AI as a thinking partner, not a search engine."
+    },
+    "analysis": "This repeats the shortlist heuristic and adds a brainstorming use. Compare the proposed task list with a week of actual work to avoid optimizing a memorable but rare task.",
+    "related_frozen_id": "tip:4d851a872f430ab33f45a2139ba2bb2af87242485550fad261296d71b97f201a"
+  },
+  {
+    "id": "tip:ab71361426e83ffb4384b0ba2bb7e308567a279b4b31f6813f9b5b2ad256e38e",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/self-improving systems/2"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/self-improving systems/2",
+      "extracted_text": "Composable skill libraries that self-improve by generating new skills from successful patterns are the foundation of scalable agentic workflows."
+    },
+    "analysis": "For composed skills, also test interactions and version dependencies. A skill passing in isolation may change the input expected by the next one.",
+    "related_frozen_id": "tip:0a3c958b1d094c965885fe627ffe9b641687dd702996837291098016dbaef8c2"
+  },
+  {
+    "id": "tip:b86dee69214a19d004b2584140dda67c688b993c38a572588553d0a1c32e6927",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/14"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/14",
+      "extracted_text": "Connect your AI agent to messaging platforms you already use daily (Telegram, Discord) to enable truly async, mobile agent control."
+    },
+    "analysis": "Mobile messaging separates submission from completion. Return a job identifier and final status to the authorized sender so a delivery acknowledgment cannot be mistaken for execution.",
+    "related_frozen_id": "tip:dc09f01ee5b9bb7357b7a6ce281f418a6fdabe747d0ae131aef1356db383ec0c"
+  },
+  {
+    "id": "tip:ce0d710a0ab90209920ad429b505e3272eac80c6967fe827ad07fd3edbd753d0",
+    "kind": "extracted_tip_analysis",
+    "occurrences": [
+      "tips/general/automation/0"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/tips.json",
+      "pointer": "/general/automation/0",
+      "extracted_text": "Loop an agent against a written goal so it self-checks and keeps working until the goal is met, even for hours."
+    },
+    "analysis": "For a long run persist acceptance evidence and retry state outside the conversation. Elapsed time is not a measure of progress.",
+    "related_frozen_id": "tip:c6572ffd87da5a62cbe396e849a74a8df08be7de47c30da0ce7db4c016b7c824"
+  }
+]

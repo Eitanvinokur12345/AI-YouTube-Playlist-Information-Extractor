@@ -257,3 +257,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 058
 
 2719 of 42280 frozen IDs reconciled; 39561 open. Reviewed 44 Claude Code practice records. Ten findings cite six publisher guides; other findings assess the historical advice and its evidentiary limits. Linked overlapping records, preserved literal prompt examples separately, and qualified the claims about billing, eager instruction imports, side questions, worktrees and rewind. Source materials were text only. No installation or executable malware scan, OS compatibility test, user-data transfer or video analysis was credited. Starting main matched batch 057; no intervening intake.
+
+### Checkpoint after batch 059
+
+2760 of 42280 frozen IDs reconciled; 39520 open. Reviewed 41 previously untouched Claude tips. Twelve findings reference publisher guides covering connector access, files, usage, personalization, project knowledge, skills and artifacts. Preserved six prompt cues separately, and linked related reviews across groups. The Viralo mention supplies no verified service endpoint; the finding credits only review of the extracted tip. The reviewed inputs were catalog text and documentation. No executable artifact was installed or scanned, OS compatibility tested, private records transferred or videos credited. Starting main matched batch 058; no intervening intake.

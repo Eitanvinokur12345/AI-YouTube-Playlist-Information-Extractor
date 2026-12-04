@@ -1,0 +1,41 @@
+[
+  {
+    "id": "repo:danny-avila/librechat",
+    "occurrences": [
+      "tools/tools/518/source_url"
+    ],
+    "scope_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "historical_url": "https://github.com/danny-avila/LibreChat",
+    "catalog_description": null,
+    "frozen_publisher_index_match": null,
+    "original": "https://github.com/LibreChat-AI/LibreChat/tree/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+    "publisher_blobs": {
+      "README.md": "8444555cb1ebd866e70a75caf876d51faf628585",
+      "package.json": "35a9f61be63577454b8dcac9d78ede8b9e6e63e5",
+      "docker-compose.yml": "45cdd950bb6991cf706346b0401906a56611fc0c"
+    },
+    "finding": "The historical owner URL redirects to LibreChat-AI/LibreChat, and the pinned package manifest declares that same repository. This is one upstream project across two historical identities.",
+    "os_and_data": "Inspected the Docker Compose deployment. It sets a MongoDB connection and persistent volumes. Configured model endpoints determine where inference data goes. Host OS compatibility and runtime data flows were not tested.",
+    "static_check": "Reviewed three text blobs. The manifest prepare hook imports Husky. Compose references a mutable latest application image. These findings limit the scope of reproducibility; package dependencies, images and binaries were not scanned or executed."
+  },
+  {
+    "id": "tool:librechat",
+    "occurrences": [
+      "elements_index/elements/7499",
+      "tools/tools/518"
+    ],
+    "scope_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "historical_url": "https://github.com/danny-avila/LibreChat",
+    "catalog_description": "Self-hosted multi-model chat interface supporting Claude, GPT, Gemini, Ollama, and 40+ providers in a single UI — includes file uploads, code execution, plugins, conversation branching, and multi-user auth.",
+    "frozen_publisher_index_match": null,
+    "original": "https://github.com/LibreChat-AI/LibreChat/tree/7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+    "publisher_blobs": {
+      "README.md": "8444555cb1ebd866e70a75caf876d51faf628585",
+      "package.json": "35a9f61be63577454b8dcac9d78ede8b9e6e63e5",
+      "docker-compose.yml": "45cdd950bb6991cf706346b0401906a56611fc0c"
+    },
+    "finding": "The frozen tool describes a self-hosted multi-provider interface. The upstream README explicitly permits both remote and local providers. Local hosting of the UI alone does not keep prompts and uploads on the host.",
+    "os_and_data": "Inspected the Docker Compose deployment. It sets a MongoDB connection and persistent volumes. Configured model endpoints determine where inference data goes. Host OS compatibility and runtime data flows were not tested.",
+    "static_check": "Reviewed three text blobs. The manifest prepare hook imports Husky. Compose references a mutable latest application image. These findings limit the scope of reproducibility; package dependencies, images and binaries were not scanned or executed."
+  }
+]

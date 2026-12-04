@@ -1,0 +1,831 @@
+[
+  {
+    "id": "format:log-output-display",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20420",
+      "formats/formats/651"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/651",
+      "description": "A chronological display of actions and events, often used for showing AI agent's execution steps.",
+      "rebuild_hint": "Implement a scrollable text area or list where new entries are appended. Each entry can include a timestamp, action description, and relevant details.",
+      "discovery_url": "https://www.youtube.com/watch?v=JqqwVgpJSpM"
+    },
+    "finding": "Record run ID, operation and outcome separately. A line saying an operation started cannot establish that its result was saved.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:login-signup-form",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20461",
+      "formats/formats/692"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/692",
+      "description": "A simple form for user authentication with input fields for credentials and action buttons.",
+      "rebuild_hint": "Create a form with input fields for email/phone and password, along with 'Log in' and 'Sign up' buttons. Use a dark theme for a modern look.",
+      "discovery_url": "https://www.youtube.com/watch?v=L9tfZjqtn2U"
+    },
+    "finding": "Keep account creation distinct from session creation. Validate a successful login against the selected account rather than accepting the presence of the form as evidence.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:loop-based-agent-workflow",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20380",
+      "formats/formats/611"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/611",
+      "description": "A process where a user sets a high-level goal for an AI agent, and the agent iteratively performs tasks, checks results, and refines its work until the goal is met, without requiring continuous human prompting. This includes self-correction and repeated attempts.",
+      "rebuild_hint": "Design an AI agent that can receive a high-level goal, execute tasks (e.g., coding, testing, browsing), evaluate its own output against the goal, and then self-correct or continue iterating through the process until the specified goal criteria are satisfied. This involves defining clear success metrics for the agent to autonomously check.",
+      "discovery_url": "https://www.youtube.com/watch?v=IjGQ6Y4CeCM"
+    },
+    "finding": "Retain the output of each check and stop on confirmed success. An agent that repeatedly declares itself finished still needs an observable acceptance condition.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:loop-configuration-panel",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19955",
+      "formats/formats/186"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/186",
+      "description": "A UI panel for adjusting parameters related to loop complexity, resource budget, and stop conditions.",
+      "rebuild_hint": "Implement sliders for numerical values (complexity, budget) and checkboxes for boolean options (stop conditions, turn caps, intervals). Display current values clearly.",
+      "discovery_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y"
+    },
+    "finding": "Display the budget unit and when the cap takes effect. A cap on turns alone cannot bound the cost of an individual tool call.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:loop-cycle-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19948",
+      "formats/formats/179"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/179",
+      "description": "A circular diagram illustrating the repetitive process of 'Gather', 'Work', 'Check', and 'Repeat when done is true' for an agent.",
+      "rebuild_hint": "Use SVG or canvas to draw a circle with four labeled segments and arrows indicating flow. Add a central text condition for stopping.",
+      "discovery_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y"
+    },
+    "finding": "The text says repeat when done is true while the hint describes a stop condition. Test both branches: done should exit, and unfinished work should repeat only within the remaining budget.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:macos-app-launcher-launchpad",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20439",
+      "formats/formats/670"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/670",
+      "description": "A full-screen overlay displaying a grid of application icons, similar to macOS Launchpad.",
+      "rebuild_hint": "HTML/CSS grid for icon layout, JavaScript for opening/closing the launcher and launching apps.",
+      "discovery_url": "https://www.youtube.com/watch?v=KHdxJ398eHE"
+    },
+    "finding": "A grid of app icons can launch an in-page simulation. To claim native launch support, identify the platform bridge and observe the intended application opening.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:macos-desktop-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20436",
+      "formats/formats/667"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/667",
+      "description": "A desktop environment featuring a top menu bar, a bottom dock for applications, and resizable windows with standard macOS traffic light controls (close, minimize, maximize).",
+      "rebuild_hint": "Use CSS for dock and menu bar positioning, JavaScript for window management and drag/resize functionality. Implement SVG or high-resolution images for icons. Apply CSS `backdrop-filter` for glassy effects.",
+      "discovery_url": "https://www.youtube.com/watch?v=KHdxJ398eHE"
+    },
+    "finding": "Traffic-light controls and a dock reproduce appearance. Closing a simulated window should preserve or discard its data according to the app's explicit window model.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:macos-finder-window",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20438",
+      "formats/formats/669"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/669",
+      "description": "A file browser window with a left sidebar for navigation categories (e.g., Documents, Downloads) and a main content area displaying files and folders.",
+      "rebuild_hint": "HTML/CSS for two-column layout, JavaScript for folder navigation and file display. Use flexbox or grid for layout.",
+      "discovery_url": "https://www.youtube.com/watch?v=KHdxJ398eHE"
+    },
+    "finding": "Distinguish a displayed directory tree from permission to read real files. Keep the selected directory path when identically named folders appear under different parents.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:macos-login-screen",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20437",
+      "formats/formats/668"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/668",
+      "description": "A full-screen login interface with a gradient background, displaying current time and date, a user profile icon, and an interactive 'Swipe to unlock' element.",
+      "rebuild_hint": "HTML/CSS for layout, JavaScript for time/date updates and swipe animation. Use CSS gradients for background.",
+      "discovery_url": "https://www.youtube.com/watch?v=KHdxJ398eHE"
+    },
+    "finding": "Swipe-to-unlock in the mockup is an animation. Access to protected data requires a verified session independent of the gesture.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:magazine-editorial-page-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20336",
+      "formats/formats/567"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/567",
+      "description": "A visually rich page combining large imagery with editorial text, subheadings, and small data visualizations, typical of a science or lifestyle magazine.",
+      "rebuild_hint": "Use a dominant image, clear hierarchy for headlines and body text, and integrate small infographic elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=GjuZtcklK7E"
+    },
+    "finding": "Attach captions and data sources to the relevant figure so text reflow does not move evidence away from the claim it supports.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:map-animation",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19945",
+      "formats/formats/176"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/176",
+      "description": "An animated map showing geographic changes or historical events with text and camera movements.",
+      "rebuild_hint": "Use Claude Design with a detailed prompt including map style, camera movements, annotations, and historical data.",
+      "discovery_url": "https://www.youtube.com/watch?v=60Rt5s7sh3o"
+    },
+    "finding": "Distinguish animation time from the date of the geographical event. Verify boundary changes against dated source data before interpolating between frames.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:map-to-video-generation",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20273",
+      "formats/formats/504"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/504",
+      "description": "Generating a first-person driving video based on a Google Maps screenshot with a drawn route, demonstrating an understanding of real-world geography and navigation.",
+      "rebuild_hint": "Integrate geospatial data (e.g., from Google Maps) with a 3D environment generation engine. Use a generative AI to render a first-person perspective video that follows the specified route, including realistic road conditions, buildings, and traffic.",
+      "discovery_url": "https://www.youtube.com/watch?v=DsyI4SFOTOU"
+    },
+    "finding": "A plausible driving video can invent turns or landmarks. Compare its route against ordered waypoints before claiming navigation accuracy.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:markdown-business-files",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19927",
+      "formats/formats/158"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/158",
+      "description": "Markdown files used to store structured information about a business, including personal details, business offerings, brand voice guidelines, and product/service details. Uses markdown headings for organization.",
+      "rebuild_hint": "Use markdown (.md) files for 'About me', 'About My Business', 'About My Voice', and 'My Offers'. Structure content with headings (##) and bullet points for clarity.",
+      "discovery_url": "https://www.youtube.com/watch?v=5H-s-TIO0QE"
+    },
+    "finding": "Store changing offers separately from durable voice guidelines and identify their effective date. This avoids copying expired pricing into new drafts.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:markdown-list-format",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20454",
+      "formats/formats/685"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/685",
+      "description": "A numbered list format typically used in markdown files, presented in a code editor-like interface.",
+      "rebuild_hint": "Use a monospace font, dark background, and contrasting colors for numbers and text. Ensure clear numbering and indentation.",
+      "discovery_url": "https://www.youtube.com/watch?v=L2IBm6PZBDo"
+    },
+    "finding": "Indentation determines hierarchy. Check the rendered list after adding or moving a substep, especially when a numbered item contains a second list.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:markdown-project-files",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19928",
+      "formats/formats/159"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/159",
+      "description": "Markdown files within project folders to provide specific context and guidance for AI tasks. Includes 'Instructions' (master instructions, index), 'Voice' (project-specific tone), 'References' (context, research, SOPs), 'Examples' (best past outputs), and 'Notes' (ongoing feedback).",
+      "rebuild_hint": "Within each project folder, create markdown files for 'Instructions' (e.g., CLAUDE.md), 'Voice' (if different from universal), 'References', 'Examples', and 'Notes'. Populate with relevant text, links, and feedback.",
+      "discovery_url": "https://www.youtube.com/watch?v=5H-s-TIO0QE"
+    },
+    "finding": "An instruction, reference and example serve different purposes. Give the project-specific voice precedence explicitly if it diverges from the common voice.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:markdown-report",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20179",
+      "formats/formats/410"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/410",
+      "description": "Structured text output in a markdown file, presenting extracted data in a readable format with headings, lists, and links.",
+      "rebuild_hint": "Generate a text file using markdown syntax for structuring content.",
+      "discovery_url": "https://www.youtube.com/watch?v=BGeslVILJUE"
+    },
+    "finding": "Keep links adjacent to the extracted claims and preserve a stable source revision. An attractive rendered report alone cannot be audited after its sources change.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:markdown-wiki",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20515",
+      "formats/formats/746"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/746",
+      "description": "A collection of interconnected markdown files that serve as a personal knowledge base. Files are organized into folders and linked using markdown syntax, allowing for easy navigation and content creation.",
+      "rebuild_hint": "Use a markdown editor (like Obsidian) to create and manage .md files. Implement a folder structure (e.g., 'raw' for sources, 'wiki' for processed knowledge). Utilize markdown's linking capabilities ([[link]]) for internal connections.",
+      "discovery_url": "https://www.youtube.com/watch?v=NGxOrkr2g94"
+    },
+    "finding": "The example uses Obsidian wikilinks. For cross-editor use, check links in the target renderer or choose Markdown link output as documented by Obsidian.",
+    "publisher_reference": "https://obsidian.md/help/links",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:markdown-wiki-knowledge-base",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19847",
+      "formats/formats/78"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/78",
+      "description": "A system for organizing and displaying interconnected notes using markdown formatting, often featuring a file explorer for navigation and a main content area for viewing and editing documents.",
+      "rebuild_hint": "Implement a two-column layout. The left column is a tree-view file explorer for markdown files. The right column is a markdown renderer/editor, supporting internal links, headings, and lists. Ensure a clean, readable typography.",
+      "discovery_url": "https://www.youtube.com/watch?v=2CNGCVaq9HM"
+    },
+    "finding": "Bind the open note to a file path independent of its display title. Verify link resolution after a rename before treating the explorer and renderer as synchronized.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:market-specific-variations",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20429",
+      "formats/formats/660"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/660",
+      "description": "The ability to generate multiple versions of content with distinct messages tailored for different target markets without rebuilding assets from scratch.",
+      "rebuild_hint": null,
+      "discovery_url": "https://www.youtube.com/watch?v=K-qaaOTVU3M"
+    },
+    "finding": "Separate message changes for each audience from assets shared across versions. Otherwise a local price or language change can leak into another market.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:master-statement",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19849",
+      "formats/formats/80"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/80",
+      "description": "A short profile containing information about how the user learns, their skills, goals, and current work, designed to be dropped into AI chats to provide persistent context.",
+      "rebuild_hint": "Create a concise text document outlining your learning style, key skills, professional goals, and current projects. This statement should be easily copy-pable to introduce yourself to an AI at the start of a new chat or project.",
+      "discovery_url": "https://www.youtube.com/watch?v=2DNJQHoLyFs"
+    },
+    "finding": "A copyable profile supplies context only in chats where it is provided. Date changing goals and omit details irrelevant to the receiving task.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:memory-file-markdown-list",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20196",
+      "formats/formats/427"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/427",
+      "description": "A simple, structured markdown list used to store lessons learned, things tried, what worked, and what didn't for an AI agent.",
+      "rebuild_hint": "Create a markdown file or a simple text editor component that allows users to add bulleted lists of instructions, corrections, and successful patterns for an AI.",
+      "discovery_url": "https://www.youtube.com/watch?v=BY6ZoqnRyxo"
+    },
+    "finding": "Record the attempted action, observed result and scope of the lesson. A single failed trial is insufficient evidence for a permanent rule across all projects.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:methodical-approach-3-reasons",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20161",
+      "formats/formats/392"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/392",
+      "description": "A bulleted list detailing three reasons why a methodical approach is superior to 'YOLOing' in AI development.",
+      "rebuild_hint": "Use a bulleted list with bolded titles for each reason and concise explanations.",
+      "discovery_url": "https://www.youtube.com/watch?v=AfKoqFwC7Ew"
+    },
+    "finding": "The record specifies a three-reason structure without supplying the three reasons. It supports a presentation pattern but no claim that one development method performed better.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:metric-card",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19994",
+      "formats/formats/225"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/225",
+      "description": "A UI component displaying a key performance indicator with a large numerical value, a descriptive label, and a small indicator (e.g., percentage change) for trend.",
+      "rebuild_hint": "Design a card component with a prominent number, smaller text for the label, and an icon/text for trend indication. Use consistent padding and dark background with light text.",
+      "discovery_url": "https://www.youtube.com/watch?v=6nuwKlxJKDM"
+    },
+    "finding": "Attach the comparison window to the change indicator and distinguish percentage change from percentage-point change.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:metric-with-trend-graph",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20211",
+      "formats/formats/442"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/442",
+      "description": "A layout featuring a prominent numerical metric, accompanied by a small line graph to show its trend over time, often with time-period labels.",
+      "rebuild_hint": "Use a large font for the primary number, a smaller line chart component for trend visualization, and clear labels for time periods. Ensure good contrast for readability.",
+      "discovery_url": "https://www.youtube.com/watch?v=C1vKflHYvFE"
+    },
+    "finding": "The headline and sparkline may represent an endpoint versus a period total. Label the aggregation and show missing intervals rather than connecting them as continuous data.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:microscope-software-interface",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20217",
+      "formats/formats/448"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/448",
+      "description": "A digital interface for microscope control, featuring sections for image capture, color adjustment, view settings, save options, quick measurements, and display toggles for scalebar and zoom percentage. It shows a zoom level of 72%.",
+      "rebuild_hint": "Recreate a digital microscope interface with controls for image capture, display settings, and measurement tools, including zoom and scalebar options.",
+      "discovery_url": "https://www.youtube.com/watch?v=C68pV8nExyI"
+    },
+    "finding": "The 72% display zoom is not a specimen measurement. A scale bar needs calibration for the captured image and must resize with the displayed image.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:mobile-app-log-chat-interface",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20377",
+      "formats/formats/608"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/608",
+      "description": "A mobile screen showing a chronological log of actions or chat-like interactions with a system.",
+      "rebuild_hint": "Implement a scrollable feed of messages or log entries, with clear timestamps or indicators for each entry. Use distinct styling for system messages versus user input.",
+      "discovery_url": "https://www.youtube.com/watch?v=IXGUsxlLwJY"
+    },
+    "finding": "Keep actor and event type alongside the timestamp so a system update cannot be mistaken for a user instruction.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:mobile-app-screen-layouts",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19992",
+      "formats/formats/223"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/223",
+      "description": "Standard mobile app screens for a health tracker, including navigation, data display, and user profiles.",
+      "rebuild_hint": "Follow mobile UI/UX best practices, use clear iconography, maintain consistent visual hierarchy, and ensure accessibility for data input and display.",
+      "discovery_url": "https://www.youtube.com/watch?v=6ido1h0n8b8"
+    },
+    "finding": "Give each health entry a time and unit. A screen layout cannot establish validity of a measurement, clinical usefulness or separation between users' records.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:mobile-chat-interface",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20251",
+      "formats/formats/482"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/482",
+      "description": "A clean mobile chat UI with user and AI message bubbles, and an input field for sending messages.",
+      "rebuild_hint": "Design a mobile screen with a header, a scrollable message area displaying alternating user/AI bubbles, and a fixed input bar at the bottom.",
+      "discovery_url": "https://www.youtube.com/watch?v=DBOovR23v4Y"
+    },
+    "finding": "Track pending, delivered and failed states. Preserve an unsent draft while the keyboard resizes the conversation view.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:mobile-notification-cards",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20376",
+      "formats/formats/607"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/607",
+      "description": "Stacked, distinct cards for displaying alerts and messages within a mobile application.",
+      "rebuild_hint": "Use card-like UI elements with rounded corners, shadows, and distinct background colors for different notification types. Stack them vertically with consistent spacing.",
+      "discovery_url": "https://www.youtube.com/watch?v=IXGUsxlLwJY"
+    },
+    "finding": "Use a stable notification ID to update an existing alert. Repeated delivery should not create several cards for the same event.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:modal-dialog",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20418",
+      "formats/formats/649"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/649",
+      "description": "A pop-up window used for specific actions like editing a routine or adding a trigger, overlaying the main content.",
+      "rebuild_hint": "Create a modal component that appears on top of the main UI, typically with a dimmed background. Include a title, content area with forms/options, and action buttons.",
+      "discovery_url": "https://www.youtube.com/watch?v=JqqwVgpJSpM"
+    },
+    "finding": "Bind the edit to the selected routine and keep changes local until Save. A dismissed trigger editor should not create a trigger.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:modal-dialog-for-input",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20463",
+      "formats/formats/694"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/694",
+      "description": "A modal dialog overlay for user input, specifically for naming a new API key.",
+      "rebuild_hint": "Create a modal overlay with a title, an input field, and 'Cancel'/'Create' action buttons. Ensure it's centered and has a clear background overlay.",
+      "discovery_url": "https://www.youtube.com/watch?v=L9tfZjqtn2U"
+    },
+    "finding": "The form requests a key name, not its secret value. A repeated Create click should not generate multiple credentials for one request.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:modal-instruction-editor",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19845",
+      "formats/formats/76"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/76",
+      "description": "A pop-up dialog box used for inputting and saving detailed, multi-line instructions or configuration for a specific project or AI agent.",
+      "rebuild_hint": "Implement a modal component with a title, descriptive text, a large textarea for input, and action buttons (Cancel, Save) at the bottom. Ensure it overlays the main content and can be dismissed.",
+      "discovery_url": "https://www.youtube.com/watch?v=2CNGCVaq9HM"
+    },
+    "finding": "Display the project and revision being edited. Reject or reconcile a stale save so one open editor cannot silently replace newer instructions.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:model-behavior-analysis-display",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20003",
+      "formats/formats/234"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/234",
+      "description": "A UI pattern for illustrating how an AI model processes information from a source to generate an answer, showing what parts are kept or dropped.",
+      "rebuild_hint": "Use multiple content boxes representing the source, the model's logic, and the final AI answer. Implement visual cues (e.g., 'keep' buttons, disappearing lines) to show the transformation process.",
+      "discovery_url": "https://www.youtube.com/watch?v=6w0u9KL4Yrg"
+    },
+    "finding": "A keep/drop visualization depicts an interpretation of a model answer. Align it with actual source spans and avoid presenting the diagram as an observed internal reasoning trace.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:modern-building-process-5-steps",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20159",
+      "formats/formats/390"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/390",
+      "description": "A numbered list outlining a five-step methodical approach to building projects.",
+      "rebuild_hint": "Use a numbered list with clear, concise descriptions for each step. Can be animated to reveal each step sequentially.",
+      "discovery_url": "https://www.youtube.com/watch?v=AfKoqFwC7Ew"
+    },
+    "finding": "The record supplies a five-step structure without naming the steps. No specific development sequence or efficacy can be recovered from that text.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:modern-landing-page-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20162",
+      "formats/formats/393"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/393",
+      "description": "A common web page structure designed for conversion, typically featuring a prominent hero section, a grid-based features section, a testimonial or social proof area, and a clear call-to-action, all designed to be responsive.",
+      "rebuild_hint": "Utilize semantic HTML5 for distinct sections (header, main, footer, section elements). Implement CSS Flexbox or Grid for responsive column layouts. Ensure clear typographic hierarchy and a consistent color scheme. Use modern UI components like rounded buttons and card-like feature displays.",
+      "discovery_url": "https://www.youtube.com/watch?v=AoHYTPbxJK0"
+    },
+    "finding": "Testimonials and social proof require identifiable evidence. Trace each claim to a source before promoting a generated draft as a live landing page.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:monorepo-one-continent-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20357",
+      "formats/formats/588"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/588",
+      "description": "A visual representation of a monorepo architecture, showing a single large, bordered container labeled 'SINGLE REPOSITORY'. Inside this container are multiple service components (SVC A, SVC B, SVC C) and a central 'SHARED v2.0' component, all interconnected. This layout emphasizes shared code and a unified repository.",
+      "rebuild_hint": "Create a single large container element labeled 'SINGLE REPOSITORY'. Place multiple service labels and a shared component label inside this container, drawing lines to show their interconnections.",
+      "discovery_url": "https://www.youtube.com/watch?v=Hc4koiuxg8I"
+    },
+    "finding": "A single repository boundary establishes code location. Independently deployed services may still depend on different versions of the shared component.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:monorepo-tooling-and-ownership-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20358",
+      "formats/formats/589"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/589",
+      "description": "A visual representation of a monorepo, similar to the 'One Continent' diagram, but highlighting the external requirements. It shows a 'SINGLE REPOSITORY' containing multiple services (SVC A, SVC B, SVC C), with external icons below representing a 'BUILD SYSTEM' (yellow sun/gear icon) and 'OWNERS' (red warning triangle icon), indicating the need for strong tooling and governance.",
+      "rebuild_hint": "Use the Monorepo One Continent layout. Below the main repository container, place distinct icons and labels for 'BUILD SYSTEM' and 'OWNERS' to represent supporting infrastructure and roles.",
+      "discovery_url": "https://www.youtube.com/watch?v=Hc4koiuxg8I"
+    },
+    "finding": "Build tooling and ownership solve different problems. Trace a shared-component change to affected builds and responsible reviewers before assuming repository-wide coverage.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:motion-graphic-explainer-video",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20149",
+      "formats/formats/380"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/380",
+      "description": "An animated video using abstract, glowing blue icons and text on a black background to explain a technological update. The visual elements are consistent in style, featuring neon-like outlines and a futuristic aesthetic.",
+      "rebuild_hint": "Create 3D-rendered, glowing blue icons and text with neon-like outlines. Animate transitions between concepts using morphing shapes, dissolving effects, and dynamic camera movements. Maintain a dark, minimalist background to emphasize the glowing elements. Use a consistent blue color palette for all animated objects.",
+      "discovery_url": "https://www.youtube.com/watch?v=AK8Lm6MDm7w"
+    },
+    "finding": "Preserve captions and stable icon meanings during transitions. A visual morph can imply technical equivalence where the narration describes only a relationship.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:motion-graphic-sequence",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19943",
+      "formats/formats/174"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/174",
+      "description": "A sequence of animated scenes with text and graphic elements, following a script and brand style guide.",
+      "rebuild_hint": "Use Claude Design with a detailed prompt including script, brand style guide, and motion rules.",
+      "discovery_url": "https://www.youtube.com/watch?v=60Rt5s7sh3o"
+    },
+    "finding": "Connect each scene to the corresponding script line and brand asset. This makes a script change traceable to the shots that require rerendering.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-agent-parallel-execution",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20387",
+      "formats/formats/618"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/618",
+      "description": "A single task is broken down and delegated to multiple AI agents (up to 8) that work simultaneously on different parts of a project.",
+      "rebuild_hint": "Design an architecture where a primary AI agent orchestrates and delegates sub-tasks to multiple specialized AI agents, enabling parallel processing and collaboration on distinct code modules or project components.",
+      "discovery_url": "https://www.youtube.com/watch?v=JPENegawvyQ"
+    },
+    "finding": "Record dependency boundaries before parallelizing. Two agents assigned different files can still conflict through a shared interface, so validate the merged result.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-card-app-display",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20086",
+      "formats/formats/317"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/317",
+      "description": "A dynamic layout displaying multiple 'app' or 'card' elements simultaneously, often with interactive elements like text inputs or app icons. Cards can be arranged in a collage or grid-like fashion.",
+      "rebuild_hint": "Implement a responsive grid or flexbox layout to arrange individual card components. Each card can contain text, images, or interactive UI elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=91jWc3SyOYI"
+    },
+    "finding": "Associate each card's input and result with that card's identifier. Reordering the grid should not transfer a draft or action to a neighboring app.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-chart-dashboard-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20469",
+      "formats/formats/700"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/700",
+      "description": "A common UI pattern for displaying multiple data visualizations (bar charts, line graphs, pie charts) on a single screen, often with a dark or light theme for clarity.",
+      "rebuild_hint": "Use a grid system to arrange various chart components. Ensure consistent color palettes for data series and clear labeling. Implement interactive elements for filtering or drilling down into data.",
+      "discovery_url": "https://www.youtube.com/watch?v=M5GtRiHnxac"
+    },
+    "finding": "Show which charts share filters and time ranges. A drill-down in one panel should not silently invalidate comparisons with unchanged panels.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-column-ai-dashboard",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19851",
+      "formats/formats/82"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/82",
+      "description": "A dashboard layout with multiple vertical columns, each dedicated to a different business function (Sales, Finance, Legal) and containing context/skill panels.",
+      "rebuild_hint": "Use a CSS grid or flexbox to create multiple columns. Each column should contain a card-like component with a title, content area, and potentially dropdowns for 'Context' and 'Skills'.",
+      "discovery_url": "https://www.youtube.com/watch?v=2Kbi2V8SFdU"
+    },
+    "finding": "Bind context and skill selection to the specific department and enforce that scope when a task runs. A visible column boundary alone grants no data isolation.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-model-chat-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20202",
+      "formats/formats/433"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/433",
+      "description": "A layout that enables simultaneous interaction with multiple AI models, typically by dividing the chat area into several vertical panes, each displaying responses from a different model.",
+      "rebuild_hint": "Implement a flexible grid or flexbox layout for the main chat area, allowing multiple vertical columns to represent individual AI model chats. Each column should have its own chat history and potentially an input field or share a common one.",
+      "discovery_url": "https://www.youtube.com/watch?v=BhefPbSGPLU"
+    },
+    "finding": "Label each pane's model and actual conversation history. After a follow-up in just one pane, responses cease to be matched comparisons.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-model-race-display",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20255",
+      "formats/formats/486"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/486",
+      "description": "A UI pattern where a single user prompt is sent to multiple AI models simultaneously, and their responses are displayed in parallel, allowing for direct comparison of outputs.",
+      "rebuild_hint": "Implement a chat interface with a prompt input. Upon submission, trigger API calls to multiple AI models. Display each model's response in a distinct, scrollable section or card within the main chat area, indicating which model generated which response.",
+      "discovery_url": "https://www.youtube.com/watch?v=DG27aBQLLNU"
+    },
+    "finding": "Measure time to first output separately from time to a completed response. Compare quality only against a common prompt, context and scoring criterion.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  },
+  {
+    "id": "format:multi-monitor-vertical-horizontal-setup",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20529",
+      "formats/formats/760"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/760",
+      "description": "A desk layout featuring two vertical monitors flanking a central horizontal monitor, optimized for coding and information display.",
+      "rebuild_hint": "Arrange two vertical monitors on either side of a larger horizontal monitor. Ensure ergonomic positioning for extended use.",
+      "discovery_url": "https://www.youtube.com/watch?v=N_rW_Ixomug"
+    },
+    "finding": "The physical layout offers space for long documents on side screens. Its productivity claim would need task measurements and viewing-distance information absent from the record.",
+    "review_scope": "Frozen catalog text only; no application execution, private data, OS test, malware scan or independent video credit."
+  }
+]

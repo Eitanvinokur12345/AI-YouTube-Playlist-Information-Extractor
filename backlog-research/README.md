@@ -297,3 +297,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 068
 
 3155 of 42280 frozen IDs reconciled; 39125 open. Reviewed ten author abstracts from frozen research links and 38 catalog format entries. Recorded the actual evidence surface separately from each canonical paper URL; nine direct-access failures were recovered through mirrored abstracts. Abstract-level findings do not certify full-text review or reproduction. The local-first chat record permits external inference in its own rebuild hint, and the compositing record reverses the effect of a transparent upper layer. No video or installation credited. Since 067 only timestamps in catch_up.json and data_guard.json changed through 4bb18adff7a8bb7d9f69cfe28d165ed0cc7ec100; no new intake identifiers.
+
+### Checkpoint after batch 069
+
+3203 of 42280 frozen IDs reconciled; 39077 open. Reviewed 46 historical formats and two frozen LibreChat identities sharing one verified upstream. Compared the historical redirect, manifest and Compose file, with pinned blob identifiers. Flagged an inverted completion condition in a catalog loop diagram. No runtime, platform test, antivirus scan or video credit. Eight added social URLs and twelve publisher-index entries are preserved in subsequent/069-changes.json.

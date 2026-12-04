@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T08:10:47.248831+00:00",
+  "generated_at": "2026-12-04T07:01:04.532976+00:00",
   "status": "proposals — approve to integrate",
-  "total_candidates": 2957,
+  "total_candidates": 2986,
   "processes": [
     {
       "process": "Retrieval: web search/scrape",
@@ -134,9 +134,23 @@
     {
       "process": "Retrieval: browser automation",
       "goal": "G1",
-      "count": 113,
-      "recommended": "Playwright MCP",
+      "count": 118,
+      "recommended": "Playwright CLI",
       "finds": [
+        {
+          "name": "Playwright CLI",
+          "kind": "skill",
+          "quality": 10,
+          "link": "https://playwright.dev",
+          "desc": "Gives Claude its own browser to screenshot built pages and check them before showing you."
+        },
+        {
+          "name": "patchright",
+          "kind": "tool",
+          "quality": 9,
+          "link": "https://github.com/Kaliiii-vinyzu/patchright",
+          "desc": "Patched and undetected version of the Playwright Testing and Automation Framework."
+        },
         {
           "name": "Playwright MCP",
           "kind": "connector",
@@ -178,20 +192,6 @@
           "quality": 8,
           "link": "",
           "desc": "MCP reference server for Puppeteer that gives AI agents headless Chrome browser control: web navigation, DOM s"
-        },
-        {
-          "name": "Skyvern",
-          "kind": "tool",
-          "quality": 8,
-          "link": "",
-          "desc": "Vision-driven browser automation agent using LLMs and computer vision to navigate and interact with websites t"
-        },
-        {
-          "name": "Stagehand",
-          "kind": "tool",
-          "quality": 8,
-          "link": "",
-          "desc": "AI-native browser automation framework built on Playwright exposing act(), extract(), and observe() primitives"
         }
       ]
     },
@@ -390,7 +390,7 @@
     {
       "process": "Validation / QA / guardrails",
       "goal": "G3",
-      "count": 103,
+      "count": 104,
       "recommended": "Portkey Gateway",
       "finds": [
         {
@@ -454,7 +454,7 @@
     {
       "process": "Agents / orchestration (the OS)",
       "goal": "G6",
-      "count": 1222,
+      "count": 1227,
       "recommended": "OpenAI Codex",
       "finds": [
         {
@@ -582,7 +582,7 @@
     {
       "process": "Observability / eval",
       "goal": "G2",
-      "count": 373,
+      "count": 386,
       "recommended": "Cursor",
       "finds": [
         {
@@ -646,7 +646,7 @@
     {
       "process": "Token / cost optimization",
       "goal": "G4",
-      "count": 290,
+      "count": 295,
       "recommended": "Claude Opus 4.6",
       "finds": [
         {
@@ -699,11 +699,11 @@
           "desc": "Reasoning model built for code, long-horizon agents, and a million tokens of context."
         },
         {
-          "name": "CC Glass",
+          "name": "code-review-graph",
           "kind": "tool",
-          "quality": 8,
+          "quality": 9,
           "link": "",
-          "desc": "Local dashboard tool for tracking Claude Code token spend per session, making token waste visible so developer"
+          "desc": "A local-first tool that builds a map of your codebase and cuts AI code-review tokens by around 80 times."
         }
       ]
     },

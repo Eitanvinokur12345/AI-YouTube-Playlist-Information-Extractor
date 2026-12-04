@@ -1,0 +1,664 @@
+[
+  {
+    "id": "format:card-based-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20494",
+      "formats/formats/725"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/725",
+      "description": "A common UI pattern where content is organized into distinct, self-contained rectangular or rounded-corner 'cards'. Each card typically represents a single piece of information or an action.",
+      "rebuild_hint": "Utilize CSS Grid or Flexbox for responsive arrangement of cards. Apply consistent padding, border-radius, and subtle box-shadows to each card for visual separation and depth. Ensure consistent typography and icon usage within cards.",
+      "discovery_url": "https://www.youtube.com/watch?v=MrBmveaMjVE"
+    },
+    "finding": "Cards group one subject per container. Preserve reading order when a responsive grid collapses and distinguish a card containing links from a selectable card.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:card-based-selection",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20013",
+      "formats/formats/244"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/244",
+      "description": "Options presented as clickable cards with text and sometimes flags, allowing users to choose a persona, language, or marketing angle.",
+      "rebuild_hint": "Use a grid of clickable card components. Each card contains a title, description, and potentially an icon or image. Highlight selected cards.",
+      "discovery_url": "https://www.youtube.com/watch?v=7652Bt8LVgM"
+    },
+    "finding": "The card is the choice itself. Use one selection state per question and keep the persona or language name visible after selection. A flag alone is ambiguous.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:card-ui",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19931",
+      "formats/formats/162"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/162",
+      "description": "Rectangular containers used for displaying agents, tasks, summaries, and options, often with text, icons, and buttons.",
+      "rebuild_hint": "Create rectangular containers with rounded corners. Use a subtle shadow for depth. Place text, icons, and interactive elements within the card. Adapt background and text colors for dark or light modes.",
+      "discovery_url": "https://www.youtube.com/watch?v=5MmToIaVvFc"
+    },
+    "finding": "Agent summaries and task actions share the same container style. Give each nested action its own target so opening the summary cannot also run a task.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:categorized-selection-component",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20435",
+      "formats/formats/666"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/666",
+      "description": "A UI component designed for selecting options (e.g., AI models, operating systems) categorized under different products or tools. It visually indicates compatibility or availability using checkmarks, crosses, and highlights.",
+      "rebuild_hint": "Implement a dark theme with a two-column layout for product comparison. Use radio buttons or highlighted boxes for selectable options. Employ clear icons (checkmarks, 'X's) and text to denote compatibility or requirements (e.g., 'Docker Req. REQUIRED').",
+      "discovery_url": "https://www.youtube.com/watch?v=KC-B7VBYmG0"
+    },
+    "finding": "This combines product comparison with option selection. Encode availability separately from the selected value so an unavailable operating system cannot appear selected.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:categorized-tabular-data-display",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20524",
+      "formats/formats/755"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/755",
+      "description": "A layout pattern that organizes data into distinct categories, each presented as a table with columns for specific attributes (e.g., Sender, Frequency). Categories are clearly delineated and numbered.",
+      "rebuild_hint": "Use a dark-themed terminal-style UI. Implement collapsible or scrollable sections for categories. Within each category, use a table component with fixed headers and rows for data entries. Ensure clear typography for readability against a dark background.",
+      "discovery_url": "https://www.youtube.com/watch?v=NV2a7kqG73k"
+    },
+    "finding": "Sender and frequency belong to each category's table. Retain column labels on collapse and sort within categories to avoid detaching a sender from its grouping.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:central-bottleneck-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20145",
+      "formats/formats/376"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/376",
+      "description": "A diagram illustrating multiple workers attempting to access a single, locked central counter for ID generation, leading to system overload.",
+      "rebuild_hint": "Show multiple worker boxes (e.g., W-1 to W-5) with lines converging to a central, locked bottleneck icon (e.g., a globe with a lock), which then connects to a 'DATABASE'. Display a 'SYSTEM OVERLOAD' message.",
+      "discovery_url": "https://www.youtube.com/watch?v=AJUeZ5s9z8s"
+    },
+    "finding": "The lock serializes callers at the counter. The fan-in identifies where to measure wait time. The picture provides neither throughput nor proof that the counter is saturated.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:centralized-hub-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20525",
+      "formats/formats/756"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/756",
+      "description": "A visual pattern where a central entity (e.g., AI Agent) acts as a hub, with radiating lines connecting to multiple peripheral services, merchants, or data points, often with associated labels and values.",
+      "rebuild_hint": "Implement a central node with radiating lines to connected nodes, often with labels and values. Use glowing effects for emphasis on connections and active elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=NYVnyQHs1Xs"
+    },
+    "finding": "Edges connect merchants or services to the central actor. Label edge direction and units before interpreting values as spending, traffic or permissions.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:character-reference-element-component",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20346",
+      "formats/formats/577"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/577",
+      "description": "A UI component allowing users to upload multiple images of a character or object to maintain visual consistency across generated video scenes. It displays thumbnails of uploaded images.",
+      "rebuild_hint": "Develop an image upload and display component, linked to a character embedding or consistent generation model that can process multiple reference images.",
+      "discovery_url": "https://www.youtube.com/watch?v=H8TGDBETpzM"
+    },
+    "finding": "The thumbnails provide a consistent reference set across scenes. Record which references a scene uses and check character continuity on a held-out scene. Uploading references alone does not establish identity preservation.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chat-based-ai-interaction",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19852",
+      "formats/formats/83"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/83",
+      "description": "A user interaction flow starting with a chat input, allowing selection of 'Chat' or 'Cowork' mode, and showing a step-by-step progress indicator for tasks.",
+      "rebuild_hint": "Implement a chat interface with an input field and send button. Add toggle buttons for different modes. Use a list or step-by-step component to display task progress.",
+      "discovery_url": "https://www.youtube.com/watch?v=2Kbi2V8SFdU"
+    },
+    "finding": "Selecting Chat or Cowork and showing progress are different states. Bind each progress entry to the submitted request so changing modes cannot relabel an earlier task.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chat-conversation-context-flow",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20166",
+      "formats/formats/397"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/397",
+      "description": "An animated representation of how each new prompt and response in a chat session adds to the cumulative context, requiring the AI to re-read previous turns.",
+      "rebuild_hint": "Animate chat bubbles appearing sequentially, with a visual indicator (e.g., a highlight or expanding bar) showing the increasing 'read' context with each new interaction.",
+      "discovery_url": "https://www.youtube.com/watch?v=B02zy3adeb0"
+    },
+    "finding": "The cumulative stack illustrates dependence on earlier turns. It cannot establish which turns were actually retained, cached or billed by a provider.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chat-input-interface",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20094",
+      "formats/formats/325"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/325",
+      "description": "A chat interface component featuring a text input field at the bottom, prefixed with a '>' prompt, and an indicator for sending the message ('d to send').",
+      "rebuild_hint": "Implement a text input area (textarea or input type='text') with a placeholder or pre-filled prompt character ('>') and a visual cue or button for submission.",
+      "discovery_url": "https://www.youtube.com/watch?v=9AWtYCfGqYg"
+    },
+    "finding": "The terminal-style prefix and send hint belong to the composer. Keep both outside the submitted message and provide a visible submit control for touch users.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chat-interface",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19898",
+      "formats/formats/129"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/129",
+      "description": "A standard chat layout with an input field at the bottom and contextual action buttons.",
+      "rebuild_hint": "Use a text input area, a submit button, and a row of action buttons below the input. Implement a left-side navigation for main features.",
+      "discovery_url": "https://www.youtube.com/watch?v=438kcYlQHLw"
+    },
+    "finding": "The composer and adjacent actions need a shared draft and independent action targets. Test that opening an action retains unsent text.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chat-widget-ui",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19892",
+      "formats/formats/123"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/123",
+      "description": "A floating chat interface typically positioned in the bottom right corner of a website. It includes a greeting message ('Hi! How can I help you today?') and a text input field ('Ask me anything') for user interaction.",
+      "rebuild_hint": "Create a fixed-position div element for the chat widget. Inside, include a header, a greeting text area, and an input field for user messages. Style it with rounded corners and a shadow to resemble a chat bubble.",
+      "discovery_url": "https://www.youtube.com/watch?v=3yTmnB_KnLM"
+    },
+    "finding": "A floating greeting can persist across page navigation. Restore keyboard focus to the launcher on close and keep the widget from covering primary page controls.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chatbot-calendar-booking-flow",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20467",
+      "formats/formats/698"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/698",
+      "description": "A user interacts with a chatbot on a website to inquire about booking a call. The chatbot, integrated with a calendar scheduling tool, displays real-time availability directly within the chat. The user selects a time slot, provides their name and email (without requiring a separate sign-in), and the chatbot confirms the booking, automating the scheduling process.",
+      "rebuild_hint": "Implement a chatbot widget on a website. Integrate the chatbot with a calendar scheduling service (e.g., Cal.com, Calendly) to fetch and display available time slots. Configure the chatbot to handle booking requests, capture necessary user information (name, email), and confirm appointments directly through the chat interface, updating the linked calendar.",
+      "discovery_url": "https://www.youtube.com/watch?v=LO6-C8F9PRQ"
+    },
+    "finding": "Slot discovery and booking confirmation are separate events. Display the time zone and recheck the selected slot before promising a reservation.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chatbot-ui",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20343",
+      "formats/formats/574"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/574",
+      "description": "A standard chat interface layout with distinct message bubbles for user and bot, an input field for user queries, and visual indicators for identity verification or action status.",
+      "rebuild_hint": "Implement a dark-themed chat window with rounded corners. Use different background colors or positioning for user and bot messages. Include an input text area and a 'send' button. Integrate dynamic status indicators or action buttons within the chat flow.",
+      "discovery_url": "https://www.youtube.com/watch?v=H78SQOrbYcc"
+    },
+    "finding": "Position and color distinguish speakers. A verification badge needs an explicit subject and status so readers can distinguish account identity from action success.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chatbot-with-integrated-browser",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20087",
+      "formats/formats/318"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/318",
+      "description": "A chat interface that dynamically opens and interacts with web browsers within its own UI, allowing the AI agent to perform tasks on external websites.",
+      "rebuild_hint": "Implement a chat UI with an embedded webview or headless browser automation, controlled by AI prompts.",
+      "discovery_url": "https://www.youtube.com/watch?v=927eUt33gZs"
+    },
+    "finding": "Tie browser progress to the requesting chat turn. Show the active origin and distinguish navigation from an action that submits user data.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chatgpt-command-prompt-pattern",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20053",
+      "formats/formats/284"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/284",
+      "description": "A pattern for interacting with ChatGPT where a specific slash command is appended to or prepended to a natural language prompt to alter the AI's response behavior.",
+      "rebuild_hint": "Use a large language model (LLM) and define custom instructions or 'system prompts' that trigger specific response styles or analytical approaches based on user input containing a designated 'slash command'.",
+      "discovery_url": "https://www.youtube.com/watch?v=82q8jRF-7ZM"
+    },
+    "finding": "A slash token can act as shorthand only where an instruction or application defines the mapping. The extract supplies neither a token nor evidence of a built-in command.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chatgpt-website-prompt-structure",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20236",
+      "formats/formats/467"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/467",
+      "description": "A structured prompt generated by ChatGPT for Landingsite.ai, including sections for website goals, design notes (e.g., color palette, typography, components), copy requirements (derived from customer reviews), and expected output format.",
+      "rebuild_hint": "Provide ChatGPT with a business name and its customer reviews, then ask it to generate a detailed prompt for an AI website builder like Landingsite.ai, specifying desired sections, content, and design elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=ClDkybqfbew"
+    },
+    "finding": "The workflow converts a business brief and reviews into a second prompt for a site builder. Keep sourced review claims apart from generated marketing copy. The extracted text supplies a structure without the original full prompt.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:chess-move-visualization",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20309",
+      "formats/formats/540"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/540",
+      "description": "Visual representation of chess moves on a board, using highlighted squares for current and previous moves, and arrows to indicate piece movement.",
+      "rebuild_hint": "Implement a chess board component with interactive pieces. Add a layer for highlighting squares (e.g., yellow for current move, red for attacked squares) and drawing arrows to show piece paths.",
+      "discovery_url": "https://www.youtube.com/watch?v=FT8G6aUt_Zk"
+    },
+    "finding": "Square highlights can represent origins, destinations or threats. Give the arrow a defined direction and label the last move independently of board orientation.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:cinematic-brand-campaign-image",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20039",
+      "formats/formats/270"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/270",
+      "description": "A high-quality, visually dramatic image suitable for a brand campaign, conveying a premium and professional feel.",
+      "rebuild_hint": "Create a realistic and polished image with premium lighting, clean composition, strong contrast, and sharp detail, focusing on the brand's aesthetic without explicit text.",
+      "discovery_url": "https://www.youtube.com/watch?v=7GhrB929_q0"
+    },
+    "finding": "Premium lighting and contrast define an art brief. Judge fidelity against brand references and product details at final size. No model settings or campaign outcomes are supplied.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:cinematic-camera-angles-for-ai-designs",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19854",
+      "formats/formats/85"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/85",
+      "description": "A collection of various camera angles (Close Up, Extreme Close Up, POV, Medium Shot, Low Angle Shot, Over The Shoulder, High Angle Shot, Tracking Shot, Reveal Shot, Wide Shot, Dutch Angle, Birds Eye View) applied to AI-generated images to achieve a more professional and dynamic look.",
+      "rebuild_hint": "Use specific camera angle prompts like 'fish-eye distortion', 'Dutch angle', 'extreme close-up', 'overhead shots', 'POV framing', 'low-angle hero shot' in AI image generation tools. Combine with lens, lighting, aspect ratio, style, and quality settings.",
+      "discovery_url": "https://www.youtube.com/watch?v=2UL7FYywst0"
+    },
+    "finding": "The list mixes shot distance, viewpoint, lens effects and movement. Separate these controls when comparing outputs so a framing change is attributable to one choice.",
+    "prompt_fragments": [
+      "fish-eye distortion",
+      "Dutch angle",
+      "extreme close-up",
+      "overhead shots",
+      "POV framing",
+      "low-angle hero shot"
+    ],
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:cinematic-camera-settings-component",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19915",
+      "formats/formats/146"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/146",
+      "description": "A UI component displaying and allowing adjustment of camera parameters like type, lens, focal length, and aperture.",
+      "rebuild_hint": "Create a card or pop-up with distinct sections for camera, lens, focal length, and aperture, using text labels and input fields/sliders for values.",
+      "discovery_url": "https://www.youtube.com/watch?v=4tfMWbU58Ww"
+    },
+    "finding": "Focal length and aperture describe different controls. Preserve units and distinguish a renderer parameter from a descriptive prompt that the generator may approximate.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:cinematic-follower-flex-edits",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19797",
+      "formats/formats/28"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/28",
+      "description": "A type of social media content showing an individual surrounded by a large, AI-generated crowd, implying a large follower count. It involves generating a stylized image and then animating it into a vertical video.",
+      "rebuild_hint": "Use an AI image generator to create a stylized image of a person surrounded by a crowd, then use an AI video generator to animate the image with camera movement and subtle crowd motion, formatted for social media.",
+      "discovery_url": "https://www.youtube.com/watch?v=0Mn335ztF1I"
+    },
+    "finding": "The count implied by a synthetic crowd is a visual metaphor. Document the generated still and the animation as separate assets so simulated spectators cannot be mistaken for audience analytics.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:cinematic-video-overviews",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20307",
+      "formats/formats/538"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/538",
+      "description": "A feature that takes uploaded notes, research, and documents and turns them into full cinematic videos with narration, not just slides or bullet points.",
+      "rebuild_hint": "Upload documents, provide a prompt for video content and length, and an AI generates the script and visuals.",
+      "discovery_url": "https://www.youtube.com/watch?v=FJMACzXsNkc"
+    },
+    "finding": "Narration and generated scenes introduce two opportunities to depart from an uploaded document. Trace each factual line to a passage, then check whether its scene adds an unsupported claim.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:circuit-breaker-flowchart",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20477",
+      "formats/formats/708"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/708",
+      "description": "A standard flowchart depicting a process with states/actions (rectangles) and decisions (diamonds). Specific actions for 'tripping' a breaker are highlighted.",
+      "rebuild_hint": "Use rectangles for process steps and diamonds for conditional checks. Arrows indicate the flow of control. Highlight critical paths or actions with distinct colors or borders.",
+      "discovery_url": "https://www.youtube.com/watch?v=ME3fxfzzjpw"
+    },
+    "finding": "A trip is a state transition. Label the failure condition and recovery path explicitly so a reader can distinguish a rejected request from a retry.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:circular-ai-agent-system-overview",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19821",
+      "formats/formats/52"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/52",
+      "description": "A conceptual layout showing a central AI component surrounded by a ring of supporting functions and data sources, illustrating the comprehensive ecosystem around an AI agent.",
+      "rebuild_hint": "Place a central icon for the AI. Arrange supporting components in a circle around it, connected by dashed lines to the center.",
+      "discovery_url": "https://www.youtube.com/watch?v=18JD2_bUK34"
+    },
+    "finding": "A ring of supporting functions inventories dependencies. It supplies no execution order. Add explicit data inputs and outputs for any proposed implementation.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:circular-app-integration-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19814",
+      "formats/formats/45"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/45",
+      "description": "A diagram showing a central application connected to multiple external applications arranged in a circle around it.",
+      "rebuild_hint": "Place a central icon/logo. Arrange other application icons/logos in a circle around the central one, with lines or implied connections. Add a label for the external apps.",
+      "discovery_url": "https://www.youtube.com/watch?v=16PhlyStJSU"
+    },
+    "finding": "Surrounding app logos imply a relationship only. Verify each integration direction and supported operation before treating a spoke as a working connector.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:circular-gauge-component",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20212",
+      "formats/formats/443"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/443",
+      "description": "A circular progress or indicator gauge with a needle, often used to visualize a budget or cost level, paired with a numerical value.",
+      "rebuild_hint": "Implement a circular SVG or canvas element for the gauge, with a rotating needle element. Use a distinct color for the progress/fill and a clear text label for the value.",
+      "discovery_url": "https://www.youtube.com/watch?v=C1vKflHYvFE"
+    },
+    "finding": "A needle gives a quick estimate while the number supplies precision. Include the unit, scale and time period so a budget limit is distinguishable from money spent.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:circular-process-flow-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20252",
+      "formats/formats/483"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/483",
+      "description": "A diagram illustrating a multi-step process in a circular flow, with each step represented by an icon and text.",
+      "rebuild_hint": "Use a circular arrangement of nodes, each containing an icon and text. Connect nodes with arrows to show the flow. Use distinct colors for each node/icon.",
+      "discovery_url": "https://www.youtube.com/watch?v=DBOovR23v4Y"
+    },
+    "finding": "Arrows imply a repeated sequence. Identify where a cycle starts, when it can stop and what moves between steps. Icon position alone cannot convey those conditions.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:claude-chat-interface",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20352",
+      "formats/formats/583"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/583",
+      "description": "A clean chat interface with an input box, model selection, and voice interaction buttons. Displays conversational AI responses and tool usage notifications.",
+      "rebuild_hint": "Use a simple chat UI layout with a text input field, a dropdown for model selection, and buttons for voice input/output. Display AI responses as text blocks, potentially with tool usage indicators.",
+      "discovery_url": "https://www.youtube.com/watch?v=HTyiHnK2NjY"
+    },
+    "finding": "Model selection, voice controls and tool notices affect different parts of a conversation. Associate each tool notice with its turn and distinguish recorded audio from the resulting text.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:claude-code-chat-terminal-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20535",
+      "formats/formats/766"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/766",
+      "description": "A split-pane user interface with a command line or chat input field at the bottom, and the AI's responses, code, and chat history displayed above. Features a token counter to monitor usage.",
+      "rebuild_hint": "Implement a dark-themed terminal-like UI with a persistent input field at the bottom. Use a scrollable area above for chat history and AI output. Include a token counter in a fixed position (e.g., top right).",
+      "discovery_url": "https://www.youtube.com/watch?v=NchWN96YCrw"
+    },
+    "finding": "The fixed terminal input and scrollable output support long coding sessions. Label the token counter's scope so it cannot be mistaken for a monetary charge or remaining subscription quota.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:claude-code-skill-documentation",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20061",
+      "formats/formats/292"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/292",
+      "description": "A structured documentation layout for an AI skill, detailing its purpose, configuration parameters, workflow phases, content options, image providers, formatting, linking, rules, and required tools.",
+      "rebuild_hint": "Create a web page or document with clear headings for each section. Use bullet points for lists of items (e.g., content options, extracted information). Use code-like formatting for configuration variables and their values. Ensure a clear, readable font and ample spacing.",
+      "discovery_url": "https://www.youtube.com/watch?v=8HStaE-qLeA"
+    },
+    "finding": "The record describes documentation sections. A usable Claude Code skill needs a discoverable SKILL.md entry point. A provider list or workflow headings do not identify the historical skill's publisher or establish an executable implementation.",
+    "publisher_documentation": "https://code.claude.com/docs/en/skills",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:claude-md-project-configuration",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20422",
+      "formats/formats/653"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/653",
+      "description": "A markdown file (`CLAUDE.md`) located in the project's `.claude/` folder. It serves as the primary instruction set for the Claude AI, containing build commands, architecture decisions, naming conventions, and project-specific 'gotchas'. It is read before every session and should be concise (under 20 lines) to prevent Claude from ignoring parts of it.",
+      "rebuild_hint": "Create a `CLAUDE.md` file in your project's `.claude/` directory. Use markdown to outline project setup, dependencies, build scripts, architectural guidelines, and any specific considerations for the AI.",
+      "discovery_url": "https://www.youtube.com/watch?v=JvOvObgaQlU"
+    },
+    "finding": "The project file is a place for shared build commands and conventions. Anthropic documents project instruction files and recommends concise rules. Its 200-line guidance for CLAUDE.md is a size target, distinct from the startup excerpt limit for automatic memory.",
+    "publisher_documentation": "https://code.claude.com/docs/en/memory",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:clean-session-prompt-form",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19837",
+      "formats/formats/68"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/68",
+      "description": "A prompt input form designed for a 'clean session', including fields to incorporate specific learnings from previous failures (e.g., 'the constraint it missed', 'the file it ignored').",
+      "rebuild_hint": "Develop a multi-input form with a primary text area for the main prompt and additional, structured input fields for specific details or constraints learned from prior attempts.",
+      "discovery_url": "https://www.youtube.com/watch?v=1lHRsMg0VCI"
+    },
+    "finding": "A fresh session needs an explicit handoff. Convert each recorded failure into a checkable constraint and carry over only the relevant file references.",
+    "field_labels": [
+      "the constraint it missed",
+      "the file it ignored"
+    ],
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:cli-menu-for-routine-management",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20441",
+      "formats/formats/672"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/672",
+      "description": "A command-line interface presenting a numbered list of options for managing scheduled routines (create, list, update, run, trigger, chat). Users select an option by typing its number.",
+      "rebuild_hint": "Implement a text-based menu system where users input numbers to select actions. Each action leads to a specific sub-flow for configuration or execution.",
+      "discovery_url": "https://www.youtube.com/watch?v=Ka-N1DSQhN0"
+    },
+    "finding": "Create, update and run have different effects. Echo the routine identifier and chosen operation before applying changes, and keep menu numbers separate from persistent IDs.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  },
+  {
+    "id": "format:code-comparison-split-view",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20452",
+      "formats/formats/683"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/683",
+      "description": "A layout for presenting two distinct blocks of code side-by-side for comparison, with clear headings for each section.",
+      "rebuild_hint": "Use a two-column layout (e.g., flexbox or grid). Each column contains a code block with syntax highlighting. Ensure readability with appropriate line spacing and font size.",
+      "discovery_url": "https://www.youtube.com/watch?v=Kz_m9N1Iuao"
+    },
+    "finding": "Side-by-side code needs matched examples and clear headings. Preserve the same inputs for both snippets and keep the labels associated with their code on narrow screens.",
+    "review_scope": "Frozen catalog text. No executable acquired, malware scan or OS compatibility test. No user data submitted."
+  }
+]

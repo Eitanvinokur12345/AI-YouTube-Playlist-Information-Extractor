@@ -1,0 +1,95 @@
+[
+  {
+    "id": "yt:4Qw4kyW8Ux8",
+    "kind": "video_transcript_analysis",
+    "publisher": "Richard Yu",
+    "title": "How to Build an App with AI & Start Selling It (No Coding)",
+    "original_url": "https://www.youtube.com/watch?v=4Qw4kyW8Ux8",
+    "occurrences": [
+      "video_catalog/videos/3708",
+      "processed/4Qw4kyW8Ux8.json",
+      "skills/skills/211/source_url",
+      "skills/skills/3724/source_url",
+      "skills/skills/3725/source_url",
+      "skills/skills/3726/source_url",
+      "skills/skills/3727/source_url",
+      "tools/tools/74/source_url",
+      "formats/formats/137/source_url",
+      "formats/formats/138/source_url",
+      "formats/formats/139/source_url",
+      "formats/formats/140/source_url",
+      "skills/videos_seen/379",
+      "visual_state/video_ids/152"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/processed/4Qw4kyW8Ux8.json",
+      "fields": [
+        "transcript",
+        "description"
+      ],
+      "transcript_characters": 24929
+    },
+    "findings": [
+      "The presenter uses four successive briefs to generate food logging, marketing copy, revised pricing and a subscription gate. The recurring-use idea is distinct from demand or retention: the demo reports no cohort of paying users for this app.",
+      "The generated landing page adds a five-star rating and a claim of more than 10,000 users. Neither has a data source in the demonstration. Remove the claims from public copy unless backed by real evidence.",
+      "The pricing revision requests $79 annually, then the paywall brief specifies $79.99. The spoken recap also calls the annual amount monthly at one point. Align the landing page, paywall and actual billing price and period before collecting payments.",
+      "The last prompt explicitly requests a placeholder subscribe button. A visible upgrade dialog demonstrates the interface. A completed test transaction, recorded subscription and enforced access change are still needed to demonstrate checkout. Recheck access after cancellation and verify another account cannot read a user’s food log.",
+      "The video discloses a Base44 partnership and affiliate offer. Claims about margins, income and value of the course are promotional. Gross subscription arithmetic omits churn, payment costs and operating costs."
+    ],
+    "prompt_text": [
+      {
+        "purpose": "application",
+        "transcript_character_range_half_open": [
+          6232,
+          6823
+        ],
+        "text": "Create a calorie tracking app inspired by MyFitnessPal. Make it mobile responsive with a clean, modern design. The app should let users set a daily calorie target and macro goals, protein, carbs, and fat. Search and add food items with their calorie and macro values. See a visual daily progress dashboard that shows calories consumed versus remaining and macro breakdown. View a 7-day history log of their food entries and daily totals. Use a health and fitness color scheme. Make the interface intuitive enough that someone could start tracking immediately without even needing a tutorial."
+      },
+      {
+        "purpose": "landing page",
+        "transcript_character_range_half_open": [
+          11258,
+          12134
+        ],
+        "text": "Add a landing page as the first page visitors see before accessing the app. The landing page should include a hero section with a bold headline like your AI-powered calorie tracker, a sub-headline like set your goals, track your meals, and stay on top of your macros all in one place. Add a section below with three feature highlights using icons: smart calorie tracking, macro goal setting, and weekly progress history. And below that, add a pricing section with two tiers: a free plan that includes basic calorie tracking and food logging, and a pro plan at $4.99 a month that includes macro goal customization, detailed weekly reports, and meal category breakdowns. Now, at the bottom of the pricing section, add a call to action button that says, \"Start your free trial.\" and links to the app sign-up page. Make the page look clean, professional, and conversion-optimized."
+      },
+      {
+        "purpose": "price change",
+        "transcript_character_range_half_open": [
+          13657,
+          13954
+        ],
+        "text": "Update the pricing section on the landing page. Change the pro plan price from $4.99 to $9.99 a month. Add a note under the pro price that says, \"Or $79 a year and save 33%.\" And add more one features in the pro tier. AI-powered meal suggestions based on your goals. Keep everything else the same."
+      },
+      {
+        "purpose": "placeholder paywall",
+        "transcript_character_range_half_open": [
+          14941,
+          15564
+        ],
+        "text": "Add a paywall screen that appears when a free user tries to access pro features like meal category breakdowns, weekly reports, or AI meal suggestions. The paywall should show a clean pop-up or full-screen overlay that explains the pro benefits, displays the $9.99 a month pricing with the $79.99 a year option, and has a subscribe now button. For now, make the subscribe button and show a confirmation message that says, \"Connect your Stripe account in Base 44 settings to start accepting payments.\" Also, add a simple settings page where users can view their current plan status, free or pro, and see an option to upgrade."
+      }
+    ],
+    "review_scope": "Reviewed the existing transcript and description. No deployment, health data, billing account, software installation or charge."
+  },
+  {
+    "id": "tool:base44",
+    "occurrences": [
+      "elements_index/elements/7055",
+      "tools/tools/74"
+    ],
+    "scope_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "historical_name": "Base 44",
+      "historical_description": "Base 44 is a no-code AI app builder that turns a prompt into a full application - e.g., a MyFitnessPal-style app - complete with landing page, pricing and checkout. The video walks through building an app and putting it up for sale without writing code.",
+      "historical_homepage": "https://base44.ai",
+      "source_url": "https://www.youtube.com/watch?v=4Qw4kyW8Ux8",
+      "original_sources_match": null,
+      "publisher_original": "https://base44.com/use-cases/categories/finance/fintech-app"
+    },
+    "finding": "The named product is Base44, corroborated by the creator’s named partnership and the publisher’s app-builder page. The publisher describes test purchases before live processing. The catalog says the video includes checkout; the demonstrated button only displays instructions to connect Stripe. A charge and resulting entitlement were not demonstrated.",
+    "data": "The example involves accounts, food entries, plan status and payment-provider data. No live data or payment account accessed.",
+    "platform_and_malware": "Hosted builder and browser demo. No local binary acquired, malware scan or OS compatibility test."
+  }
+]

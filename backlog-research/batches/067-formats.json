@@ -1,0 +1,760 @@
+[
+  {
+    "id": "format:github-repository-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19982",
+      "formats/formats/213"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/213",
+      "description": "Standard GitHub repository page layout with navigation tabs (Code, Issues, Pull requests), repository name, and a main content area displaying files, README, and project details.",
+      "rebuild_hint": "Implement a fixed header with global navigation. Use a sidebar or tabbed navigation for repository-specific sections. The main content area should display file trees, code, or markdown content.",
+      "discovery_url": "https://www.youtube.com/watch?v=4uL0Lqlyzbo"
+    },
+    "finding": "The repository and revision give a file listing its identity. Carry them through tab switches so a README cannot be mistaken for documentation from another branch.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:github-repository-page-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20015",
+      "formats/formats/246"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/246",
+      "description": "The standard layout for a GitHub repository page, including tabs for documentation and license, a project overview with a visual, and detailed project metadata.",
+      "rebuild_hint": "Recreate a dark-mode interface with a top navigation for repository sections. Include a main content area for a README or project description, potentially with an embedded visual. A sidebar or section should display project statistics like stars, forks, and license information.",
+      "discovery_url": "https://www.youtube.com/watch?v=79MrVTJQB5U"
+    },
+    "finding": "Stars, forks and license describe different properties. Link the license label to the actual license file at the displayed revision before relying on it.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:global-transaction-data-visualization",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20527",
+      "formats/formats/758"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/758",
+      "description": "A data visualization pattern using a global map to illustrate financial flows and transaction volumes across different geographical locations, often with dynamic counters and animated connections.",
+      "rebuild_hint": "Utilize a 3D globe model, overlay city markers, animate connecting lines between a central entity and cities, and display a dynamic counter for transaction volume.",
+      "discovery_url": "https://www.youtube.com/watch?v=NYVnyQHs1Xs"
+    },
+    "finding": "A moving line shows direction only if its endpoints and time interval are defined. Reconcile the counter to underlying transactions and label currency conversions before aggregating volume.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:glossary-definition-pop-up",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19896",
+      "formats/formats/127"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/127",
+      "description": "A small, dark-themed pop-up box providing a definition for a highlighted term, with a close button.",
+      "rebuild_hint": "Create a modal or tooltip component with a dark background, light text, and a close icon. Position it near the defined term.",
+      "discovery_url": "https://www.youtube.com/watch?v=4-XNvaV2KPk"
+    },
+    "finding": "Attach each definition to the selected occurrence of the term. Restore focus to that occurrence when the pop-up closes, especially where one word has multiple meanings.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:goal-oriented-dashboard",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19950",
+      "formats/formats/181"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/181",
+      "description": "A UI for defining a goal with parameters (e.g., target score, max tries) and visualizing progress towards that goal with a dynamic metric and an evaluator's status.",
+      "rebuild_hint": "Implement an input field for goal definition. Use a circular progress component for the metric. Create a status card that updates based on the evaluator's output and shows attempt count.",
+      "discovery_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y"
+    },
+    "finding": "Keep the target, measured score and evaluator verdict distinct. Exhausting the maximum attempts should produce a terminal state even if the score never reaches the target.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:google-docs-version-history-flow",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20207",
+      "formats/formats/438"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/438",
+      "description": "A UI flow to access the revision history of a Google Doc, showing menu navigation: File > Version history > See version history.",
+      "rebuild_hint": "Implement a menu structure with nested options to access document version history, displaying a list of past revisions.",
+      "discovery_url": "https://www.youtube.com/watch?v=BxyqckR9GME"
+    },
+    "finding": "Viewing a revision and restoring it have different consequences. Preserve the selected timestamp and author so someone can inspect a prior version without changing the document.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:graph-view",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20514",
+      "formats/formats/745"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/745",
+      "description": "A visual representation of interconnected knowledge, where nodes represent concepts or ideas and edges represent relationships between them. Useful for exploring connections in a knowledge base.",
+      "rebuild_hint": "Use a graph visualization library (e.g., D3.js, vis.js) to render nodes and edges. Nodes can be dynamically positioned based on their connections or a force-directed layout. Implement click handlers for nodes to display associated content.",
+      "discovery_url": "https://www.youtube.com/watch?v=NGxOrkr2g94"
+    },
+    "finding": "Give each edge a named relationship and each node a source. Visual proximity from the layout algorithm alone says little about conceptual similarity.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:grid-based-content-generation-display",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20214",
+      "formats/formats/445"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/445",
+      "description": "A UI pattern for displaying multiple generated images or videos in a grid format, often with loading states.",
+      "rebuild_hint": "Use a CSS Grid or Flexbox layout to arrange content cards. Implement placeholder elements with loading animations for items currently being generated. Ensure responsive design for varying screen sizes.",
+      "discovery_url": "https://www.youtube.com/watch?v=C5xdQNwtWhU"
+    },
+    "finding": "Track each generation by its request ID. A late image must replace its own loading tile, even if other results finish sooner or the grid is reordered.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:handoff-summary",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20479",
+      "formats/formats/710"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/710",
+      "description": "A structured summary format for chat sessions, including Core context, Key decisions, What is pending, and Tone and style, presented with bullet points and no extraneous text.",
+      "rebuild_hint": "Create a text file with the specified sections and rules, ensuring bullet points within sections and only discussed content.",
+      "discovery_url": "https://www.youtube.com/watch?v=MErFxy6osHA"
+    },
+    "finding": "Carry forward decisions with their rationale and name the owner or next action for pending work. Keep tentative suggestions out of the decisions section.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:handwritten-notes-for-brainstorming",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20530",
+      "formats/formats/761"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/761",
+      "description": "Large sheets of paper covered with handwritten notes, diagrams, and ideas, used for brainstorming and organizing thoughts.",
+      "rebuild_hint": "Use large format paper (e.g., A3 or larger) and various colored pens to jot down ideas, create mind maps, and outline concepts. Pin or spread them across the desk for easy visibility.",
+      "discovery_url": "https://www.youtube.com/watch?v=N_rW_Ixomug"
+    },
+    "finding": "Capture labels and connecting arrows together when digitizing a sheet. Transcribing isolated phrases loses the structure that made the brainstorming legible.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:hero-section-with-call-to-action",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20242",
+      "formats/formats/473"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/473",
+      "description": "A prominent top section of a webpage featuring a large heading, a brief description, and a clear call-to-action button, designed to immediately capture user attention.",
+      "rebuild_hint": "Use a full-width container, center-align text, apply a large font size for the heading, and ensure the CTA button has high contrast and clear text.",
+      "discovery_url": "https://www.youtube.com/watch?v=D4V1hGTqk_0"
+    },
+    "finding": "The CTA should describe its destination or effect. Check the visible promise against the page reached after clicking, including on a narrow screen.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:hierarchical-file-browser",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20234",
+      "formats/formats/465"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/465",
+      "description": "A tree-like user interface for navigating files and folders, showing parent-child relationships and allowing users to expand or collapse directories to reveal or hide their contents.",
+      "rebuild_hint": "Implement a recursive UI component that renders folder names with expand/collapse toggles and file names as children. Use indentation or visual cues to indicate hierarchy.",
+      "discovery_url": "https://www.youtube.com/watch?v=Cd9wV4EWoPA"
+    },
+    "finding": "A file's path supplies context that its display name cannot. Preserve expansion state and selection when siblings share a name in different directories.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:high-density-of-ai-vocabulary-words",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20021",
+      "formats/formats/252"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/252",
+      "description": "AI text frequently uses specific words that were much rarer before 2022, such as 'delve', 'tapestry', 'intricate', 'underscore', 'boasted', 'bolstered', 'crucial', 'enduring', 'enhance', 'fostering', 'garner', 'interplay', 'landscape' (as abstract noun), 'meticulously', 'pivotal', 'showcase', 'testament', 'valuable', 'vibrant'.",
+      "rebuild_hint": "Vary vocabulary and avoid overusing these specific words. Opt for simpler or more common synonyms where appropriate.",
+      "discovery_url": "https://www.youtube.com/watch?v=7Bqx8909pCc"
+    },
+    "finding": "The word list can guide an edit for clarity. Genre, author and topic also affect vocabulary, and the record provides no comparison corpus or error rates for detecting AI authorship.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:high-fidelity-prototype",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20404",
+      "formats/formats/635"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/635",
+      "description": "Polished mockups incorporating real brand assets and components, closely resembling the final product's appearance and functionality.",
+      "rebuild_hint": "Select 'High fidelity' in Claude Design and provide detailed descriptions or existing content.",
+      "discovery_url": "https://www.youtube.com/watch?v=JgSOJbVu8c4"
+    },
+    "finding": "Real brand assets improve visual fidelity. Separately list which interactions work, which are simulated, and whether submitted data survives reopening the prototype.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:hooks-folder-for-automated-scripts",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20425",
+      "formats/formats/656"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/656",
+      "description": "A folder (`hooks/`) within the `.claude/` directory, containing JavaScript files that act as automated scripts. These scripts fire automatically at specific points in the workflow, such as `post-edit.js` (to run a formatter after file editing), `pre-batch-command.js` (to block dangerous commands before execution), or `post-test-suite.js` (to run tests and prevent completion until all pass).",
+      "rebuild_hint": "Create a `hooks/` directory inside your `.claude/` folder. For each automated action, create a JavaScript file (e.g., `post-edit.js`) and implement the logic to be executed at the specified trigger point.",
+      "discovery_url": "https://www.youtube.com/watch?v=JvOvObgaQlU"
+    },
+    "finding": "The folder is a storage convention. Claude Code needs a configured lifecycle event and handler; naming a file post-edit.js alone does not make it run. A post-tool hook observes a tool result and cannot retroactively prevent the edit.",
+    "publisher_reference": "https://code.claude.com/docs/en/hooks",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:idempotency-in-scalable-distributed-system-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20230",
+      "formats/formats/461"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/461",
+      "description": "A sequence diagram illustrating an idempotent API call flow between an Order Microservice, Inventory Microservice, Inventory DB, and an Idempotency Table. It shows a 'Try' scenario where the database is updated and an idempotency key is stored, and a 'Retry' scenario where the idempotency key is found, preventing re-execution of the database update.",
+      "rebuild_hint": "Design a sequence diagram with four columns: 'Order Microservice', 'Inventory Microservice', 'Inventory DB', and 'Idempotency Table'. Show a 'Try' flow where Order calls Inventory, Inventory updates DB and Idempotency Table. Show a 'Retry' flow where Order calls Inventory, Inventory checks Idempotency Table, finds the key, and confirms without re-updating the DB.",
+      "discovery_url": "https://www.youtube.com/watch?v=CSbjdu7W2LI"
+    },
+    "finding": "The crucial case is a crash between decrementing inventory and recording the key. Make the outcome and the deduplication record consistent, and associate a key with the request it represents before replaying a result.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:illustrative-comparison",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20125",
+      "formats/formats/356"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/356",
+      "description": "An animated visual metaphor using distinct doors and guards to explain the difference in access or functionality between two similar entities.",
+      "rebuild_hint": "Design two distinct doors with labels. Add animated elements like neon lights and robotic guards to convey a sense of security or restriction.",
+      "discovery_url": "https://www.youtube.com/watch?v=9ut0E62jJ1o"
+    },
+    "finding": "Doors and guards illustrate a claim about access. Label the principal, resource and actual rule so a visual metaphor cannot be mistaken for a tested permission boundary.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:image-animation-feature",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20433",
+      "formats/formats/664"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/664",
+      "description": "A button that appears after an image is generated, allowing the user to animate the static image into a short video clip.",
+      "rebuild_hint": "After image generation, display an 'Animate' button. Upon click, send the static image to an AI video generation model and display the resulting animation.",
+      "discovery_url": "https://www.youtube.com/watch?v=K2lxJ7BYxSI"
+    },
+    "finding": "Pin the generated clip to the particular source image and job. Distinguish a submitted animation request from a finished, playable video.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:image-based-social-media-post",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20047",
+      "formats/formats/278"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/278",
+      "description": "A common layout for social media content, typically featuring a main image or graphic with accompanying text and engagement elements (likes, comments).",
+      "rebuild_hint": "Combine a central graphic with a short, impactful caption. Consider platform-specific aspect ratios and text limits. Use clear fonts and contrasting colors to maximize visibility and readability.",
+      "discovery_url": "https://www.youtube.com/watch?v=7YUTjb27Mto"
+    },
+    "finding": "Keep alt text, caption and image associated through export. Like counts are observations from a published post and should not be manufactured by rendering a mockup.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:image-grid-and-detail-view-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20470",
+      "formats/formats/701"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/701",
+      "description": "A two-pane layout where one pane displays a grid of image thumbnails and the other displays a larger, detailed view of a selected image.",
+      "rebuild_hint": "Utilize a responsive grid for thumbnails. Implement a master-detail pattern where clicking a thumbnail updates the larger detail view. Include navigation and editing controls around the detail view.",
+      "discovery_url": "https://www.youtube.com/watch?v=M5GtRiHnxac"
+    },
+    "finding": "Bind edit controls to the selected full-size image ID. A selection change while a preview is loading should not apply the previous image's controls to the new image.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:image-to-video-animation",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20119",
+      "formats/formats/350"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/350",
+      "description": "A process where a static image is taken as input, and a text prompt is used to describe desired motion or animation within that image, resulting in a short video clip. The process allows for specifying camera movement (e.g., static shot).",
+      "rebuild_hint": "Use an AI video generation tool (e.g., KLING AI). Upload a static image, provide a text prompt detailing the motion and any camera constraints (e.g., 'static shot'), and generate the animated video.",
+      "discovery_url": "https://www.youtube.com/watch?v=9oCjph3cewM"
+    },
+    "finding": "A motion instruction can refer to the camera or the subject. Inspect both against the reference across frames and store the original wording with the chosen clip.",
+    "prompt_fragment": "static shot",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:image-variation-grid",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20049",
+      "formats/formats/280"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/280",
+      "description": "A grid display of multiple images generated from a single source image, showing different angles or perspectives.",
+      "rebuild_hint": "Use a CSS grid or flexbox layout to display generated image thumbnails in a responsive grid.",
+      "discovery_url": "https://www.youtube.com/watch?v=7pIXbk_4Mqk"
+    },
+    "finding": "A variation grid can imply different views of the same object. Inspect distinctive details for continuity before treating the images as consistent viewpoints.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:import-memory-modal",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20089",
+      "formats/formats/320"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/320",
+      "description": "A modal window for importing data, featuring a prompt text area, copy button, and an input field for pasting memory details.",
+      "rebuild_hint": "Create a modal dialog component. Include a text area for instructions, a button to copy text, and a larger text input field for user-provided data. Add 'Cancel' and 'Add to memory' buttons at the bottom.",
+      "discovery_url": "https://www.youtube.com/watch?v=947tzOR-yo8"
+    },
+    "finding": "Copying import instructions, pasting data and saving memory are three distinct actions. Preview what will persist and confirm the saved content can be read back.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:inbox-summary-dashboard",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19923",
+      "formats/formats/154"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/154",
+      "description": "A dashboard layout for summarizing and categorizing incoming information from different sources.",
+      "rebuild_hint": "Implement a multi-panel dashboard with distinct sections for different types of information (e.g., priority, email, trends, updates).",
+      "discovery_url": "https://www.youtube.com/watch?v=52gdKYHeRJ0"
+    },
+    "finding": "Priority is a triage judgment, while email, trend and update identify source or type. Use separate fields so one message can be urgent without being counted twice.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:inclusive-app-mode-ui",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19890",
+      "formats/formats/121"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/121",
+      "description": "An application interface designed to adapt any app into an 'inclusive mode' using smart prompts and presets, featuring a search, list, and icon grid.",
+      "rebuild_hint": "Create an app wrapper or plugin system that applies accessibility presets and uses AI prompts to modify existing app UIs for inclusive access.",
+      "discovery_url": "https://www.youtube.com/watch?v=3q-h4VzOzFY"
+    },
+    "finding": "The wrapper proposes presets. Verify the actual task with keyboard navigation, focus order and readable labels before crediting a preset with improving accessibility.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:infographic",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20340",
+      "formats/formats/571"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/571",
+      "description": "A visual representation of information or data, presented in a clear and engaging way, often using graphics and minimal text.",
+      "rebuild_hint": "Design with a clear hierarchy, use icons and illustrations to represent concepts, and break down information into digestible sections.",
+      "discovery_url": "https://www.youtube.com/watch?v=GoBW3BsVG5U"
+    },
+    "finding": "Choose a visual encoding that answers the question and include the source for each number. A clear headline cannot repair incomparable measures.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:infographic-dashboard",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20090",
+      "formats/formats/321"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/321",
+      "description": "A visual layout style combining text, numbers, icons, and progress indicators on a colored background to convey information quickly and engagingly, often used for data visualization or event summaries.",
+      "rebuild_hint": "Use a grid-based layout for elements, employ strong color contrasts for readability, and integrate custom icons and progress bars. Utilize bold typography for key metrics and clear labels for context.",
+      "discovery_url": "https://www.youtube.com/watch?v=94ZUXHTQzQg"
+    },
+    "finding": "A progress indicator needs its denominator and reporting window. Show whether the number reflects an event total or progress toward a target.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:infographic-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20334",
+      "formats/formats/565"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/565",
+      "description": "A structured visual representation of information, often using grids, images, and concise text to convey data or facts.",
+      "rebuild_hint": "Use a grid system for portraits, clear typography for names/dates, and a dedicated section for numerical summaries.",
+      "discovery_url": "https://www.youtube.com/watch?v=GjuZtcklK7E"
+    },
+    "finding": "When a grid ties portraits to dates and totals, preserve those associations during reflow. State whether the summary counts people, appearances or events.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:information-hierarchy-structure",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19926",
+      "formats/formats/157"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/157",
+      "description": "A two-tier folder structure. The top tier is a 'My Business' folder containing files like 'About me', 'About My Business', 'About My Voice', 'My Offers'. The second tier consists of 'Project' folders (e.g., 'Newsletter') each containing subfolders for 'Instructions', 'Voice', 'References', 'Examples', and 'Notes'.",
+      "rebuild_hint": "Create a root folder. Inside, create a 'My Business' folder with markdown files for core business info. Create separate 'Project' folders for each initiative, each with markdown files/subfolders for project-specific instructions, voice, references, examples, and ongoing notes.",
+      "discovery_url": "https://www.youtube.com/watch?v=5H-s-TIO0QE"
+    },
+    "finding": "Shared business facts and project-specific examples have different scopes. Reference a shared fact once and record an explicit override where a project needs a different voice.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:informational-comparison-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19956",
+      "formats/formats/187"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/187",
+      "description": "A structured table format used to compare different products or services based on their features, access methods, and primary use cases. It includes distinct headers and content cells, with some cells containing bulleted lists.",
+      "rebuild_hint": "Create an HTML table or use a grid layout. Define clear column headers and populate rows with product details. Use bullet points for lists within cells. Ensure consistent typography and spacing for readability.",
+      "discovery_url": "https://www.youtube.com/watch?v=6Ie3T76yidM"
+    },
+    "finding": "Compare products along consistently defined dimensions. In particular, access method and use case answer different questions and need separate columns.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:input-output-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20317",
+      "formats/formats/548"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/548",
+      "description": "A simple block diagram showing an input flowing into a processing unit (LLM) and producing an output.",
+      "rebuild_hint": "Use a rectangular block for the LLM, arrows for input and output, and text labels.",
+      "discovery_url": "https://www.youtube.com/watch?v=FwOTs4UxQS4"
+    },
+    "finding": "The block diagram shows a transformation, but cannot establish grounding or correctness. Record a representative input and expected output if it is used as a test specification.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-carousel",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19919",
+      "formats/formats/150"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/150",
+      "description": "A multi-slide social media post with a consistent visual theme, layout, and typography across slides.",
+      "rebuild_hint": "Use a design tool like Canva to create multiple pages with a unified brand aesthetic, including specific fonts, colors, and image placement, then export as a multi-page PDF or sequence of images for Instagram.",
+      "discovery_url": "https://www.youtube.com/watch?v=52Jerl-jOqw"
+    },
+    "finding": "A carousel needs an intentional reading order across exports. Verify page order, crop and legibility on the exported slides, not just in the design file.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-carousel-post",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19944",
+      "formats/formats/175"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/175",
+      "description": "A series of vertical images with text overlays, designed for social media platforms like Instagram.",
+      "rebuild_hint": "Generate images using AI (e.g., GPT Image 2) based on reference photos and detailed prompts, then add text overlays in an image editor (e.g., Photoshop).",
+      "discovery_url": "https://www.youtube.com/watch?v=60Rt5s7sh3o"
+    },
+    "finding": "Reference photos, generated images and overlaid text are distinct assets. Retain the relationship between them so a later text correction does not require regenerating the image.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-comments-ui",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19983",
+      "formats/formats/214"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/214",
+      "description": "A user interface for displaying and interacting with comments on a social media post, including user profiles, comment text, replies, and interaction buttons (like, reply).",
+      "rebuild_hint": "Use a list of comment components. Each component should include an avatar, username, comment text, timestamp, and action buttons (like, reply). Implement nested comments for replies.",
+      "discovery_url": "https://www.youtube.com/watch?v=4uL0Lqlyzbo"
+    },
+    "finding": "Link replies to stable comment IDs rather than screen position. Sorting by popularity should not reattach replies to the wrong author.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-dm-funnel-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19860",
+      "formats/formats/91"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/91",
+      "description": "A vertical flow diagram illustrating the steps of an Instagram direct message sales funnel, from lead magnet to upselling offers.",
+      "rebuild_hint": "Similar to the general funnel diagram, use stacked rectangular boxes with labels like 'Lead Magnet', 'DM Automation', 'Free Value Content', 'Upselling my offers', connected by arrows.",
+      "discovery_url": "https://www.youtube.com/watch?v=2haJxT0cc-0"
+    },
+    "finding": "Mark entry, message delivery, response and purchase as separate stages. Count unique contacts within a fixed period before reporting conversion between stages.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-post",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20034",
+      "formats/formats/265"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/265",
+      "description": "A square or vertical image optimized for Instagram, focusing on visual appeal and product presentation, often with minimal text.",
+      "rebuild_hint": "Create a visually striking image with a dark, textured background, the product as the focal point, and a short, impactful brand message.",
+      "discovery_url": "https://www.youtube.com/watch?v=7GhrB929_q0"
+    },
+    "finding": "Preserve the product identity and short message in both square and vertical crops. Use the post caption for details too small to read on the graphic.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-posts",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20392",
+      "formats/formats/623"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/623",
+      "description": "Static image or carousel content format on Instagram.",
+      "rebuild_hint": null,
+      "discovery_url": "https://www.youtube.com/watch?v=JaEpj9OB3Ek"
+    },
+    "finding": "The source identifies two possible post types. Resolve whether an example is a single image or an ordered carousel before downstream export; the entry supplies no example assets.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-profile-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20456",
+      "formats/formats/687"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/687",
+      "description": "Standard social media profile layout with user details, follower counts, bio, and a grid of content posts.",
+      "rebuild_hint": "Implement a header with profile image, name, and stats. Below, add a bio section and a grid for posts, possibly with category filters.",
+      "discovery_url": "https://www.youtube.com/watch?v=L9tfZjqtn2U"
+    },
+    "finding": "A profile snapshot joins long-lived identity with changing follower counts. Timestamp the counts and keep posts linked to their own identifiers.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-reels",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20393",
+      "formats/formats/624"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/624",
+      "description": "Short-form vertical video content format on Instagram.",
+      "rebuild_hint": null,
+      "discovery_url": "https://www.youtube.com/watch?v=JaEpj9OB3Ek"
+    },
+    "finding": "The catalog establishes a short vertical video format. Audio, captions, duration and any actual clip are unspecified and cannot be inferred from the label.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-stories",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20391",
+      "formats/formats/622"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/622",
+      "description": "Short, ephemeral vertical content format on Instagram.",
+      "rebuild_hint": null,
+      "discovery_url": "https://www.youtube.com/watch?v=JaEpj9OB3Ek"
+    },
+    "finding": "The record describes time-limited vertical content. Record capture time and available frames when archiving; an expired story needs a separate availability status.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instagram-style-ad-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20071",
+      "formats/formats/302"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/302",
+      "description": "A visual pattern for social media ads featuring a prominent image, a catchy headline, key details like price and address, and a bulleted list of features, designed for quick consumption.",
+      "rebuild_hint": "Use a large hero image, overlay with a bold, concise headline. Below the image, place price, address, and a short list of icon-accompanied features. Maintain a clean, minimal background.",
+      "discovery_url": "https://www.youtube.com/watch?v=8Tt7F8Cm0Ag"
+    },
+    "finding": "Keep the image, price, address and feature list tied to one listing. A design adapted from another property can leave attractive but incorrect details behind.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  },
+  {
+    "id": "format:instructional-document-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20453",
+      "formats/formats/684"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/684",
+      "description": "A layout for presenting technical or instructional content, featuring main text, highlighted sections for emphasis, and distinct text boxes for examples or specific directives.",
+      "rebuild_hint": "Use a clean sans-serif font, a light background, and contrasting colors for highlights. Employ distinct background colors or borders for call-out boxes. Ensure good line spacing and paragraph breaks for readability.",
+      "discovery_url": "https://www.youtube.com/watch?v=L2IBm6PZBDo"
+    },
+    "finding": "Use distinct labels for required actions and worked examples. A highlighted sample value should not become a required setting simply because both use the same callout style.",
+    "review_scope": "Frozen catalog text. No executable, OS test, antivirus scan, user data transfer or independent video credit."
+  }
+]

@@ -289,3 +289,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 066
 
 3063 of 42280 frozen IDs reconciled; 39217 open. Analyzed 47 format records, one spoken transcript and five tool/connector records. The creator’s explicit Manus link corrects a Manifold AI transcription and catalog attribution for this video. Isolated eight spoken prompt examples and the calendar-audit prompt in the description. Checked publisher documentation for Wide Research, Gmail, Google Calendar and Telegram. No live account or executable inspected. All 40 intervening pending-video updates supplied fallback text (37 descriptions, three titles); these artifacts received zero analysis credit. See exceptions/066-video-refresh.json and subsequent/066-changes.json.
+
+### Checkpoint after batch 067
+
+3107 of 42280 frozen IDs reconciled; 39173 open. Reviewed 42 historical formats, the Richard Yu Base44 transcript and its tool record. The demo requests a placeholder checkout button, contradicting a stronger catalog description. Traced four spoken prompts to exact transcript offsets, flagged inconsistent annual pricing and unsourced generated social proof. Checked publisher payment guidance and Claude Code hook documentation. No live payment, executable scan or OS test. Starting main matched batch 066; no intervening intake.

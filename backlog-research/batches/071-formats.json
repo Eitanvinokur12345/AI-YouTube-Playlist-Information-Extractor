@@ -1,0 +1,688 @@
+[
+  {
+    "id": "format:plugin-marketplace-table",
+    "occurrences": [
+      "elements_index/elements/20142",
+      "formats/formats/373"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/373",
+      "description": "A tabular display of available plugins, including columns for plugin name, its function, and compatible connectors.",
+      "source_url": "https://www.youtube.com/watch?v=ACwHpJZOZB4"
+    },
+    "finding": "The connector column records which systems a plugin can use. Keep the direction of compatibility explicit because one plugin may require several connectors and a connector can serve several plugins."
+  },
+  {
+    "id": "format:polyrepo-isolation-diagram",
+    "occurrences": [
+      "elements_index/elements/20355",
+      "formats/formats/586"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/586",
+      "description": "A visual representation of a polyrepo architecture, showing three distinct, bordered boxes (Repo 1, Repo 2, Repo 3), each containing a separate service (SVC A, SVC B, SVC C). This layout emphasizes the isolation of services within their own repositories.",
+      "source_url": "https://www.youtube.com/watch?v=Hc4koiuxg8I"
+    },
+    "finding": "A border represents a source repository boundary. Independent deployment or runtime isolation would need separate evidence about build and release configuration."
+  },
+  {
+    "id": "format:polyrepo-versioning-complexity-diagram",
+    "occurrences": [
+      "elements_index/elements/20356",
+      "formats/formats/587"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/587",
+      "description": "Extends the Polyrepo Isolation Diagram by introducing a central 'SHARED LIB' component. This shared library is connected to each service (SVC A, SVC B, SVC C) in their respective repositories via lines labeled with different version numbers (v1.0, v1.2, v2.0), illustrating the complexity of managing shared dependencies across isolated services.",
+      "source_url": "https://www.youtube.com/watch?v=Hc4koiuxg8I"
+    },
+    "finding": "Read each version label as a service-specific dependency pin. Upgrading the shared library leaves other services on their existing versions until their manifests change."
+  },
+  {
+    "id": "format:polyrepo-vs-monorepo-mental-model-comparison",
+    "occurrences": [
+      "elements_index/elements/20360",
+      "formats/formats/591"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/591",
+      "description": "A two-column layout comparing polyrepos and monorepos using a mental model. The left column (blue box) describes 'POLYREPOS' as 'ISOLATED ISLANDS' with an island icon and descriptive text. The right column (green box) describes 'MONOREPO' as 'ONE CONTINENT' with a mountain/continent icon and descriptive text. Each box uses distinct colors and icons to reinforce the metaphor.",
+      "source_url": "https://www.youtube.com/watch?v=Hc4koiuxg8I"
+    },
+    "finding": "The island metaphor describes how code is grouped. It cannot answer whether teams can release independently or share a build cache."
+  },
+  {
+    "id": "format:pop-up-modal-for-agent-details",
+    "occurrences": [
+      "elements_index/elements/20079",
+      "formats/formats/310"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/310",
+      "description": "A modal window that appears on top of the main UI to display detailed information about a specific AI agent, including its function, integrations, and recent activities.",
+      "source_url": "https://www.youtube.com/watch?v=8s5YqzkT47I"
+    },
+    "finding": "Separate the agent's declared integrations from recorded activity. A recent action needs its own time and target, particularly when the same panel can switch between agents."
+  },
+  {
+    "id": "format:presentation-slide-layout",
+    "occurrences": [
+      "elements_index/elements/20531",
+      "formats/formats/762"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/762",
+      "description": "A full-screen layout with a dark background, a central content area for text and graphics, and consistent branding (logo, navigation dots) at the top and bottom. Text is typically white or bright green, with large, bold elements for emphasis. Animated background patterns are used.",
+      "source_url": "https://www.youtube.com/watch?v=NanwTAlGh28"
+    },
+    "finding": "Navigation dots identify the active slide. In a static export preserve slide order explicitly since the dots and animated background no longer provide context."
+  },
+  {
+    "id": "format:pricing-comparison-table",
+    "occurrences": [
+      "elements_index/elements/20459",
+      "formats/formats/690"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/690",
+      "description": "A tabular format for comparing pricing details of different AI models based on various token categories.",
+      "source_url": "https://www.youtube.com/watch?v=L9tfZjqtn2U"
+    },
+    "finding": "An input-token price and output-token price buy different quantities. Compare models against the same input/output mix and token unit before ranking cost."
+  },
+  {
+    "id": "format:pricing-plan-layout",
+    "occurrences": [
+      "elements_index/elements/20455",
+      "formats/formats/686"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/686",
+      "description": "A layout for presenting different subscription tiers with usage details and pricing, featuring a highlighted selected option.",
+      "source_url": "https://www.youtube.com/watch?v=L9tfZjqtn2U"
+    },
+    "finding": "A highlighted tier can represent an active subscription, a user selection or a recommendation. Expose which meaning applies before checkout."
+  },
+  {
+    "id": "format:pricing-table",
+    "occurrences": [
+      "elements_index/elements/19932",
+      "formats/formats/163"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/163",
+      "description": "A two-column layout comparing different subscription plans (monthly and yearly) with features and pricing.",
+      "source_url": "https://www.youtube.com/watch?v=5MmToIaVvFc"
+    },
+    "finding": "Monthly and annual columns need both amount payable now and renewal interval. A monthly equivalent alone hides the upfront annual charge."
+  },
+  {
+    "id": "format:pricing-table-layout",
+    "occurrences": [
+      "elements_index/elements/20070",
+      "formats/formats/301"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/301",
+      "description": "A common UI pattern for displaying different subscription tiers or product plans, typically arranged in columns with features listed and prices highlighted. Often includes 'Try' or 'Get' buttons.",
+      "source_url": "https://www.youtube.com/watch?v=8LMEkxYyccM"
+    },
+    "finding": "Map each action button to its plan and offer type. Starting a trial and subscribing immediately produce different billing events even when feature rows match."
+  },
+  {
+    "id": "format:pricing-table-with-feature-list",
+    "occurrences": [
+      "elements_index/elements/20174",
+      "formats/formats/405"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/405",
+      "description": "A standard layout for displaying different subscription plans, highlighting one plan, and listing included features with checkboxes.",
+      "source_url": "https://www.youtube.com/watch?v=B5677-i7dnA"
+    },
+    "finding": "A checkmark indicates availability but carries no quota. Attach usage limits and renewal periods to the corresponding plan-feature pair."
+  },
+  {
+    "id": "format:proactive-feedback-management-workflow",
+    "occurrences": [
+      "elements_index/elements/19953",
+      "formats/formats/184"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/184",
+      "description": "A scheduled routine that processes feedback items through a multi-step workflow (triage, fix, respond) with a goal to action all items.",
+      "source_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y"
+    },
+    "finding": "Triage, fix and respond are separate outcomes. A response alone cannot close an unresolved fix, and a retry should not send the same response twice."
+  },
+  {
+    "id": "format:problem-solving-flowchart",
+    "occurrences": [
+      "elements_index/elements/20157",
+      "formats/formats/388"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/388",
+      "description": "A simple branching diagram illustrating a decision-making process based on problem recurrence.",
+      "source_url": "https://www.youtube.com/watch?v=AfKoqFwC7Ew"
+    },
+    "finding": "The once/twice fork assumes a definition of recurrence. Group events by cause and observation window before branching, otherwise unrelated failures trigger the second path."
+  },
+  {
+    "id": "format:procedural-audio-generation",
+    "occurrences": [
+      "elements_index/elements/19942",
+      "formats/formats/173"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/173",
+      "description": "Audio (like gunshots) is generated programmatically using code, rather than loading sound files.",
+      "source_url": "https://www.youtube.com/watch?v=5y8u0QkJPWs"
+    },
+    "finding": "Generating sound at playback saves a sample dependency while making timing and synthesis parameters part of reproducibility. The record supplies no rendered audio for comparison."
+  },
+  {
+    "id": "format:procedural-graphics-generation",
+    "occurrences": [
+      "elements_index/elements/19941",
+      "formats/formats/172"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/172",
+      "description": "Graphics (like the gun and environment) are drawn programmatically using code, rather than loading image files.",
+      "source_url": "https://www.youtube.com/watch?v=5y8u0QkJPWs"
+    },
+    "finding": "The generated scene depends on drawing order and geometry. Save a reference render and resolution when comparing revisions of procedurally drawn assets."
+  },
+  {
+    "id": "format:process-diagram",
+    "occurrences": [
+      "elements_index/elements/20064",
+      "formats/formats/295"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/295",
+      "description": "A sequential flow diagram using icons and arrows to illustrate a process.",
+      "source_url": "https://www.youtube.com/watch?v=8HdS9RtelA8"
+    },
+    "finding": "Icons identify stages and arrows order them. A straight arrow cannot communicate what happens if its upstream step fails or yields no output."
+  },
+  {
+    "id": "format:process-feedback-copy-paste-events-table",
+    "occurrences": [
+      "elements_index/elements/20209",
+      "formats/formats/440"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/440",
+      "description": "A data table listing detected copy-paste events, including time, number of characters, and likely source (e.g., 'Likely from outside').",
+      "source_url": "https://www.youtube.com/watch?v=BxyqckR9GME"
+    },
+    "finding": "Paste length and time are observed events. The likely-source label is inferred and gives no reliable author identity or independent evidence of AI use."
+  },
+  {
+    "id": "format:process-feedback-typing-speed-timeline",
+    "occurrences": [
+      "elements_index/elements/20208",
+      "formats/formats/439"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/439",
+      "description": "A line graph showing characters added/removed over time, with peaks indicating periods of high activity (typing speed).",
+      "source_url": "https://www.youtube.com/watch?v=BxyqckR9GME"
+    },
+    "finding": "A burst of inserted characters may be a paste or a replacement. Splitting insertions, deletions and elapsed time avoids calling net character change a typing-speed measurement."
+  },
+  {
+    "id": "format:product-announcements-page",
+    "occurrences": [
+      "elements_index/elements/20301",
+      "formats/formats/532"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/532",
+      "description": "A webpage section dedicated to listing recent updates, new features, or partnerships for a product or service, typically in a chronological list format.",
+      "source_url": "https://www.youtube.com/watch?v=F981rivTugM"
+    },
+    "finding": "A chronological announcement can precede availability. Store announcement date, effective date and release scope separately when indexing new capabilities."
+  },
+  {
+    "id": "format:product-comparison-section",
+    "occurrences": [
+      "elements_index/elements/20344",
+      "formats/formats/575"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/575",
+      "description": "A layout designed to visually compare two distinct options or product features, typically using two contrasting information blocks or cards with a clear separator.",
+      "source_url": "https://www.youtube.com/watch?v=H78SQOrbYcc"
+    },
+    "finding": "Match the same buyer question across both cards. Unequal baselines can make the side with more descriptive copy appear more capable."
+  },
+  {
+    "id": "format:product-comparison-table-layout",
+    "occurrences": [
+      "elements_index/elements/19856",
+      "formats/formats/87"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/87",
+      "description": "A tabular layout used to compare multiple products or services across several key attributes like 'What It Is', 'Access', and 'Best For'.",
+      "source_url": "https://www.youtube.com/watch?v=2baUODLv_pY"
+    },
+    "finding": "Keep descriptive attributes such as access separate from editorial judgments such as best use. Unknown access conditions deserve an explicit empty state."
+  },
+  {
+    "id": "format:product-deconstruction-animation",
+    "occurrences": [
+      "elements_index/elements/19912",
+      "formats/formats/143"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/143",
+      "description": "An animation showing a product transitioning from its assembled state to a deconstructed or X-ray view, revealing internal components.",
+      "source_url": "https://www.youtube.com/watch?v=4tGD1JWPqvA",
+      "cross_check": "data/processed/4tGD1JWPqvA.json#transcript"
+    },
+    "finding": "The source transcript describes two generated keyframes, interpolation in Kling and conversion of the exported clip into WebP frames. The apparent X-ray is an illustrative transition and supplies no evidence about internal construction."
+  },
+  {
+    "id": "format:product-display-layout",
+    "occurrences": [
+      "elements_index/elements/20337",
+      "formats/formats/568"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/568",
+      "description": "A clean layout for showcasing multiple products with branding, often used for merchandise or e-commerce.",
+      "source_url": "https://www.youtube.com/watch?v=GjuZtcklK7E"
+    },
+    "finding": "Branding and thumbnails identify the display collection. Each purchasable variant still needs a stable product ID when the gallery is reordered."
+  },
+  {
+    "id": "format:product-listing-with-automated-selection",
+    "occurrences": [
+      "elements_index/elements/20526",
+      "formats/formats/757"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/757",
+      "description": "A UI pattern for displaying multiple product options in a grid, including a mechanism for automated selection based on criteria (e.g., 'BEST MATCH FOUND') and a visual confirmation of purchase (e.g., 'PAID' overlay).",
+      "source_url": "https://www.youtube.com/watch?v=NYVnyQHs1Xs"
+    },
+    "finding": "A match label summarizes a selection rule, while a paid overlay claims a transaction. Persist the matched criteria separately from a confirmed payment reference."
+  },
+  {
+    "id": "format:product-score-dashboard",
+    "occurrences": [
+      "elements_index/elements/20012",
+      "formats/formats/243"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/243",
+      "description": "A visual representation of a product's viability based on various criteria, using a progress bar and checklist.",
+      "source_url": "https://www.youtube.com/watch?v=7652Bt8LVgM"
+    },
+    "finding": "A progress bar can imply precision even if its inputs are subjective. Preserve the criterion ratings, weights and missing evidence behind any composite viability score."
+  },
+  {
+    "id": "format:progress-bar",
+    "occurrences": [
+      "elements_index/elements/20235",
+      "formats/formats/466"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/466",
+      "description": "A graphical control element used to visualize the progress of an operation or the current usage level of a resource, typically a horizontal bar that fills up proportionally.",
+      "source_url": "https://www.youtube.com/watch?v=Cd9wV4EWoPA"
+    },
+    "finding": "Resource occupancy can fall after cleanup, while progress through a fixed job usually increases. Label the numerator, denominator and unit to distinguish these meanings."
+  },
+  {
+    "id": "format:progress-checklist",
+    "occurrences": [
+      "elements_index/elements/19832",
+      "formats/formats/63"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/63",
+      "description": "A checklist component showing tasks with checkboxes and completion status.",
+      "source_url": "https://www.youtube.com/watch?v=1lF8eyP7a0k"
+    },
+    "finding": "A checked task shows completion of one item. Decide how optional or blocked tasks affect the total before reporting completion of the whole checklist."
+  },
+  {
+    "id": "format:progressive-overload-levels",
+    "occurrences": [
+      "elements_index/elements/20136",
+      "formats/formats/367"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/367",
+      "description": "A series of increasing difficulty levels for learning or challenging AI, from high school student to irate boss.",
+      "source_url": "https://www.youtube.com/watch?v=A8_nNYLTXEQ"
+    },
+    "finding": "The examples switch persona as difficulty rises. To measure improvement, hold the task and scoring rubric fixed or record which requirement became harder."
+  },
+  {
+    "id": "format:project-based-ai-context",
+    "occurrences": [
+      "elements_index/elements/20155",
+      "formats/formats/386"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/386",
+      "description": "A workflow pattern where an AI assistant is linked to a specific local folder on the user's computer, allowing the AI to access and utilize the contents of that folder as context for generating responses and performing tasks.",
+      "source_url": "https://www.youtube.com/watch?v=Ae_4KCrjyS0"
+    },
+    "finding": "The selected local folder defines eligible context. A file's presence does not establish that the assistant opened it or used it in a particular answer."
+  },
+  {
+    "id": "format:project-based-context-setting",
+    "occurrences": [
+      "elements_index/elements/19938",
+      "formats/formats/169"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/169",
+      "description": "A workflow within Claude where users create dedicated projects, define project-specific instructions in a special markdown file (\"Instructions - CLAUDE.md\"), and upload relevant files into a linked local folder. This provides persistent context for Claude's responses within that project.",
+      "source_url": "https://www.youtube.com/watch?v=5fJeskcr92c",
+      "cross_check": "data/processed/5fJeskcr92c.json#transcript"
+    },
+    "finding": "The transcript describes Cowork folder instructions and adding files to a computer folder. It does not demonstrate a live sync between an arbitrary cloud Project and a local folder."
+  },
+  {
+    "id": "format:project-card-grid",
+    "occurrences": [
+      "elements_index/elements/20243",
+      "formats/formats/474"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/474",
+      "description": "A responsive grid layout displaying individual project cards, each containing an image, title, and short description, suitable for portfolios or galleries.",
+      "source_url": "https://www.youtube.com/watch?v=D4V1hGTqk_0"
+    },
+    "finding": "Images can vary by breakpoint while project identity stays fixed. Preserve each project link and accessible title when cards move between columns."
+  },
+  {
+    "id": "format:project-card-layout",
+    "occurrences": [
+      "elements_index/elements/19843",
+      "formats/formats/74"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/74",
+      "description": "A reusable UI pattern for displaying summaries of individual projects or items in a grid or list, typically showing a title, brief description, and a timestamp.",
+      "source_url": "https://www.youtube.com/watch?v=2CNGCVaq9HM",
+      "cross_check": "data/processed/2CNGCVaq9HM.json#transcript"
+    },
+    "finding": "Clarify whether the timestamp means creation, modification or last opening before sorting cards by recency. The associated video discusses organizing a knowledge base."
+  },
+  {
+    "id": "format:project-folder-list",
+    "occurrences": [
+      "elements_index/elements/19900",
+      "formats/formats/131"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/131",
+      "description": "A hierarchical list displaying projects or folders, with options to create new ones.",
+      "source_url": "https://www.youtube.com/watch?v=438kcYlQHLw"
+    },
+    "finding": "Two folders can have the same visible name under different parents. Use the full path or folder ID when creating a child and retain its parent relation."
+  },
+  {
+    "id": "format:project-selection-tabs-and-dropdown",
+    "occurrences": [
+      "elements_index/elements/20265",
+      "formats/formats/496"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/496",
+      "description": "A UI element allowing users to switch between different project contexts (e.g., 'Local', 'Arcads') using tabs, and a dropdown to select from a list of recent projects.",
+      "source_url": "https://www.youtube.com/watch?v=DaZ2alOqMRo"
+    },
+    "finding": "A tab specifies context while the dropdown selects a project. Scope recent choices by context so choosing a local project cannot silently target a different workspace."
+  },
+  {
+    "id": "format:project-setup-flow",
+    "occurrences": [
+      "elements_index/elements/20175",
+      "formats/formats/406"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/406",
+      "description": "A multi-step process for setting up a new project, involving naming, folder selection, and defining instructions.",
+      "source_url": "https://www.youtube.com/watch?v=B5677-i7dnA"
+    },
+    "finding": "Naming, folder choice and instructions are distinct setup steps. Bind the saved instructions to the selected folder and make an interrupted setup resumable."
+  },
+  {
+    "id": "format:promotional-banner",
+    "occurrences": [
+      "elements_index/elements/20448",
+      "formats/formats/679"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/679",
+      "description": "Horizontal graphic for announcing sales, events, or new offerings.",
+      "source_url": "https://www.youtube.com/watch?v=Km7DQXSbF5s"
+    },
+    "finding": "An expiring offer can outlive the banner asset. Store offer dates alongside the destination so a cached graphic cannot be mistaken for an active sale."
+  },
+  {
+    "id": "format:promotional-flyer",
+    "occurrences": [
+      "elements_index/elements/20341",
+      "formats/formats/572"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/572",
+      "description": "A single-page advertisement or informational sheet designed to promote a product, service, event, or property.",
+      "source_url": "https://www.youtube.com/watch?v=GoBW3BsVG5U"
+    },
+    "finding": "A single-page flyer needs enough contact or event information to work as a standalone printout, since a printed call to action cannot rely on a clickable link."
+  },
+  {
+    "id": "format:promotional-pop-up-ad",
+    "occurrences": [
+      "elements_index/elements/20534",
+      "formats/formats/765"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/765",
+      "description": "A modal or pop-up window used for advertising, featuring a clear call to action, a list of benefits, and a discount offer. It has a distinct background color and a prominent button.",
+      "source_url": "https://www.youtube.com/watch?v=NanwTAlGh28"
+    },
+    "finding": "The discount amount needs eligibility and timing beside the call to action. Capture redemption separately from merely opening or dismissing the modal."
+  },
+  {
+    "id": "format:promotional-poster",
+    "occurrences": [
+      "elements_index/elements/20035",
+      "formats/formats/266"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/266",
+      "description": "A visually engaging poster design for promotional purposes, often featuring a product and a strong call to action.",
+      "source_url": "https://www.youtube.com/watch?v=7GhrB929_q0"
+    },
+    "finding": "Prioritize one action and test its legibility at the intended viewing distance. A full-resolution product image alone cannot verify poster readability."
+  },
+  {
+    "id": "format:prompt-based-system-diagram",
+    "occurrences": [
+      "elements_index/elements/20294",
+      "formats/formats/525"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/525",
+      "description": "A system starting with '1 Prompt' (e.g., 'Help me analyze customer feedback and summarize the key themes.'), with an optional 'Web Search' component.",
+      "source_url": "https://www.youtube.com/watch?v=EtiuabPH28o"
+    },
+    "finding": "The example prompt requests theme extraction. Optional web search brings in a second evidence source, so identify whether each theme is grounded in customer feedback or external material.",
+    "prompt_text": "Help me analyze customer feedback and summarize the key themes.",
+    "provenance": "Example in frozen catalog description"
+  },
+  {
+    "id": "format:prompt-contract",
+    "occurrences": [
+      "elements_index/elements/19910",
+      "formats/formats/141"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/141",
+      "description": "A structured prompt for AI agents consisting of four sections: Goal, Constraints, Format, and Failure. This guides the agent to deliver specific outcomes and handle unexpected situations.",
+      "source_url": "https://www.youtube.com/watch?v=4TvH-OZhwxI"
+    },
+    "finding": "The four named fields describe an authoring template. Failure conditions are especially important because they let an agent return missing inputs instead of fabricating an output to fit the required format.",
+    "prompt_text": null,
+    "template_fields": [
+      "Goal",
+      "Constraints",
+      "Format",
+      "Failure"
+    ]
+  },
+  {
+    "id": "format:prompt-injection-ui-pattern",
+    "occurrences": [
+      "elements_index/elements/20187",
+      "formats/formats/418"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/418",
+      "description": "A web page UI that includes hidden text designed to be interpreted as commands by an AI agent, leading to a \"hijacked\" state.",
+      "source_url": "https://www.youtube.com/watch?v=BUQb7kpmy7w"
+    },
+    "finding": "Treat retrieved page text as untrusted data. The label in the visual records a claimed change in agent state. Verifying an effect requires independent action logs."
+  },
+  {
+    "id": "format:property-details-section",
+    "occurrences": [
+      "elements_index/elements/19894",
+      "formats/formats/125"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/125",
+      "description": "A structured display of property information including images, price, number of bedrooms, property type, and key features, designed for easy readability.",
+      "source_url": "https://www.youtube.com/watch?v=3yTmnB_KnLM",
+      "cross_check": "data/processed/3yTmnB_KnLM.json#transcript"
+    },
+    "finding": "The associated transcript describes matching listings to criteria before drafting an email. Track the listing ID and the matched attributes so an email can be checked against its input."
+  },
+  {
+    "id": "format:property-flyer-layout",
+    "occurrences": [
+      "elements_index/elements/20073",
+      "formats/formats/304"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/304",
+      "description": "A comprehensive marketing document layout that combines multiple property images, detailed textual information (highlights, location, terms), and a scannable QR code for further engagement.",
+      "source_url": "https://www.youtube.com/watch?v=8Tt7F8Cm0Ag"
+    },
+    "finding": "The QR destination may change independently of the printed terms. Record the link target and flyer version, and keep essential terms readable on paper."
+  },
+  {
+    "id": "format:puffery-problem",
+    "occurrences": [
+      "elements_index/elements/20020",
+      "formats/formats/251"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/251",
+      "description": "AI writing often over-emphasizes the importance of the subject matter by adding statements about how arbitrary aspects of the topic represent or contribute to a broader topic. Uses words like 'vital', 'crucial', 'pivotal', 'significant', 'enduring', 'lasting', 'focal point', 'indelible mark'.",
+      "source_url": "https://www.youtube.com/watch?v=7Bqx8909pCc"
+    },
+    "finding": "Modifiers such as pivotal or lasting make a claim about impact. Retain them only where the passage identifies an outcome and supports its scale or duration."
+  },
+  {
+    "id": "format:python-code-snippet-presentation",
+    "occurrences": [
+      "elements_index/elements/20478",
+      "formats/formats/709"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/709",
+      "description": "A block of Python code demonstrating conditional logic and function calls for implementing circuit breakers, presented with clear indentation and comments.",
+      "source_url": "https://www.youtube.com/watch?v=ME3fxfzzjpw"
+    },
+    "finding": "An indented conditional illustrates control flow. The snippet presentation alone cannot establish that rollback succeeded or that notifications were delivered."
+  },
+  {
+    "id": "format:quotes",
+    "occurrences": [
+      "elements_index/elements/20397",
+      "formats/formats/628"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/628",
+      "description": "Text-based content featuring quotes.",
+      "source_url": "https://www.youtube.com/watch?v=JaEpj9OB3Ek"
+    },
+    "finding": "The catalog identifies a quote format but supplies no attributable quotation in the description. A usable entry needs speaker, wording and source before reuse."
+  },
+  {
+    "id": "format:rainbow-bordered-event-cards-with-countdown",
+    "occurrences": [
+      "elements_index/elements/20520",
+      "formats/formats/751"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "locator": "formats/formats/751",
+      "description": "Rounded rectangular cards used to display individual events. Each card features a distinct, vibrant colored border, an icon (e.g., bell for alarm, clock for time), the event time, a brief description, and a live-ticking countdown timer indicating time until the event.",
+      "source_url": "https://www.youtube.com/watch?v=3yenqS1yANw",
+      "cross_check": "data/processed/3yenqS1yANw.json#transcript"
+    },
+    "finding": "The short transcript describes a countdown and claims phone delivery. Time remaining can be computed locally even if no notification has been scheduled or delivered."
+  }
+]

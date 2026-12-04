@@ -305,3 +305,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 070
 
 3249 of 42280 frozen IDs reconciled; 39031 open. Reviewed 46 extracted format descriptions across 92 catalog locations. Distinguished a reusable prompt outline from a quoted pitch-deck rebuild example. Checked React Flow terminology and W3C PDF reading-order guidance. No new video or software installation credit. Subsequent intake and outstanding delta checks are in subsequent/070-changes.json.
+
+### Checkpoint after batch 071
+
+3304 of 42280 frozen IDs reconciled; 38976 open. Reviewed 48 historical formats and seven identities from the same Obsidian skills upstream. The historical MCP connector setup conflicts with the publisher’s plugin instructions. Four individual skill documents checked at a pinned revision. Five format records cross-checked against transcript text without new video credit. Static document indicator checks only; no package antivirus verdict or OS execution. Concurrent catalog updates are checkpointed in subsequent/071-changes.json. Earlier subsequent-queue identity checks remain open.

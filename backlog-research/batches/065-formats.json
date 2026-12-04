@@ -1,0 +1,742 @@
+[
+  {
+    "id": "format:dashboard-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19934",
+      "formats/formats/165"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/165",
+      "description": "A multi-panel interface for managing agents, projects, and chats, typically with a left-hand navigation, central content area, and sometimes a right-hand sidebar.",
+      "rebuild_hint": "Implement a fixed left sidebar for navigation. The main content area can be dynamic, displaying lists, cards, or chat interfaces. A right sidebar can be used for context-specific tools or details. Use a consistent dark mode theme.",
+      "discovery_url": "https://www.youtube.com/watch?v=5MmToIaVvFc"
+    },
+    "finding": "The three panels depend on the same selected project. Clear or update the sidebar details when the active chat changes to avoid displaying another project's state.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-metric-card",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20109",
+      "formats/formats/340"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/340",
+      "description": "Rectangular cards displaying a key performance indicator with a large numerical value and a brief descriptive label. Used for quick overview of metrics.",
+      "rebuild_hint": "Create a reusable card component with a dark background, prominent bold numbers, and smaller, descriptive text below. Can include a small icon or color accent.",
+      "discovery_url": "https://www.youtube.com/watch?v=9_GikfAYMGs"
+    },
+    "finding": "A headline number needs a unit, reporting period and denominator where applicable. A card with no observations should not silently display zero.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-with-cards",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20417",
+      "formats/formats/648"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/648",
+      "description": "A dashboard displaying multiple routine items as cards, each with a title, category, and status/schedule.",
+      "rebuild_hint": "Implement a grid or flexbox layout for cards. Each card should contain a title, descriptive text, and relevant metadata. Include tabs for filtering or categorization.",
+      "discovery_url": "https://www.youtube.com/watch?v=JqqwVgpJSpM"
+    },
+    "finding": "A routine has both a schedule and a last execution result. Display them separately so a future scheduled time cannot imply that the last run succeeded.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-with-data-visualization-and-interaction",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20473",
+      "formats/formats/704"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/704",
+      "description": "A dashboard layout integrating a primary data visualization (e.g., line graph) with interactive components like chat bubbles or input fields.",
+      "rebuild_hint": "Combine a charting library (e.g., Chart.js, Recharts) for data visualization with custom or pre-built chat components. Ensure clear sectioning and responsive design.",
+      "discovery_url": "https://www.youtube.com/watch?v=M6FzIqoQYFA"
+    },
+    "finding": "Bind each question about a chart to its filter, time window and series. Otherwise a response can remain visible after the underlying data has changed.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-with-metric-cards-and-activity-log",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20081",
+      "formats/formats/312"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/312",
+      "description": "A dashboard layout presenting key performance indicators in graphical cards, complemented by a chronological log of agent activities.",
+      "rebuild_hint": "Develop a dashboard with a main title. Include two or more 'metric cards' at the top, each showing a specific KPI (e.g., 'Proposal Builder' output, 'Lead Hunter' leads) with a value, percentage change, and a small line graph. Below the cards, implement an 'Agent Activity Log' table that lists agents, their current status, last run time, and the output or result of their activity.",
+      "discovery_url": "https://www.youtube.com/watch?v=8s5YqzkT47I"
+    },
+    "finding": "A chronological log can explain a change in a metric only when events and metric windows align. Link each event to its run for inspection.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-with-metrics-and-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20287",
+      "formats/formats/518"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/518",
+      "description": "A common dashboard layout featuring key performance indicator (KPI) cards at the top, followed by a detailed data table, and potentially additional sections for logs or specific actions.",
+      "rebuild_hint": "Create a grid layout for metric cards at the top, using distinct colors for different values. Below, implement a responsive table component with sortable columns and interactive elements (e.g., progress bars, action buttons). Use a consistent dark theme with accent colors for interactive elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=EfAcrjmg4ug"
+    },
+    "finding": "Derive the top-line totals and detail table from the same filtered population. Specify whether pagination affects the displayed total.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-with-sidebar-navigation",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20203",
+      "formats/formats/434"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/434",
+      "description": "A common application layout featuring a persistent left-hand sidebar for primary navigation (e.g., 'Chats', 'Projects') and a larger main content area for displaying application features and user interactions.",
+      "rebuild_hint": "Use a two-column layout with a fixed-width left sidebar and a fluid main content area. The sidebar contains navigation links and possibly user profile information. The main content area adapts to display different views.",
+      "discovery_url": "https://www.youtube.com/watch?v=BhefPbSGPLU"
+    },
+    "finding": "Chats and projects are navigation destinations. Preserve the selected destination when the sidebar collapses so the main panel stays identifiable on mobile.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dashboard-with-summary-cards-and-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20080",
+      "formats/formats/311"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/311",
+      "description": "A dashboard layout featuring prominent summary cards at the top for key metrics, followed by a detailed table for specific data entries.",
+      "rebuild_hint": "Design a dashboard with a main title and subtitle. Implement two or more 'summary cards' at the top, each displaying a key metric (e.g., 'NEW THIS WEEK', 'AWAITING FOLLOW-UP') with a value and a comparison to previous periods. Below the cards, create a sortable and filterable table to list detailed items (e.g., 'Leads Pipeline') with columns for name, status (using colored tags), and value.",
+      "discovery_url": "https://www.youtube.com/watch?v=8s5YqzkT47I"
+    },
+    "finding": "A summary card should open the rows used to compute it. Distinguish a sum over the full selection from a subtotal of visible rows.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-broker-listing-card",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20505",
+      "formats/formats/736"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/736",
+      "description": "A card displaying a data broker's name, the type of information they hold (e.g., address, phone), and an 'OPT-OUT' button.",
+      "rebuild_hint": "Use a flexbox or grid layout for the list items. Each item should have a site name, a small text description of data, and a styled button. Use a red/white color palette.",
+      "discovery_url": "https://www.youtube.com/watch?v=N6L6xIn9W4A"
+    },
+    "finding": "An opt-out button starts a request. Track submission, broker confirmation and any subsequent reappearance separately. Record categories of personal data without copying actual addresses.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-comparison-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20375",
+      "formats/formats/606"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/606",
+      "description": "A tabular format for comparing multiple entities (AI models) across various metrics (benchmarks).",
+      "rebuild_hint": "Use an HTML table with clear headers, consistent cell padding, and optional highlighting for specific data points.",
+      "discovery_url": "https://www.youtube.com/watch?v=IXGUsxlLwJY"
+    },
+    "finding": "Benchmarks with different versions, conditions or scoring scales cannot support a single rank from raw values. Preserve those conditions beside the model names.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-dashboard-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19991",
+      "formats/formats/222"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/222",
+      "description": "Multiple charts and data widgets arranged in a grid, showing real-time data for technical analysis.",
+      "rebuild_hint": "Utilize a responsive grid system for widget placement, consistent color palette for data visualization, and clear, concise labels for readability.",
+      "discovery_url": "https://www.youtube.com/watch?v=6ido1h0n8b8"
+    },
+    "finding": "Show a last-observed timestamp on each technical widget. A grid can otherwise mix delayed and fresh series while appearing uniformly live.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-infographic",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20276",
+      "formats/formats/507"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/507",
+      "description": "A layout featuring a main title and multiple sub-boxes presenting key statistics, often with a glassy or gradient aesthetic.",
+      "rebuild_hint": "Use a dark background, a central container with a main title, and a grid of smaller, styled containers for individual data points. Apply glassy/gradient effects to containers and use clear, contrasting typography.",
+      "discovery_url": "https://www.youtube.com/watch?v=DyvjclXlcOc"
+    },
+    "finding": "Attach each statistic to its source, denominator and period. Grouping numbers visually does not establish that their populations overlap.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-spreadsheet-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19877",
+      "formats/formats/108"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/108",
+      "description": "A grid-based layout for displaying structured data with columns and rows, similar to a spreadsheet application.",
+      "rebuild_hint": "Use an HTML table or a data grid component. Ensure proper headers for columns and clear separation of rows. Implement sorting and filtering if needed.",
+      "discovery_url": "https://www.youtube.com/watch?v=3Z5opS1E0bg"
+    },
+    "finding": "Row identity should survive sorting and filtering. Copying a selected cell should retain its underlying value even if the grid shows a formatted abbreviation.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19869",
+      "formats/formats/100"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/100",
+      "description": "A structured grid for presenting numerical data with clear headers and rows, used for displaying usage limits.",
+      "rebuild_hint": "Use HTML <table> or a UI component library's table component for structured data presentation.",
+      "discovery_url": "https://www.youtube.com/watch?v=3C5Ej-2R8uE"
+    },
+    "finding": "Usage limits require both a unit and reset rule. Separate per-request limits from account-wide allowances to make comparison meaningful.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:data-visualization-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20399",
+      "formats/formats/630"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/630",
+      "description": "A dashboard layout designed to display various types of data visualizations such as bar charts, pie charts, and line graphs, often with a clean, modern aesthetic for analytics.",
+      "rebuild_hint": "Use a responsive grid system. Integrate charting libraries (e.g., Chart.js, D3.js) for different graph types. Maintain a consistent color palette and clear labels for data points.",
+      "discovery_url": "https://www.youtube.com/watch?v=JaIjW20MbZY"
+    },
+    "finding": "Choose a representation by question: share of a whole, change over time or comparison across groups. Reusing a color across panels should preserve its meaning.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:database-integration-for-ai-websites",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20483",
+      "formats/formats/714"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/714",
+      "description": "Connecting a free database (Supabase) to an AI-generated Next.js website to store user input.",
+      "rebuild_hint": "1. Create Supabase account and project. 2. Connect Claude AI to Supabase via connectors. 3. Prompt Claude AI to implement Supabase into the Next.js application, including installing necessary libraries and setting environment variables. 4. Push changes to GitHub and deploy via Hostinger.",
+      "discovery_url": "https://www.youtube.com/watch?v=MQk8xyZEKYg"
+    },
+    "finding": "The key claim is persistence of submitted user input. Test a write and a fresh authorized read. The Next.js integration requires deciding which code runs in the browser and which on the server.",
+    "publisher_reference": "https://supabase.com/docs/guides/auth/server-side/nextjs",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:database-table-editor-ui",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20304",
+      "formats/formats/535"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/535",
+      "description": "An interface for viewing, managing, and querying data within a database, typically showing tables, columns, and rows with options for filtering and sorting.",
+      "rebuild_hint": "Use a database management tool like Supabase's Table Editor, or build a custom admin panel with database integration for specific data models.",
+      "discovery_url": "https://www.youtube.com/watch?v=F9EU2L6jXXU"
+    },
+    "finding": "Separate a filtered view from the underlying table. Preserve a row's key when editing after sorting and show how many rows an operation affects.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:decision-flowchart-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20434",
+      "formats/formats/665"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/665",
+      "description": "A simple, two-path decision tree layout with distinct outcomes, visually differentiated by color and text to guide users through choices.",
+      "rebuild_hint": "Use distinct nodes (boxes) for choices and outcomes, connected by directional arrows. Employ color-coding to highlight recommended paths or states. Ensure clear, concise text within each node.",
+      "discovery_url": "https://www.youtube.com/watch?v=KC-B7VBYmG0"
+    },
+    "finding": "Give the branch a question and label both outgoing conditions. Include the outcome in text so users can follow either path without color.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:deduplication-diagram",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20229",
+      "formats/formats/460"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/460",
+      "description": "A visual representation showing original data with duplicates (a 4x4 grid of colored blocks with repeated letters) transforming into deduplicated data (a single row of unique colored blocks).",
+      "rebuild_hint": "Create a diagram with two sections: 'Original Data' showing a grid with repeated elements, and 'Deduplicated Data' showing a linear sequence of unique elements, connected by an arrow labeled 'Deduplication'.",
+      "discovery_url": "https://www.youtube.com/watch?v=CSbjdu7W2LI"
+    },
+    "finding": "The letter grid illustrates exact equality. A usable deduplication rule also needs a key and a way to recover all original occurrences for each retained value.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:definition-text-overlay",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20511",
+      "formats/formats/742"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/742",
+      "description": "A dark grey rectangular box with a bold white title (e.g., \"DEFINITION\", \"THE REAL TEST\") followed by a descriptive text in white. Used to highlight key concepts or statistics.",
+      "rebuild_hint": "Create a dark grey rectangular container, apply bold white text for the title, and regular white text for the body. Position as an overlay.",
+      "discovery_url": "https://www.youtube.com/watch?v=NDeyhGnNECc"
+    },
+    "finding": "Keep the title and definition readable when the background changes. If the overlay quotes a statistic, display a source and date with the number.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:department-dashboard-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19993",
+      "formats/formats/224"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/224",
+      "description": "A consistent dashboard layout featuring a left-hand navigation sidebar for different departments/agents, and a main content area composed of distinct information cards for metrics, skills, automations, and activity feeds.",
+      "rebuild_hint": "Use a flexbox or grid layout for the main structure. Implement reusable card components for displaying metrics, skill lists, and automation toggles. Use a dark color scheme with accent colors for highlights and interactive elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=6nuwKlxJKDM"
+    },
+    "finding": "Bind each card to the active department and show that department in the shared header. Switching departments should refresh activity and metrics together.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:design-md-document-structure",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19984",
+      "formats/formats/215"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/215",
+      "description": "A structured markdown document that outlines a brand's design language, including color tokens (primary, accent, ink, surface, muted, line, overlay with hex codes and usage), typography (roles, recommendations, notes for font families, sizes, weights), layout & structure (grid, global header, navigation), components (CTA buttons, cards, blocks, menus, forms), imagery & media guidelines, and technical notes.",
+      "rebuild_hint": "Provide a website URL to Claude and ask it to 'create a design.md' document. Claude will analyze the website and generate a comprehensive design specification in markdown format.",
+      "discovery_url": "https://www.youtube.com/watch?v=6YS1264GXcg"
+    },
+    "finding": "A generated design document can mix sampled values with inferred usage rules. Record which tokens came from actual styles and which are proposals.",
+    "prompt_fragment": "create a design.md",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:design-system",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20402",
+      "formats/formats/633"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/633",
+      "description": "A collection of reusable visual elements including color palettes (paper colors, dark surfaces, borders), typography (display and body fonts with sizes, weights, line height, tracking), radii (rounded corners for components), and shadows. It defines a consistent visual language for designs.",
+      "rebuild_hint": "Input existing website code, logos, fonts, and brand information into Claude Design to extract and define a design system.",
+      "discovery_url": "https://www.youtube.com/watch?v=JgSOJbVu8c4"
+    },
+    "finding": "Tokens specify visual values. Map them to component roles and interaction states so changing a surface or text color can be checked across the system.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:digital-product-landing-page",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20098",
+      "formats/formats/329"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/329",
+      "description": "A dedicated webpage designed to showcase and sell a digital product (e.g., ebook, course). Features product image, title, description, testimonials, and a clear call-to-action for purchase.",
+      "rebuild_hint": "Use a website builder or funnel software. Include compelling copy, clear product benefits, social proof (if available), and an easy purchase process.",
+      "discovery_url": "https://www.youtube.com/watch?v=9Q4yxEygG84"
+    },
+    "finding": "Keep the purchase action, product identity and delivered file or access terms together. Testimonials support a claim only if their origin and context are available.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:digital-product-marketplace",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20099",
+      "formats/formats/330"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/330",
+      "description": "A platform where various digital products (ebooks, courses, supplements, communities) are listed for sale, often with affiliate commissions.",
+      "rebuild_hint": "Utilize platforms like Whop.com or Allen.store to list and sell digital products. Focus on products that align with your avatar's niche.",
+      "discovery_url": "https://www.youtube.com/watch?v=9Q4yxEygG84"
+    },
+    "finding": "A marketplace listing can represent a download, a service or recurring access. Track fulfillment and affiliate payout separately from the advertised purchase price.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:direct-file-output",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19960",
+      "formats/formats/191"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/191",
+      "description": "The AI generating and saving ready-to-use files directly into a specified folder on the user's computer.",
+      "rebuild_hint": "After AI processing, use file system APIs to create and save generated documents (e.g., spreadsheets, PDFs) to a user-designated local folder.",
+      "discovery_url": "https://www.youtube.com/watch?v=6PZCZWvNVHc"
+    },
+    "finding": "Write to an explicit destination and verify the resulting file can be reopened in its intended format. A chat completion message alone cannot confirm a durable artifact.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:direct-file-system-interaction",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19958",
+      "formats/formats/189"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/189",
+      "description": "An AI application's ability to directly access and process files from the user's local computer file system without explicit uploads.",
+      "rebuild_hint": "Integrate with operating system file APIs or a desktop agent to allow the AI to read and write files directly to local directories.",
+      "discovery_url": "https://www.youtube.com/watch?v=6PZCZWvNVHc"
+    },
+    "finding": "Local file selection establishes the input path, not where processing happens. Record which files were read and whether content was sent to a remote service.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:discount-code-results-table",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19886",
+      "formats/formats/117"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/117",
+      "description": "A structured table displaying various discount codes, their benefits, and conditions, allowing for easy comparison.",
+      "rebuild_hint": "Create a responsive table with columns for 'Offer/code', 'Discount', 'Price', and 'Conditions/confidence'. Populate with dynamic data and include status indicators.",
+      "discovery_url": "https://www.youtube.com/watch?v=3n90SRwzWsk"
+    },
+    "finding": "Compare effective prices only after applying eligibility, minimum spend and expiration. Preserve the currency and date on which a code was tested.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dolly-zoom-effect",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20381",
+      "formats/formats/612"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/612",
+      "description": "A visual effect where the camera moves forward or backward while simultaneously zooming in or out, creating a disorienting effect where the background appears to change size relative to the foreground, while the foreground remains relatively constant.",
+      "rebuild_hint": "To recreate, obtain two distinct shots: a wide-angle shot of the subject up close and a further shot with a zoom lens. Alternatively, generate these two images using an AI image tool. Then, use an AI video generation tool (like Artlist's Kling 2.5 Turbo Pro) to create a transition between these two images. The prompt for the transition should specify a 'cinematic AI video transition starting from Image 1', beginning with a 'compressed 200mm telephoto perspective', 'full-body framing of the subject', 'flattened background with minimal parallax', and 'subject centered, stable, and sharp'. It should 'initiate a slow push-in that accelerates into a dramatic speed ramp', ensuring the 'camera physically dollies forward, not a digital zoom'.",
+      "discovery_url": "https://www.youtube.com/watch?v=IkiUOVFJPRQ"
+    },
+    "finding": "The invariant is the subject's apparent size while background perspective changes. Two static endpoints can illustrate the contrast without demonstrating a continuous dolly zoom.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:drag-framework",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20135",
+      "formats/formats/366"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/366",
+      "description": "A visual layout presenting four categories of work (Drafting, Research, Analysis, Grunt Work) with circular icons and corresponding letters.",
+      "rebuild_hint": "Use four circular icons in a row, each with a letter and a text label below. Apply glowing effects.",
+      "discovery_url": "https://www.youtube.com/watch?v=A8_nNYLTXEQ"
+    },
+    "finding": "Drafting, research, analysis and repetitive work classify types of effort. A task can span several categories, so split the deliverables before estimating time saved.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dynamic-graph-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20361",
+      "formats/formats/592"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/592",
+      "description": "A force-directed graph layout that visually represents relationships and activity between various entities (files, users) over time. Nodes are color-coded by type, and connections are animated to show dynamic interactions.",
+      "rebuild_hint": "Implement using a JavaScript library like D3.js or Cytoscape.js for force-directed graph rendering. Use SVG or Canvas for drawing nodes and edges. Apply CSS or SVG filters for glowing effects. Data updates should trigger smooth transitions and animations for node/edge changes.",
+      "discovery_url": "https://www.youtube.com/watch?v=HfP1ypLFtLc"
+    },
+    "finding": "Force-directed movement is a layout calculation. Separate time-stamped file or user activity from visual movement to avoid inventing an event.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dynamic-island-notification",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20516",
+      "formats/formats/747"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/747",
+      "description": "A compact, interactive notification area integrated into the iPhone's display notch, showing alerts and ongoing activities.",
+      "rebuild_hint": "Utilize a dynamic overlay component that adapts its content based on system events or app interactions, appearing from the top of the screen.",
+      "discovery_url": "https://www.youtube.com/watch?v=NQof8hG8FwE"
+    },
+    "finding": "Distinguish an ongoing activity from a one-time alert. A lookalike overlay alone does not establish access to the device's system notification surface.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dynamic-network-graph-layout",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20114",
+      "formats/formats/345"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/345",
+      "description": "A visualization layout displaying interconnected nodes and edges. Nodes are rendered as colored circles, with specific nodes represented by user icons. Edges can change visual properties (e.g., thickness, glow) to indicate activity or flow. The layout is dynamic, with elements moving and relationships evolving over time.",
+      "rebuild_hint": "Implement a force-directed graph layout using a library like D3.js or vis.js. Define different node types (e.g., component, user) with distinct visual representations (colored circles, person icons). Animate node positions and add visual effects (e.g., glowing lines) to highlight active connections or data flow. Use a dark background for high contrast with glowing elements.",
+      "discovery_url": "https://www.youtube.com/watch?v=9mbAgvQgRS8"
+    },
+    "finding": "Edge thickness and glow need named units or states. Use a stable node identifier so moving a node does not make it appear newly created.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dynamic-network-graph-visualization",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20126",
+      "formats/formats/357"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/357",
+      "description": "A visual representation of interconnected entities (nodes) and their relationships (edges). Nodes are color-coded and can represent different types of data (e.g., file types, individuals). Edges dynamically highlight to show interactions or activity flow. The layout is organic and adapts as new connections or activities occur, often used for visualizing complex systems like codebases or social networks.",
+      "rebuild_hint": "Implement using a graph visualization library (e.g., D3.js, Cytoscape.js, vis.js) with a force-directed layout algorithm. Define different node shapes/colors for distinct entity types (e.g., circles for files, icons for people). Implement animated edge highlighting on interaction or data updates. Use a dark background for contrast with glowing elements and clear text labels.",
+      "discovery_url": "https://www.youtube.com/watch?v=9yX83OpKiSo"
+    },
+    "finding": "Assign different encodings to relationship type and recent activity. A highlighted edge indicates an event only if it is backed by a timestamped record.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:dynamic-video-collage",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20216",
+      "formats/formats/447"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/447",
+      "description": "A visual component that displays multiple short video clips simultaneously or in a rapid sequence, often used for showcasing generated video content or ads.",
+      "rebuild_hint": "Implement a video player that can handle multiple video sources. Use a grid or layered layout for displaying clips. Consider using a video editing library or framework to manage playback and transitions for a seamless collage effect.",
+      "discovery_url": "https://www.youtube.com/watch?v=C5xdQNwtWhU"
+    },
+    "finding": "Simultaneous clips compete for attention and audio. Define which clip has focus and preserve each source and edit boundary in a sequential export.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:e-book",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19906",
+      "formats/formats/137"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/137",
+      "description": "A digital book sold as a one-time purchase.",
+      "rebuild_hint": "",
+      "discovery_url": "https://www.youtube.com/watch?v=4Qw4kyW8Ux8"
+    },
+    "finding": "The record establishes a one-time digital-book offer. File format, accessibility, license and continuing download access remain unspecified.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:e-commerce-checkout-flow",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19884",
+      "formats/formats/115"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/115",
+      "description": "A multi-step process for purchasing items online, including order summary, discount application, and payment selection.",
+      "rebuild_hint": "Implement a cart summary, discount code input, and payment gateway integration. Ensure real-time price updates upon discount application.",
+      "discovery_url": "https://www.youtube.com/watch?v=3n90SRwzWsk"
+    },
+    "finding": "Recalculate the order total after a discount and before confirming a payment. Keep payment confirmation tied to the same order identifier across retries.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:e-commerce-product-card",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20046",
+      "formats/formats/277"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/277",
+      "description": "A standard e-commerce product display featuring an image, title, price, description, and call-to-action buttons (Add to Cart, Buy Now).",
+      "rebuild_hint": "Use a dark background, centered product image, clear typography for title/price/description, and prominent action buttons. Ensure text is legible and product details are well-organized.",
+      "discovery_url": "https://www.youtube.com/watch?v=7YUTjb27Mto"
+    },
+    "finding": "Add to Cart and Buy Now act differently on the same selected variant. Display price and availability for that variant before either action.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:e-commerce-product-listing-form",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20088",
+      "formats/formats/319"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/319",
+      "description": "A structured form guiding users through the process of listing a product for sale, including details, images, condition, pricing, and shipping.",
+      "rebuild_hint": "Design a multi-step form with clear input fields, dropdowns, image upload components, and dynamic pricing/shipping calculators.",
+      "discovery_url": "https://www.youtube.com/watch?v=927eUt33gZs"
+    },
+    "finding": "Validate price, condition and shipping as structured data. Keep the entered values and image associations when returning from the final listing preview.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:e-commerce-product-shot-template",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/19989",
+      "formats/formats/220"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/220",
+      "description": "Clean product display with brand logo, product, and subtle background elements, suitable for e-commerce listings.",
+      "rebuild_hint": "Use high-quality product renders, minimalist background, and brand-consistent typography. Focus on product visibility and elegance.",
+      "discovery_url": "https://www.youtube.com/watch?v=6ido1h0n8b8"
+    },
+    "finding": "A clean render communicates appearance but can conceal scale or included accessories. Make product identity and variant explicit and separate decorations from items sold.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  },
+  {
+    "id": "format:earnings-review-report",
+    "kind": "extracted_format_analysis",
+    "occurrences": [
+      "elements_index/elements/20384",
+      "formats/formats/615"
+    ],
+    "evidence": {
+      "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+      "path": "data/formats.json",
+      "locator": "formats/formats/615",
+      "description": "A concise report summarizing key metrics and management commentary from an earnings call, highlighting performance against expectations and potential impacts on investment thesis.",
+      "rebuild_hint": "Design a report with a prominent summary section, followed by key financial metrics presented in a visually appealing way (e.g., large numbers with percentage changes). Include a variance table and sections for management commentary analysis.",
+      "discovery_url": "https://www.youtube.com/watch?v=J-pOBKeR6wY"
+    },
+    "finding": "Separate reported results, earlier expectations and attributed management commentary. Any suggested impact on a thesis is interpretation and needs its own assumptions.",
+    "review_scope": "Catalog text only. No linked video credit, installation, malware clearance, OS test or user-data transfer."
+  }
+]

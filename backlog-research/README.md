@@ -281,3 +281,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 064
 
 2965 of 42280 frozen IDs reconciled; 39315 open. Reviewed 45 historical format records and one previously uncredited Dan Martell transcript. All four book segments were readable; the final promotional sentence is clipped. The review distinguishes measurable bottlenecks, time audits and preparation routines from anecdotal income claims. Verified the platform and data notes for ChatGPT custom instructions against publisher documentation. No executable scan or OS test. Later social candidates and intervening catalog changes are recorded in subsequent/064-changes.json.
+
+### Checkpoint after batch 065
+
+3010 of 42280 frozen IDs reconciled; 39270 open. Analyzed 41 historical formats, one AI Master transcript and three Playwright MCP aliases referring to one publisher implementation. Identified Chrome DevTools commentary attached to the wrong tool. Verified three publisher blobs and documented package hooks, build-time download, platforms and browser profile data. No artifact execution or antivirus clearance. The spoken four-part landing-page brief is stored separately. Starting main matched the preceding research commit; no intervening intake.

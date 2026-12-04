@@ -249,3 +249,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 056
 
 2633 of 42280 frozen IDs reconciled; 39647 open. Analyzed 48 agent-workflow tips and 10 related records from four other groups, linking each overlap to its corresponding agent tip. These are distinct historical records, not 58 independent techniques. Evidence and interpretation are separate. No OS or executable artifact is specified for these text records; malware scanning does not apply to an installation here. Data reviewed consists of frozen catalog text and the cited publisher guide. No video, software package, prompt original or benchmark result credited. Starting main matched batch 055; no intervening intake.
+
+### Checkpoint after batch 057
+
+2675 of 42280 frozen IDs reconciled; 39605 open. Reviewed 39 ChatGPT and three NotebookLM extracted tips. Linked shorthand variants and prior related records; literal prompt fragments are separate fields. The publisher documents transcript-only ingestion of captioned public videos. Whole-playlist ingestion is unsubstantiated in the cited guide. Four ChatGPT data-control claims are qualified against publisher documentation. Source materials were text only; no installer, malware scan, user-data upload, account change, video analysis or platform test was involved. Starting main matched batch 056; no intervening intake.

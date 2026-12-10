@@ -1,0 +1,572 @@
+[
+  {
+    "id": "format:ai-shot-generation",
+    "occurrences": [
+      "formats/formats/553"
+    ],
+    "name": "AI Shot Generation",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=G12IJY2p7QY",
+      "description": "Generates new video angles, images, or transitions based on text prompts, directly integrating them into the video editing timeline.",
+      "rebuild_hint": "Integrate a text-to-video/image AI model directly into a video editing application, allowing users to generate and insert new media assets based on prompts without leaving the editor."
+    },
+    "analyst_finding": "Generated shots are new assets, not edits. Retain prompt, model, seed, timeline position and output lineage, and review continuity before insertion.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-skill-illustration-style",
+    "occurrences": [
+      "formats/formats/556"
+    ],
+    "name": "AI Skill Illustration Style",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=G6tI-bxwwVw",
+      "description": "A consistent illustrative style featuring a robot at a desk, interacting with digital elements and data flows, presented on a sepia-toned background with interconnected lines and conceptual icons to represent complex processes.",
+      "rebuild_hint": "Use a sepia color palette, detailed line art for robots and objects, and a network of glowing lines to show data connections. Incorporate conceptual icons for ideas, data, targets, etc."
+    },
+    "analyst_finding": "This is a visual recipe, not a functional skill. Represent palette, line, icon and composition rules as explicit tokens, and keep labels understandable without the illustration.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-system-architecture-flowchart",
+    "occurrences": [
+      "formats/formats/523"
+    ],
+    "name": "AI System Architecture Flowchart",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=EstucUPz6W4",
+      "description": "A hierarchical diagram illustrating the components and operational flow of an AI system, showing the conductor (Claude Code), memory (Obsidian), and various skill categories (Productivity, Research, Content) with their respective tools/sub-skills.",
+      "rebuild_hint": "Create a top-down flowchart using a diagramming tool. Start with a 'You/Client' node, connect to a central 'Conductor' node (e.g., Claude Code), then branch out to main functional areas like 'Memory', 'Productivity', 'Research', and 'Content'. Within each area, list specific tools or skills. Use distinct colors for different categories of nodes to enhance readability."
+    },
+    "analyst_finding": "The diagram can mix runtime components, data stores and claimed capabilities. Label edge direction, permissions and execution boundaries; a listing alone does not prove integration.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-tool-card-grid",
+    "occurrences": [
+      "formats/formats/539"
+    ],
+    "name": "AI Tool Card Grid",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=FSN4qdAenrg",
+      "description": "A responsive grid layout displaying individual AI tool cards. Each card features a prominent image at the top, followed by the tool's name and a brief description.",
+      "rebuild_hint": "Utilize a CSS Grid or Flexbox layout for the main container to arrange the tool cards. Each card should be a distinct component with an image element at the top, followed by text elements for the tool's name and description. Ensure responsiveness for various screen sizes."
+    },
+    "analyst_finding": "Each card needs a stable tool ID, publisher provenance and source-readiness state, plus a deterministic keyboard order. Popularity is not a trust signal.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-video-generation-workflow",
+    "occurrences": [
+      "formats/formats/412"
+    ],
+    "name": "AI Video Generation Workflow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=BKNhFxQqFVg",
+      "description": "A multi-step process for generating video content using AI, involving script input, model selection, and video generation.",
+      "rebuild_hint": "Design a form-like interface where users can input text, select parameters (like video duration, aspect ratio, AI model), and trigger a generation process. Provide visual feedback during generation."
+    },
+    "analyst_finding": "Use a versioned request containing script, model and parameters, with cost, progress, cancellation, retry and output review states. A completed generation job does not establish visual correctness.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:browser-agent-attack-test-dashboard",
+    "occurrences": [
+      "formats/formats/420"
+    ],
+    "name": "Browser Agent Attack Test Dashboard",
+    "kind": "dashboard",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=BUQb7kpmy7w",
+      "description": "A dashboard displaying attack scenarios and success rates using large numbers, percentage circles, and bar charts with a toggle for defense layers.",
+      "rebuild_hint": "Design a dashboard with clear, large numerical indicators, use a toggle switch for feature control, and visualize data with simple bar charts or pie charts on a vibrant background."
+    },
+    "analyst_finding": "An attack rate is meaningful only with scenario, defense, denominator and test revision. Each toggle should trigger a newly measured run and retain both successful and failed attempts.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:browser-storage-comparison-table",
+    "occurrences": [
+      "formats/formats/385"
+    ],
+    "name": "Browser Storage Comparison Table",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=Aby7vNM3Sf0",
+      "description": "A grid-based table comparing different browser storage mechanisms (localStorage, cookie (http only), sessionStorage) across various attributes: Lifetime, Size, Who can read, Right job, How often.",
+      "rebuild_hint": "Create a grid layout with rows for each storage type and columns for attributes. Use distinct colors or highlights to emphasize key differences, such as 'Who can read' for security implications."
+    },
+    "analyst_finding": "Storage behavior varies by browser and version. Model lifetime, size and readability as sourced attributes, and do not infer properties such as HttpOnly from color.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:buy-now-pay-later-payment-flow",
+    "occurrences": [
+      "formats/formats/537"
+    ],
+    "name": "Buy Now Pay Later Payment Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=FCJfPfLL7eg",
+      "description": "A mobile application flow for managing installment payments, including tracking payment progress (e.g., 'Payment 1 of 4'), indicating successful payments, and clearly highlighting overdue payments with a warning message and red color.",
+      "rebuild_hint": "Design a mobile app screen with a dark background. Use a progress indicator for installment payments. Display payment status with clear text and color coding (e.g., green for paid, red for overdue). Include a prominent 'Pay Now' button."
+    },
+    "analyst_finding": "The payment flow needs an authoritative ledger for currency, due date, allocation and pending state, with accessible status text. A red label alone does not establish delinquency.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:card-based-app-listing",
+    "occurrences": [
+      "formats/formats/462"
+    ],
+    "name": "Card-based App Listing",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=CUfIQl7roRU",
+      "description": "A grid display of application or plugin cards, each featuring an icon, title, and short description, often with additional labels like 'New' or 'Trending'.",
+      "rebuild_hint": "Use a CSS grid or flexbox to arrange cards in a responsive layout. Each card component should include an image/icon, a heading for the title, and a paragraph for the description. Add conditional rendering for 'New'/'Trending' badges."
+    },
+    "analyst_finding": "Define New and Trending with timestamps and rules. Show publisher, permissions, source and install destination; a badge does not establish authenticity or safety.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:card-based-grid-layout",
+    "occurrences": [
+      "formats/formats/629"
+    ],
+    "name": "Card-based Grid Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=JaIjW20MbZY",
+      "description": "A grid-based layout using distinct cards or boxes to organize information, often with different colors for categorization, suitable for project management or task tracking.",
+      "rebuild_hint": "Implement a CSS grid or flexbox layout. Each card should have a distinct background color, padding, and border-radius. Use clear typography for card content."
+    },
+    "analyst_finding": "Color should map to a named category and stable state. Specify ordering, concurrency and keyboard semantics instead of relying on the visual grid.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:cell-culture-experiment-display",
+    "occurrences": [
+      "formats/formats/450"
+    ],
+    "name": "Cell Culture Experiment Display",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=C68pV8nExyI",
+      "description": "A visual arrangement for displaying results of cell culture experiments, showing multiple petri dishes with labels for different donors and experimental variants (e.g., OSKM, RetroSOX, RetroKLF).",
+      "rebuild_hint": "Design a visual layout for displaying experimental samples in petri dishes with clear labeling for different conditions and donors."
+    },
+    "analyst_finding": "Preserve sample IDs, donor or condition, scale, acquisition settings and replicates. Images are observations, not the experimental result, and the layout is not quantitative analysis.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:multi-agent-attack-flow",
+    "occurrences": [
+      "formats/formats/21"
+    ],
+    "name": "Multi-Agent Attack Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=-truDXLZ3gA",
+      "description": "A conceptual flow illustrating a coordinated multi-agent attack on an AI model, involving decomposing queries, tracking context, and reassembling output to bypass safety filters. Visually represented by a central point expanding into a hexagonal network of nodes, then collapsing back.",
+      "rebuild_hint": "Design a process where a complex task is broken into multiple sub-tasks (sub-queries), each handled by a separate agent or module. Implement context tracking to maintain coherence across these sub-tasks, and a final reassembly step to combine the results. Ensure each sub-task appears innocuous to bypass safety mechanisms."
+    },
+    "analyst_finding": "The record describes evasion by decomposition. Treat it only as a defensive threat-model diagram, preserving trust and detection boundaries; do not implement the bypass-oriented rebuild hint.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:settings-panel-with-left-navigation",
+    "occurrences": [
+      "formats/formats/130"
+    ],
+    "name": "Settings Panel with Left Navigation",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=438kcYlQHLw",
+      "description": "A common UI pattern for settings, featuring a vertical navigation menu on the left and detailed settings options on the right.",
+      "rebuild_hint": "Create a two-column layout. The left column contains a list of setting categories. The right column displays the content for the selected category, including input fields, dropdowns, and toggles."
+    },
+    "analyst_finding": "Give each settings scope a stable URL and identifier, with save, cancel, validation and unsaved-change state defined per scope.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:shared-memory-agent-network",
+    "occurrences": [
+      "formats/formats/675"
+    ],
+    "name": "Shared Memory Agent Network",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=KeeOBXqZAyQ",
+      "description": "An infographic showing a central 'SHARED MEMORY' node connected to multiple specialized 'AGENT' nodes (e.g., Planner, Coder, Tester, Security, Reviewer, Docs, Strategy, Monitor, Optimizer, Analytics, Coder/Fixer). Each agent node indicates a 'Working...' status.",
+      "rebuild_hint": "Create a central circular node labeled 'SHARED MEMORY'. Radiate lines from this central node to multiple peripheral rectangular nodes, each representing an 'AGENT' with a specific role and a 'Working...' status. Use a dark background with bright, contrasting colors for nodes and lines."
+    },
+    "analyst_finding": "Shared memory creates conflict and data-exposure risks. Enforce scoped reads and writes, provenance, versioning and conflict handling, and derive status from observed state.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:social-media-stats-display",
+    "occurrences": [
+      "formats/formats/727"
+    ],
+    "name": "Social Media Stats Display",
+    "kind": "section",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=MsnnwcGsGuI",
+      "description": "A section displaying key metrics and content from social media platforms like Instagram, TikTok, and YouTube, including follower counts and engagement rates.",
+      "rebuild_hint": "Design cards or sections for each platform, displaying numerical stats and potentially recent posts/thumbnails. Integrate with social media APIs for data."
+    },
+    "analyst_finding": "Attach platform, account, time period and metric definitions to every value, with API failure and permission states. Normalize definitions before cross-platform comparison.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:source-to-answer-verification-display",
+    "occurrences": [
+      "formats/formats/233"
+    ],
+    "name": "Source-to-answer verification display",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=6w0u9KL4Yrg",
+      "description": "A UI pattern for showing an AI-generated answer alongside its cited source, highlighting discrepancies or lack of support.",
+      "rebuild_hint": "Display two distinct content boxes, one for the AI answer and one for the source. Implement highlighting for specific lines in the AI answer and a mechanism to indicate if a line is unsupported by the source (e.g., 'NO MATCH IN SOURCE' button)."
+    },
+    "analyst_finding": "Verification must operate claim by claim. No match means not found in the supplied source, not false; preserve the excerpt, source location and verifier revision.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:specific-word-for-word-phrases",
+    "occurrences": [
+      "formats/formats/259"
+    ],
+    "name": "Specific word-for-word phrases",
+    "kind": "writing",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7Bqx8909pCc",
+      "description": "AI uses very specific, often generic, word-for-word phrases when describing people or brands, such as 'maintains an active social media presence' or 'maintains a strong digital presence'. These phrases are particularly idiosyncratic to AI text and relatively uncommon on Wikipedia before ~2024.",
+      "rebuild_hint": "Use varied and natural phrasing. Avoid boilerplate or overly generic descriptions, especially for common activities like social media presence."
+    },
+    "analyst_finding": "Repeated phrases are a weak stylistic signal, not proof of AI authorship. Any claim needs a corpus, baseline and false-positive analysis.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:split-pane-code-editor",
+    "occurrences": [
+      "formats/formats/471"
+    ],
+    "name": "Split-Pane Code Editor",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=D3kmstnDVY0",
+      "description": "A common layout pattern in IDEs, showing two distinct panels side-by-side. One panel often displays code, while the other might show a terminal, chat interface, or file explorer.",
+      "rebuild_hint": "Use a flexbox or grid layout with two main columns. Integrate a code editor component (e.g., Monaco Editor) in one pane and a terminal/chat UI component in the other."
+    },
+    "analyst_finding": "Separate the authority of code, terminal and chat panes. Persist divider, focus and file state, and show terminal working directory and exit status.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:split-panel-code-editor",
+    "occurrences": [
+      "formats/formats/81"
+    ],
+    "name": "Split Panel Code Editor",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=2Kbi2V8SFdU",
+      "description": "A common layout for code editors with a file tree on the left and code editor/terminal on the right.",
+      "rebuild_hint": "Use a flexbox or grid layout with two main columns. Implement a resizable divider between panels. Left panel for navigation/files, right for content/code. Include tabs for different views (Preview, Diff, Terminal, Plan)."
+    },
+    "analyst_finding": "File tree, editor, diff, terminal and plan need shared, versioned state. Show file revisions and unsaved changes so panes cannot silently disagree.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:split-screen-video-layout",
+    "occurrences": [
+      "formats/formats/110"
+    ],
+    "name": "Split-Screen Video Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=3kasDKJuNvg",
+      "description": "A video format where the main subject (robot action) is displayed in the top half of the screen, and a narrator is shown in the bottom half, often with a microphone visible.",
+      "rebuild_hint": "Use a video editing software to create two distinct video tracks, one for the main content and one for the narrator, and position them in a top-bottom split. Ensure consistent aspect ratios for both sections."
+    },
+    "analyst_finding": "Define crop, safe area, audio source and caption behavior for each pane, and retain rights and synchronization metadata. Screen area does not imply narrative importance.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:stacks",
+    "occurrences": [
+      "formats/formats/547"
+    ],
+    "name": "Stacks",
+    "kind": "component",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=Fv9KErKnAMg",
+      "description": "A living workspace that centralizes all files, links, and updates for a specific project in one place, allowing for easy organization and sharing.",
+      "rebuild_hint": "Create a dynamic content aggregation component that can pull in various file types (documents, images, videos) and links from different connected apps. Implement collaborative features for sharing and real-time updates."
+    },
+    "analyst_finding": "A stack is an aggregation index, not a source of truth. Preserve provider, stable ID, access rules, freshness and deletion state; sharing must inherit underlying permissions.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:statistical-question-answer-layout",
+    "occurrences": [
+      "formats/formats/764"
+    ],
+    "name": "Statistical Question & Answer Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=NanwTAlGh28",
+      "description": "A layout designed to present questions and their corresponding statistical answers or outcomes. Questions are in distinct boxes, and answers are in separate, often highlighted, boxes.",
+      "rebuild_hint": "Arrange two question boxes horizontally. Below them, arrange two answer/result boxes horizontally. Use consistent styling (e.g., green borders for questions, green/red for results) and clear typography."
+    },
+    "analyst_finding": "Show sample, method, uncertainty and units. Red or green judgments need an explicit criterion and visible confidence interval or equivalent evidence.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:stats-dashboard-layout",
+    "occurrences": [
+      "formats/formats/368"
+    ],
+    "name": "Stats Dashboard Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=A8ql1Wratag",
+      "description": "A grid-based layout for displaying key statistics or data points, each within a distinct card with a prominent value and descriptive text.",
+      "rebuild_hint": "Use a CSS grid or flexbox for a 2x2 arrangement of cards. Apply dark background, glowing text, and glassy effects to the cards. Use distinct colors for different data points or sections."
+    },
+    "analyst_finding": "Every metric needs a definition, period, source and update time. Surface missing and stale states, and include denominators for rates.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:step-by-step-prompt-workflow",
+    "occurrences": [
+      "formats/formats/180"
+    ],
+    "name": "Step-by-step Prompt Workflow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y",
+      "description": "A linear, turn-based interaction flow where a user prompts, the AI works, the user checks, and then prompts again, represented by a vertical list of cards with progress indicators.",
+      "rebuild_hint": "Create a vertical list of interactive cards. Each card represents a step and can be highlighted when active. Include a progress bar or indicator for each step."
+    },
+    "analyst_finding": "Retain each prompt, response, decision and revision. Progress should be based on completed checks, not merely the number of conversational turns.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:structured-ai-output",
+    "occurrences": [
+      "formats/formats/437"
+    ],
+    "name": "Structured AI Output",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=Bmv0enbgY8Y",
+      "description": "AI responses are presented in a structured, readable format, including lists, code blocks, and status updates.",
+      "rebuild_hint": "Design UI components for displaying numbered lists, bullet points, code snippets, file paths, and clear status indicators (e.g., success checkmarks, error crosses) within a chat or log interface."
+    },
+    "analyst_finding": "Represent fields with semantic types and back success icons with an actual check. Paths need a revision context, and generated code must not execute automatically.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:structured-ai-prompt-for-text-refinement",
+    "occurrences": [
+      "formats/formats/99"
+    ],
+    "name": "Structured AI Prompt for Text Refinement",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=2rjlVrgZmVY",
+      "description": "A multi-part text prompt designed to guide an AI in rewriting text. It includes sections for 'stripping out' undesirable elements (like specific words, transitions, or sentence structures), 'keeping' core meaning, and a 'read back' self-correction step, followed by a placeholder for the input text.",
+      "rebuild_hint": "Create a text area or code block with clear headings and numbered instructions. Use bullet points or numbered lists for specific instructions within the prompt. Include a placeholder for user-provided text."
+    },
+    "analyst_finding": "Separate remove, preserve and read-back constraints. Keep the original and applied constraints; model self-review is another model pass, not independent validation.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:structured-content-outline-generation",
+    "occurrences": [
+      "formats/formats/402"
+    ],
+    "name": "Structured Content Outline Generation",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=B3vfCHfK2b4",
+      "description": "AI analyzes existing content (scripts, documents, analytics) to generate a detailed, time-stamped outline for new content (e.g., YouTube video script).",
+      "rebuild_hint": "Create an AI workflow that takes multiple content sources (text, data) as input, processes them to identify key themes and structures, and outputs a detailed, segmented outline with timestamps and talking points."
+    },
+    "analyst_finding": "Declare the authority of sources, analytics and scripts. Each segment should cite its input, distinguish retrieved facts from proposed structure and label timestamps as estimates.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:structured-presentation-slide",
+    "occurrences": [
+      "formats/formats/279"
+    ],
+    "name": "Structured Presentation Slide",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7YUTjb27Mto",
+      "description": "A presentation slide layout that organizes information into distinct sections with headings, bullet points, and supporting visuals or icons.",
+      "rebuild_hint": "Use a dark background for contrast. Divide the slide into logical content blocks. Employ clear headings, concise text, and relevant icons or images to convey information effectively and maintain visual hierarchy."
+    },
+    "analyst_finding": "Concise bullets can erase evidence. Preserve attribution and alt text for visuals, and ensure headings reflect the supported argument.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:superficial-analyses-attaching-ing-phrases",
+    "occurrences": [
+      "formats/formats/254"
+    ],
+    "name": "Superficial analyses (attaching '-ing' phrases)",
+    "kind": "writing",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7Bqx8909pCc",
+      "description": "AI loves attaching '-ing' phrases to the end of sentences to insert superficial analysis of information, often without deep insight. Examples include 'underscoring its role as a regional hub', 'emphasizing the importance of solidarity', 'shaping their values', 'driving a commitment'.",
+      "rebuild_hint": "Ensure that analytical statements are integrated naturally into the sentence structure or presented as separate, well-developed thoughts, rather than tacked-on '-ing' phrases."
+    },
+    "analyst_finding": "This is a stylistic heuristic, not an authorship test. Unsupported causal clauses should be removed or developed with evidence.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:supervisor-builder-workflow-structure",
+    "occurrences": [
+      "formats/formats/148"
+    ],
+    "name": "Supervisor Builder Workflow Structure",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=4wO-uRGweeM",
+      "description": "A specific multi-agent workflow pattern where a 'supervisor' agent (OpenClaw) plans and delegates tasks to an 'executor' agent (Hermes), which then performs the work and learns from each iteration.",
+      "rebuild_hint": "Design a two-tier agent system: a high-level supervisor agent for planning and delegation, and a lower-level executor agent for task execution and self-improvement through iterative learning."
+    },
+    "analyst_finding": "Use a typed task contract, explicit permission boundary, result schema and independent acceptance check. Learning should remain reviewable state rather than an implicit model change.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  }
+]

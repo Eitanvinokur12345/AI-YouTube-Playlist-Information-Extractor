@@ -321,3 +321,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 074
 
 3424 of 42280 frozen IDs reconciled; 38856 open. Reviewed 33 archived tips and two TimesFM identities. Compared the Turing-test claim with the authors’ abstract and checked the Expo and Ollama documentation. Eight claims remain open for missing primary evidence. All 36 changed video files belong to frozen IDs and carry titles or descriptions, with zero transcript or video analysis credit in this batch. Subsequent intake and outstanding large-file checks are in subsequent/074-changes.json. Package-wide malware and OS testing remain outstanding.
+
+### Checkpoint after batch 075
+
+3448 of 42280 frozen IDs reconciled; 38832 open. Reviewed 24 research-feed works from accessible author abstract passages, recording the page used and separating reported results from interpretation. Joined duplicate feed locations by arXiv ID. PaperFormalizer links to a publisher repository outside frozen membership; its pinned skill, digest, data handling and reported platform checks are in subsequent/075-paperformalizer.json. No new video, software execution or package-wide scan credit. Starting main matched batch 074.

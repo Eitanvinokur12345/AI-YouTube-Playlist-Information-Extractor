@@ -1,0 +1,635 @@
+[
+  {
+    "id": "format:agent-loop-pattern",
+    "occurrences": [
+      "formats/formats/50"
+    ],
+    "name": "Agent Loop Pattern",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=18JD2_bUK34",
+      "description": "A reusable UI/layout pattern for an iterative agent process, starting with a user prompt, moving through context assembly, tool requests, permission checks, execution, and culminating in an assistant response.",
+      "rebuild_hint": "Design as a flowchart with a central loop. Use distinct blocks for each step and arrows to indicate flow. Include conditional branches for permissions and tool usage."
+    },
+    "analyst_finding": "The loop correctly separates context, tool requests, permission and execution. Safe reuse needs an idempotency key, retry budget, side-effect boundary, recorded tool result and a terminal blocked state.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-chat-interface",
+    "occurrences": [
+      "formats/formats/89"
+    ],
+    "name": "AI Agent Chat Interface",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=2eXP9JazK0g",
+      "description": "A conversational interface pattern where a user interacts with an AI agent through a messaging application (like iMessage) using natural language, receiving structured or summarized responses.",
+      "rebuild_hint": "Integrate an AI model with a messaging platform API (e.g., iMessage, WhatsApp) to enable conversational interaction. Design message parsing for user queries and response generation for AI output, potentially including structured data or summaries."
+    },
+    "analyst_finding": "A messaging transport adds delivery, ordering, identity and retention semantics beyond a chat layout. Structured answers should use explicit message types, and account linking must be authenticated before the agent accesses user data.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-status-diagnostic-report",
+    "occurrences": [
+      "formats/formats/135"
+    ],
+    "name": "AI Agent Status/Diagnostic Report",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=4PP_bodyqc0",
+      "description": "A structured terminal output providing a diagnostic overview of an AI agent system, including local tool availability, token budget usage for various contexts (AGENTS.md, route index, discipline protocol, lanes, skills registry), project context warnings, and a summary of failures and warnings.",
+      "rebuild_hint": "Display categorized lists of checks (e.g., 'Local tools', 'Token budgets', 'Project context') with 'PASS' or 'WARN' indicators and detailed messages. Include a summary section at the end."
+    },
+    "analyst_finding": "PASS and WARN must derive from named checks with timestamps and thresholds. Token budgets are measurements, while project-context warnings are interpretations; secrets and full prompts should be excluded from diagnostics.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-workflow-diagram",
+    "occurrences": [
+      "formats/formats/147"
+    ],
+    "name": "AI Agent Workflow Diagram",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=4wO-uRGweeM",
+      "description": "A visual representation of how different AI agents and external tools interact, showing data flow and delegation. Uses nodes for agents/tools and arrows for connections.",
+      "rebuild_hint": "Use a diagramming tool (e.g., Mermaid, Draw.io) to connect nodes representing agents and tools with directed arrows indicating data flow and delegation."
+    },
+    "analyst_finding": "Nodes and arrows document delegation only when direction, data type and trust boundary are labeled. A diagram is descriptive evidence and does not prove that execution, validation or error paths exist.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-workflow-loop",
+    "occurrences": [
+      "formats/formats/155"
+    ],
+    "name": "AI Agent Workflow Loop",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=59i-pt1Z534",
+      "description": "A conceptual loop describing how AI agents operate: Goal (define objective), Plan (break goal into steps), Tools (utilize resources like browser, email, docs, calendar), Execute (perform one step), Check (verify if the step worked), Retry/Adjust (if not, attempt again or modify approach), and Finish (stop when complete or blocked). This loop allows agents to work through a task chain instead of stopping after one answer.",
+      "rebuild_hint": "Implement an iterative process with distinct states for goal setting, planning, tool selection, execution, validation, and conditional retry/completion. Each state should transition based on the outcome of the previous one."
+    },
+    "analyst_finding": "Goal, plan, tools, execute, check and retry form a state machine. Completion requires an explicit acceptance test, while retry needs a limit and changed strategy; otherwise the loop can repeat side effects indefinitely.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:3d-scene-composition-and-rendering-flow",
+    "occurrences": [
+      "formats/formats/203"
+    ],
+    "name": "3D Scene Composition and Rendering Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=6eACNwq_7pY",
+      "description": "A process involving placing generated 3D objects within a generated 3D scene, positioning and animating a virtual camera, and then rendering the entire composition into a photo-realistic video sequence.",
+      "rebuild_hint": "Combine 3D environment and object generation tools with a robust 3D rendering engine that supports camera animation, lighting, and material properties for photo-realistic output."
+    },
+    "analyst_finding": "The extracted flow combines asset generation, placement, camera animation and rendering. Reproducibility requires a versioned scene graph, asset provenance, coordinate conventions, render settings and explicit rights for generated or imported assets.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agent-management-system-layout",
+    "occurrences": [
+      "formats/formats/248"
+    ],
+    "name": "Agent Management System Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7B0EgyEH1g8",
+      "description": "A web application layout featuring a persistent left sidebar for navigation and a main content area that dynamically displays different views such as agent cards, task boards, workflows, and dashboards.",
+      "rebuild_hint": "Use a responsive grid system with a fixed-width sidebar and a flexible main content area. Implement dynamic routing for content display based on sidebar navigation. Utilize card components for agents and tasks, and chart libraries for analytics."
+    },
+    "analyst_finding": "Cards, boards and dashboards are projections of shared backend state. Dynamic routing must preserve stable IDs, authorization and concurrency behavior so two views cannot silently disagree about an agent or task.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agentic-terminal-workflow",
+    "occurrences": [
+      "formats/formats/272"
+    ],
+    "name": "Agentic Terminal Workflow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7QVhH7DSnjw",
+      "description": "An AI agent (Claude Code) interacts with the user and the codebase through a terminal-like interface. It plans tasks, executes shell commands, writes code, and reports progress, often breaking down large tasks into smaller, manageable sub-tasks and verifying outcomes.",
+      "rebuild_hint": "Implement a command-line interface (CLI) that displays task status (awaiting input, working, completed), allows for user interaction (e.g., 'enter to open', 'space to reply'), and shows detailed logs of AI actions like shell commands, file modifications, and internal thoughts. Use distinct visual cues for different states and actions."
+    },
+    "analyst_finding": "A terminal can expose plans, commands, file changes and results without exposing private hidden reasoning. Execution needs an approval boundary, working-directory scope, redaction, exit status and a reviewable change set.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ad-campaign-performance-dashboard-layout",
+    "occurrences": [
+      "formats/formats/276"
+    ],
+    "name": "Ad Campaign Performance Dashboard Layout",
+    "kind": "dashboard",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7U8u3IMNbfg",
+      "description": "A web-based dashboard layout designed for managing and monitoring advertising campaigns. It displays key performance indicators such as impressions, conversions, and clicks, often visualized with line graphs for trend analysis.",
+      "rebuild_hint": "Implement a dashboard layout with distinct sections for campaign management, ad creation, and performance analytics. Incorporate interactive charts to visualize metrics like impressions, conversions, and clicks over time."
+    },
+    "analyst_finding": "Impressions, clicks and conversions require consistent date ranges and attribution rules before trend lines can be compared. The dashboard needs loading, stale-data and zero-data states in addition to campaign actions.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:actionable-remediation-plan",
+    "occurrences": [
+      "formats/formats/343"
+    ],
+    "name": "Actionable Remediation Plan",
+    "kind": "section",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=9_GikfAYMGs",
+      "description": "A numbered list of actionable steps to address identified website issues, ordered by priority. Each step includes a title, description, and an estimated timeframe/impact.",
+      "rebuild_hint": "Create a numbered list of tasks. Each task should have a title, a detailed description of the action, and labels indicating urgency (e.g., 'DO TODAY', 'THIS WEEK') and impact (e.g., 'HIGHEST REVENUE IMPACT')."
+    },
+    "analyst_finding": "Priority labels become actionable only when each item has evidence, an owner, dependency, completion test and status. Time and revenue-impact labels in the extracted format are estimates and should retain their basis.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-council-flow",
+    "occurrences": [
+      "formats/formats/362"
+    ],
+    "name": "AI Agent Council Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=A0eELMMR_pY",
+      "description": "A structured process where multiple AI personalities ('agents') debate and vote on answers or solutions to a given problem, with their individual responses and voting records displayed.",
+      "rebuild_hint": "Design a UI with distinct sections for each AI agent's input/output. Implement a mechanism to display a 'convening council' and then show individual 'responses' that can be expanded to reveal detailed arguments. Include a 'voting records' section to show how agents interact and reach a consensus."
+    },
+    "analyst_finding": "Multiple responses and votes expose disagreement, but agents sharing a model or evidence are correlated reviewers. The record should preserve prompts, evidence, individual rationales and abstentions rather than treating a majority as truth.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:2x2-grid-information-display",
+    "occurrences": [
+      "formats/formats/381"
+    ],
+    "name": "2x2 Grid Information Display",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=A_eRHk62GOQ",
+      "description": "A layout pattern using a 2x2 grid of distinct, visually separated boxes to present related pieces of information or statistics.",
+      "rebuild_hint": "Create a grid container with two rows and two columns. Each cell contains a styled box with a main heading and a subtitle. Apply glassy/translucent effects to the boxes and use a dark background with gradient lighting."
+    },
+    "analyst_finding": "A 2x2 visual arrangement is only comparable when all cells share units, time ranges and aggregation rules. Gradient and glass styling should not carry semantic meaning because contrast and print modes may remove it.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:2x2-grid-call-to-action-buttons",
+    "occurrences": [
+      "formats/formats/384"
+    ],
+    "name": "2x2 Grid Call to Action Buttons",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=A_eRHk62GOQ",
+      "description": "A layout pattern for presenting multiple call-to-action buttons in a 2x2 grid, each with a primary action and a brief explanatory text.",
+      "rebuild_hint": "Design a grid container with two rows and two columns. Each cell contains a button-like element with a prominent action text and a smaller descriptive text. Apply glassy/translucent styling to the buttons."
+    },
+    "analyst_finding": "Four equally prominent actions create a choice surface, but the record does not define priority or destination. A reusable component needs unique action IDs, unambiguous labels, focus order, responsive stacking and success metrics.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ad-campaign-creation-flow",
+    "occurrences": [
+      "formats/formats/394"
+    ],
+    "name": "Ad Campaign Creation Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=ArCR9gsK1X8",
+      "description": "A step-by-step process for setting up an ad campaign, including defining objectives, conversion events, audience targeting (location, age, gender, interests), and ad creative.",
+      "rebuild_hint": "Use a multi-step form or wizard pattern. Each step presents specific configuration options (e.g., campaign objective, audience demographics, creative assets). Incorporate interactive elements like maps for location targeting and search fields for detailed interests."
+    },
+    "analyst_finding": "The wizard should save resumable drafts and validate each transition. Audience restrictions, consent, conversion-event availability and asset review are business rules, while the map and interest search are input controls.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ad-account-dashboard",
+    "occurrences": [
+      "formats/formats/395"
+    ],
+    "name": "Ad Account Dashboard",
+    "kind": "dashboard",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=ArCR9gsK1X8",
+      "description": "A tabular display of ad campaign performance metrics, including ad set status, delivery, budget, spend, purchases, and cost per purchase.",
+      "rebuild_hint": "Create a data table with sortable columns, filtering options, and clear status indicators. Include summary metrics and allow for drill-down into individual ad sets or ads."
+    },
+    "analyst_finding": "Spend and cost-per-purchase are interpretable only with currency, attribution window, timezone and conversion definition. Sort and drill-down operations should preserve filters and expose delayed or incomplete delivery data.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:academic-paper-layout",
+    "occurrences": [
+      "formats/formats/449"
+    ],
+    "name": "Academic Paper Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=C68pV8nExyI",
+      "description": "A standard layout for scientific publications, including a prominent title, author list, journal details (name, volume, issue, pages, DOI, PMID), and an abstract section. Examples shown are from 'Cell' journal.",
+      "rebuild_hint": "Recreate a standard academic paper layout with distinct sections for title, authors, abstract, and publication details, including DOI and PMID."
+    },
+    "analyst_finding": "Title, authors, abstract and publication identifiers are separate metadata fields. A paper-like appearance cannot establish publication status, so DOI and PMID should be validated and linked rather than rendered as decorative text.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-terminal-interface",
+    "occurrences": [
+      "formats/formats/452"
+    ],
+    "name": "AI Agent Terminal Interface",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=CB3PIgBZRvU",
+      "description": "A command-line interface for interacting with an AI agent (Claude Code), featuring command input, output display, and an interactive menu for selecting different AI models (e.g., Sonnet, Opus, Haiku). It also displays usage statistics like weekly token limits.",
+      "rebuild_hint": "Implement a terminal-based UI using a library like 'prompt_toolkit' or 'curses' for interactive input and output. Include a command parser for slash commands (e.g., /model) and a menu system for selections. Integrate with an AI API for responses and track usage metrics."
+    },
+    "analyst_finding": "Model menus and quota displays are version-sensitive backend data. The terminal needs accessible selection, server-confirmed usage, cancellation and error states, and should distinguish a selected model from the model that actually served a response.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-orchestration-flow",
+    "occurrences": [
+      "formats/formats/476"
+    ],
+    "name": "AI Agent Orchestration Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=D9UddJsb9EQ",
+      "description": "A user provides a natural language prompt and an input image to an AI agent (Claude), which then orchestrates an external CLI tool (Picsart CLI) to process the image and generate new professional headshots based on the prompt's specifications.",
+      "rebuild_hint": "Integrate an AI agent with a command-line interface (CLI) tool. Define 'skills' or 'plugins' for the AI agent that translate natural language prompts into specific CLI commands, including file handling and parameter passing. Ensure the AI agent can interpret user intent, execute the CLI commands, and present the generated output."
+    },
+    "analyst_finding": "Translating natural language into CLI calls creates a command boundary. File paths and parameters must be structured and allowlisted, with provenance for the input and output and no shell interpolation of model text.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:activity-dashboard-with-heatmap",
+    "occurrences": [
+      "formats/formats/495"
+    ],
+    "name": "Activity Dashboard with Heatmap",
+    "kind": "section",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=DaZ2alOqMRo",
+      "description": "A dashboard displaying usage metrics (sessions, messages, tokens) and a visual heatmap grid representing daily activity over time.",
+      "rebuild_hint": "Implement a section with key performance indicators (KPIs) displayed as cards. For the heatmap, use a grid of small, color-coded squares where color intensity indicates activity level."
+    },
+    "analyst_finding": "A heatmap needs a declared timezone, date range, color buckets and treatment of missing days. Sessions, messages and tokens must identify the measurement source, and intensity needs a non-color alternative.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:3d-data-visualization",
+    "occurrences": [
+      "formats/formats/530"
+    ],
+    "name": "3D Data Visualization",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=F981rivTugM",
+      "description": "An interactive three-dimensional representation of data points, often used for spatial or complex datasets, with accompanying data labels or side panels.",
+      "rebuild_hint": "Utilize a 3D rendering library (e.g., Three.js, Babylon.js) to plot data points in a virtual space. Implement camera controls for navigation and interactive elements for data inspection. Design a clean overlay UI for displaying related information."
+    },
+    "analyst_finding": "The format can expose spatial structure, but perspective and occlusion can distort magnitude. The data-to-coordinate mapping, camera state and selection state must be reproducible, with a tabular or 2D fallback.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agent-builder-layout",
+    "occurrences": [
+      "formats/formats/536"
+    ],
+    "name": "Agent Builder Layout",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=F0BibkvvuSw",
+      "description": "A two-column layout with a left sidebar for selecting templates or apps, and a main right panel for displaying details or creation forms for an AI agent.",
+      "rebuild_hint": "Implement using a flexbox or grid layout. The left column should have a fixed width for navigation and search, while the right column expands to fill the remaining space for content and forms."
+    },
+    "analyst_finding": "The two-column layout separates discovery from configuration. A usable builder needs versioned templates, schema validation, permission review, draft persistence and a clear boundary between editing an agent and executing it.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-3d-environment-navigation-and-creation-flow",
+    "occurrences": [
+      "formats/formats/545"
+    ],
+    "name": "AI 3D Environment Navigation and Creation Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=FlMelV1wKfE",
+      "description": "A user flow that enables the generation of navigable 3D environments from a single 2D image or a text prompt. Users can 'walk' through the generated environment, frame specific camera shots, add AI characters, refine scene details through text prompts, and generate consistent, production-ready images or scenes.",
+      "rebuild_hint": "Implement a 3D rendering engine capable of displaying AI-generated environments. Integrate an AI model for 3D scene generation from 2D inputs or text. Provide interactive camera controls (e.g., focal length, pan, tilt, zoom, aspect ratio). Include a character library for adding and posing AI characters within the scene. Develop a text-to-image/scene refinement mechanism for detailed adjustments."
+    },
+    "analyst_finding": "A generated environment may look navigable while lacking consistent geometry. Camera parameters, object coordinates, character rights, source-image provenance and refinement history must persist across frames.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agent-initialization-terminal-output",
+    "occurrences": [
+      "formats/formats/676"
+    ],
+    "name": "Agent Initialization Terminal Output",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=KeeOBXqZAyQ",
+      "description": "A sequence of terminal commands and output showing the initialization process of an agent system. It includes prompts, successful steps marked with green checkmarks, and informational messages about configuring LLM providers, learning tools, creating skill definitions, initializing systems (SONA, HNSW, Hive Mind), setting up coordination, and agent types.",
+      "rebuild_hint": "Simulate a command-line interface with a dark background and monospace font. Display commands prefixed with '$' and system outputs. Use green checkmarks for successful operations and distinct colors for different types of messages (e.g., INFO, warnings)."
+    },
+    "analyst_finding": "Green checks should be emitted from completed checks rather than painted as decoration. Provider names, tool setup and coordination state may contain secrets, so output needs redaction, timestamps and failure details.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-chat-ui",
+    "occurrences": [
+      "formats/formats/696"
+    ],
+    "name": "AI Agent Chat UI",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=LH-QZZtbjJw",
+      "description": "A conversational interface where users provide prompts, and the AI generates responses, including code snippets and live web previews. Features tabs for different views or modes of operation.",
+      "rebuild_hint": "Implement a chat interface with an input field and message display. Integrate with an LLM for response generation. Add capabilities to render code and embed live web previews within the UI. Include tabbed navigation for different functionalities."
+    },
+    "analyst_finding": "Code and live previews are active content. Generated output needs sandboxing, a content-security policy, resource limits and an explicit run action; tabs should preserve which model output and files produced each preview.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-meeting-integration-flow",
+    "occurrences": [
+      "formats/formats/716"
+    ],
+    "name": "AI Agent Meeting Integration Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=MSKghNiehT8",
+      "description": "A workflow where a user interacts with an AI agent via text or voice to schedule or join a meeting, and the AI agent subsequently joins the video call as a participant, capable of interaction and task execution.",
+      "rebuild_hint": "Develop a chat or voice interface for user commands, integrate with calendar APIs for scheduling, and use a real-time communication framework (e.g., WebRTC) to enable AI-driven avatars to join and interact in video calls."
+    },
+    "analyst_finding": "Calendar access and call participation require scoped authorization, visible bot identity and attendee consent. The implementation needs join/leave failure handling, recording and retention policy, and a human override.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agent-buyer-journey-flowchart",
+    "occurrences": [
+      "formats/formats/719"
+    ],
+    "name": "Agent Buyer Journey Flowchart",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=MlptIfpoLlw",
+      "description": "A linear flowchart illustrating the stages an AI agent goes through when 'buying' a service: Find, Evaluate, Trust, Transact, Use, Recommend. Each stage has a brief description of the agent's actions.",
+      "rebuild_hint": "Create a series of connected rectangular nodes. Each node represents a stage with a concise action description. Emphasize the sequential nature of the process."
+    },
+    "analyst_finding": "Find, evaluate, trust, transact, use and recommend are conceptual stages. For agents, trust and transaction require machine-verifiable identity, authorization, price and receipt records; the linear diagram does not define those protocols.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agent-needs-grid",
+    "occurrences": [
+      "formats/formats/720"
+    ],
+    "name": "Agent Needs Grid",
+    "kind": "grid",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=MlptIfpoLlw",
+      "description": "A 3x2 grid categorizing specific needs of AI agents that differ from human needs: Identity, Inbox, Wallet, Tools, Memory, Receipts. Each category is presented with a clarifying question.",
+      "rebuild_hint": "Design a grid layout with distinct, color-coded cells. Each cell should contain a bold title and a descriptive question. Use clear visual separation between cells."
+    },
+    "analyst_finding": "Identity, inbox, wallet, tools, memory and receipts are requirements questions rather than equivalent UI modules. Wallet, inbox and memory add distinct permission, retention and audit obligations that the grid itself does not resolve.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:agent-task-list",
+    "occurrences": [
+      "formats/formats/730"
+    ],
+    "name": "Agent Task List",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=Mz2wJr-rj4I",
+      "description": "A vertical list of tasks or actions assigned to an AI agent, typically with checkboxes or status indicators. Each task is a distinct step in a larger workflow.",
+      "rebuild_hint": "Use a card or panel component for each agent, with a list of items inside. Each item has a checkbox and text. Implement state management for task completion."
+    },
+    "analyst_finding": "A checkbox is insufficient for agent work that can be queued, running, blocked, failed or retried. Each task needs stable identity, owner, dependency, attempt history and evidence for completion.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-agent-contract-spec-file",
+    "occurrences": [
+      "formats/formats/731"
+    ],
+    "name": "AI Agent Contract/Spec File",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=Mz2wJr-rj4I",
+      "description": "A structured text file (e.g., markdown) that defines rules, guidelines, and specifications for AI agents to follow during their operations, ensuring consistency and adherence to brand/SEO standards.",
+      "rebuild_hint": "Use a code editor or markdown viewer component. Structure content with headings, bullet points, and comments for clarity. Implement parsing logic to extract rules for agents."
+    },
+    "analyst_finding": "The contract is executable configuration once agents parse it. It therefore needs a schema, revision, precedence rules, validation errors and provenance; headings and comments alone cannot resolve conflicting instructions.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:accounting-software-ui",
+    "occurrences": [
+      "formats/formats/740"
+    ],
+    "name": "Accounting Software UI",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=NCzV-CerZuI",
+      "description": "Standard web-based accounting software layout with a left-hand navigation sidebar and a main content area displaying reports, dashboards, or transaction lists.",
+      "rebuild_hint": "Use a responsive grid layout with a fixed-width sidebar for navigation and a fluid main content area. Implement data tables, summary cards, and search/filter components."
+    },
+    "analyst_finding": "Navigation, reports and transaction tables describe the shell. A real accounting surface also requires immutable audit entries, role-based access, currency and period rules, reconciliation states and exact arithmetic.",
+    "evidence_scope": "Frozen extracted description and rebuild hint only. No visual reconstruction, source-video viewing, runtime or publisher-implementation credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "skill:mermaid-diagram-rendering",
+    "occurrences": [
+      "elements_index/elements/2072",
+      "skills/skills/2072"
+    ],
+    "name": "Mermaid Diagram Rendering",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "classification": "publisher library/tool discovery misclassified as an installable skill",
+    "discovery_url": "https://www.youtube.com/watch?v=Kn0mboo_mXQ",
+    "prompt_text": null,
+    "publisher_original": {
+      "repository": "https://github.com/mermaid-js/mermaid",
+      "revision": "07a4df85aabd3a72b192095706fdc4f9eeb6602c",
+      "artifact_class": "implementation_code",
+      "entry_point": {
+        "path": "packages/mermaid/src/index.ts",
+        "blob": "c538256ec87e493770adce884028d699da0cf72c",
+        "sha256": "58a45f84ce7b21a71325de45173909de15e941476c40c36592a8f80927b20bfa",
+        "bytes": 1200,
+        "raw_url": "https://raw.githubusercontent.com/mermaid-js/mermaid/07a4df85aabd3a72b192095706fdc4f9eeb6602c/packages/mermaid/src/index.ts"
+      },
+      "manifest": {
+        "path": "packages/mermaid/package.json",
+        "blob": "b0d9093e7ff1fa07812acf13066aaa85199deb11"
+      },
+      "package": {
+        "url": "https://github.com/mermaid-js/mermaid/archive/07a4df85aabd3a72b192095706fdc4f9eeb6602c.tar.gz",
+        "sha256": "c65652538d621fa53b9eab9dba41225d24b8302fecf32ca9e842bff39770fa54",
+        "bytes": 28895939,
+        "archive_entries": 19325,
+        "regular_files": 17077
+      }
+    },
+    "finding": "The frozen row points to Mermaid's publisher repository and accurately describes text-defined diagram rendering, but it provides no publisher-authored SKILL.md. The pinned public API exports parsing, rendering, initialization, registration and browser-load functions. Treat it as a JavaScript library/tool source, not as a ready Claude skill.",
+    "readiness": {
+      "skill_ready": false,
+      "implementation_ready": true,
+      "reason": "Exact implementation entry bytes, manifest identity and pinned package are available; no publisher SKILL.md was found or claimed."
+    },
+    "scan": {
+      "scope": "Static pattern search across 17,077 regular files in the pinned archive. No package code or lifecycle script executed. ClamAV was unavailable, so this is not an antivirus clearance.",
+      "indicator_file_counts": {
+        "child_process": 77,
+        "eval_call": 1,
+        "exec_call": 408,
+        "spawn_call": 12,
+        "curl_text": 3,
+        "wget_text": 0,
+        "rm_rf_text": 0,
+        "postinstall_text": 1,
+        "preinstall_text": 0
+      },
+      "reviewed_examples": [
+        "The single eval match is in a Gantt test specification.",
+        "The curl matches are documentation or agent-run notes.",
+        "The root prepare lifecycle script runs husky; packages/mermaid declares no preinstall or postinstall script."
+      ]
+    },
+    "os": "Publisher package is JavaScript/TypeScript intended for browser and package-manager environments. This review did not install dependencies or test Linux, macOS or Windows.",
+    "data": "The public entry point accepts diagram definitions/configuration and renders or mounts outputs in a browser context. Persistence, telemetry and external network behavior were not exercised in this static review.",
+    "analysis_credit": 1
+  }
+]

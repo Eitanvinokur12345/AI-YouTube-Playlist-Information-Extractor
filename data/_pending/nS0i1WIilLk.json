@@ -1,0 +1,25 @@
+{
+  "video_id": "nS0i1WIilLk",
+  "title": "Your AI Runs the Whole Model for Every Word | Understanding Model Serving Day 2",
+  "description": "Your AI doesn't write a 300-word answer in one go. It runs the whole model 300 separate times, one token at a time.\n\nUnderstanding Model Serving, Day 2: why every new token means one full pass through the model, and why that drives the cost of serving LLMs.\n\nWhat you'll learn:\n- Why an LLM generates text one token at a time\n- How your prompt passes through every layer to produce a single token\n- How each new token is added to the context before the next pass\n- What the KV cache saves, and what it doesn't\n- Why a 300-token reply means about 300 sequential decoding steps\n- Why that sequential dependency makes serving LLMs expensive at scale\n\nKey takeaways\n- One token out = one full pass through every layer of the model.\n- Each new token is appended to the context, and the model runs again.\n- The KV cache stores past attention results (keys and values), so old tokens aren't recomputed, but every new token still goes through all the layers.\n- Different users can be batched together, but each response stays sequential.\n- Steps × tokens × users is a big part of LLM serving compute cost.\n\n[00:00:00] 300 words, 300 runs\n[00:00:12] Prompt → every layer → one token\n[00:00:27] What the KV cache saves\n[00:00:42] 300 sequential decoding steps\n[00:00:51] Multiply by every user\n[00:01:03] Recap: one token, one full pass",
+  "publishedAt": "2026-12-01T20:14:39Z",
+  "channel_name": "Forward Logic Shorts",
+  "source_playlists": [
+    "PLXbmhggI_-KI"
+  ],
+  "discovered_via": "playlist",
+  "transcript": "Your AI doesn't write a 300-word answer in one go. It runs the whole model 300 separate times, one token at a time.\n\nUnderstanding Model Serving, Day 2: why every new token means one full pass through the model, and why that drives the cost of serving LLMs.\n\nWhat you'll learn:\n- Why an LLM generates text one token at a time\n- How your prompt passes through every layer to produce a single token\n- How each new token is added to the context before the next pass\n- What the KV cache saves, and what it doesn't\n- Why a 300-token reply means about 300 sequential decoding steps\n- Why that sequential dependency makes serving LLMs expensive at scale\n\nKey takeaways\n- One token out = one full pass through every layer of the model.\n- Each new token is appended to the context, and the model runs again.\n- The KV cache stores past attention results (keys and values), so old tokens aren't recomputed, but every new token still goes through all the layers.\n- Different users can be batched together, but each response stays sequential.\n- Steps × tokens × users is a big part of LLM serving compute cost.\n\n[00:00:00] 300 words, 300 runs\n[00:00:12] Prompt → every layer → one token\n[00:00:27] What the KV cache saves\n[00:00:42] 300 sequential decoding steps\n[00:00:51] Multiply by every user\n[00:01:03] Recap: one token, one full pass",
+  "transcript_lang": "",
+  "transcript_source": "description",
+  "links": [],
+  "stats": {
+    "views": 85,
+    "likes": 0,
+    "comments": 0
+  },
+  "tags": [],
+  "duration": "PT1M6S",
+  "category_id": "22",
+  "top_comments": [],
+  "fetched_at": "2026-12-10T15:26:47.550466+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "repo:twitter-archive/snowflake",
+  "membership": "subsequent",
+  "linked_frozen_id": "format:snowflake-id-structure-diagram",
+  "artifact_class": "publisher_implementation_code",
+  "publisher": "Twitter",
+  "repository": "https://github.com/twitter-archive/snowflake",
+  "revision": "b3f6a3c6ca8e1b6847baa6ff42bf72201e2c2231",
+  "entry_point": {
+    "path": "src/main/scala/com/twitter/service/snowflake/IdWorker.scala",
+    "blob": "40f6507421b997a97a673b8100a1c470bb7f6d75",
+    "sha256": "c8773af3e74fccad15789cb1307d638d339397c6ac1303f00ab0a5d45b78b380",
+    "bytes": 3687,
+    "raw_url": "https://raw.githubusercontent.com/twitter-archive/snowflake/b3f6a3c6ca8e1b6847baa6ff42bf72201e2c2231/src/main/scala/com/twitter/service/snowflake/IdWorker.scala"
+  },
+  "package": {
+    "url": "https://github.com/twitter-archive/snowflake/archive/b3f6a3c6ca8e1b6847baa6ff42bf72201e2c2231.tar.gz",
+    "sha256": "1b974f14908c2ba828892782b50b8686107d0090eac27cd479a149c08d337569",
+    "bytes": 15947,
+    "files": 31
+  },
+  "implementation_finding": "The publisher implementation assigns 41 timestamp bits, 5 datacenter bits, 5 worker bits and 12 sequence bits. The extracted format groups the two 5-bit fields as a 10-bit machine identifier.",
+  "scan": {
+    "scope": "All 31 files in the pinned source archive were searched as text for a small set of execution and destructive indicators. ClamAV was unavailable, so there is no antivirus-clearance claim.",
+    "indicators": [
+      {
+        "path": "sbt",
+        "finding": "Downloads sbt-launch 0.11.2 with curl over HTTP."
+      },
+      {
+        "path": "src/scripts/parse_log.rb",
+        "finding": "Calls Ruby eval on an option expression."
+      }
+    ],
+    "execution": "No publisher code, build, test or script executed."
+  },
+  "os": "Publisher identifies a Scala Thrift server built with Maven. The pinned README gives no supported-OS matrix; Linux, macOS and Windows runtime compatibility remain untested.",
+  "data": "The service uses configured datacenter and worker identifiers, system time and an in-millisecond sequence to emit IDs. The pinned package also contains logging/reporting integration and network service code; retention and deployment configuration were not exercised.",
+  "analysis_credit": 0
+}

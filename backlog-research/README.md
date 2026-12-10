@@ -309,3 +309,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 071
 
 3304 of 42280 frozen IDs reconciled; 38976 open. Reviewed 48 historical formats and seven identities from the same Obsidian skills upstream. The historical MCP connector setup conflicts with the publisher’s plugin instructions. Four individual skill documents checked at a pinned revision. Five format records cross-checked against transcript text without new video credit. Static document indicator checks only; no package antivirus verdict or OS execution. Concurrent catalog updates are checkpointed in subsequent/071-changes.json. Earlier subsequent-queue identity checks remain open.
+
+### Checkpoint after batch 072
+
+3350 of 42280 frozen IDs reconciled; 38930 open. Reviewed 29 extracted formats and 17 catalog/repository identities across eight publisher projects. The GittyBurstein renderer sends diagram text to a public endpoint by default with certificate verification disabled. The MarkItDown MCP implementation exposes one conversion tool. Recorded the canonical Mermaid prompt location separately. Three IDs remain open in exceptions/072-publishers.json. No video, execution or antivirus credit. The subsequent queue lists endpoint changes through f1d07a1e516bc36f7ff92bbed8f0da10837348ac, including outstanding checks on large catalogs and intermediate revisions.

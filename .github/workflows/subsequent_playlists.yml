@@ -1,0 +1,38 @@
+name: Snapshot subsequent playlists
+on:
+  push:
+    branches: [main]
+    paths: ["config.json", "src/subsequent_playlists.py", ".github/workflows/subsequent_playlists.yml"]
+  schedule:
+    - cron: "19 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: subsequent-playlist-inventory
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python -m src.subsequent_playlists
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Save inventory
+        run: |
+          git config user.name skills-tracker-bot
+          git config user.email actions@users.noreply.github.com
+          git add -- 'backlog-research/subsequent/live-*.json'
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh subsequent playlist membership"
+          for delay in 1 3 9; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep "$delay"
+          done
+          exit 1

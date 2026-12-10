@@ -313,3 +313,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 072
 
 3350 of 42280 frozen IDs reconciled; 38930 open. Reviewed 29 extracted formats and 17 catalog/repository identities across eight publisher projects. The GittyBurstein renderer sends diagram text to a public endpoint by default with certificate verification disabled. The MarkItDown MCP implementation exposes one conversion tool. Recorded the canonical Mermaid prompt location separately. Three IDs remain open in exceptions/072-publishers.json. No video, execution or antivirus credit. The subsequent queue lists endpoint changes through f1d07a1e516bc36f7ff92bbed8f0da10837348ac, including outstanding checks on large catalogs and intermediate revisions.
+
+### Checkpoint after batch 073
+
+3389 of 42280 frozen IDs reconciled; 38891 open. Analyzed 39 extracted prompt records using the frozen prompt bodies, including two punctuation variants, a nested implementation brief, generated briefs, promotional narration and a two-turn room redesign. Preserved exact text pointers and UTF-8 SHA-256 values separately from interpretation. Eight incomplete records remain open. Compared the brand-specific frontend-design text with Anthropic’s distinct, hash-verified document. No new video, package scan or OS credit. Starting main matched batch 072; no intervening intake.

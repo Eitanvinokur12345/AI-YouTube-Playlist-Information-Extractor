@@ -4,6 +4,9 @@ name: Fetch playlist
 # Hebrew, then description/title), classifies news, and writes data/_pending/*.json
 # + status.json. Runs every 48 hours (cron is UTC). Also runnable manually.
 on:
+  push:
+    branches: [main]
+    paths: ["config.json", ".github/workflows/fetch.yml"]
   schedule:
     - cron: "0 6 */2 * *"
   workflow_dispatch:

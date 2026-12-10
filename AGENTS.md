@@ -7,3 +7,5 @@ For skills use `raw_url` for the exact publisher-authored SKILL.md and `package_
 The historical `skills/` and `other-skills/` directories contain generated discovery notes. The publisher index is the entry point for using a skill. For secondary discovery data see [HUB_API.md](HUB_API.md).
 
 For a local, read-only keyword search run `python -m src.original_sources --find pdf --type skill`. Results are JSON. The `discovered_via` map records discovery links separately for matched historical names.
+
+For direct artifact lookup, GET `docs/source-ready.json`. It is a JSON object keyed by publisher ID. Resolve a historical name through `matches` first. Use `raw_url` and verify `sha256`, then use `package_url` for dependencies. An absent key is pending. Tool and connector IDs may alias the same implementation. Source readiness only records artifact availability; see each scan scope. Human search: `docs/source-finder.html`.

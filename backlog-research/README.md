@@ -325,3 +325,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 075
 
 3448 of 42280 frozen IDs reconciled; 38832 open. Reviewed 24 research-feed works from accessible author abstract passages, recording the page used and separating reported results from interpretation. Joined duplicate feed locations by arXiv ID. PaperFormalizer links to a publisher repository outside frozen membership; its pinned skill, digest, data handling and reported platform checks are in subsequent/075-paperformalizer.json. No new video, software execution or package-wide scan credit. Starting main matched batch 074.
+
+### Checkpoint after batch 076
+
+3469 of 42280 frozen IDs reconciled; 38811 open. Read 21 previously untouched archived prompt bodies. Three component records point back to the composite lead-generation request. No video, execution or software readiness credit. The separate playlist snapshot contains 55 distinct IDs from 100 exported rows, with no frozen video overlap.

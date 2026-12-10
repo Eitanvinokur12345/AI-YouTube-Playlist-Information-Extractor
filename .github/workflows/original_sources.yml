@@ -4,7 +4,7 @@ on:
     - cron: "37 */3 * * *"
   push:
     branches: [main]
-    paths: ["src/original_sources.py", ".github/workflows/original_sources.yml"]
+    paths: ["src/original_sources.py", "src/build_hub_api.py", "data/implementation_sources.json", ".github/workflows/original_sources.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -49,7 +49,7 @@ jobs:
           python3 -m src.build_hub_api
           git config user.name skills-tracker-bot
           git config user.email actions@users.noreply.github.com
-          git add data/original_sources.json docs/hub_api.json docs/hub_api_packages.json
+          git add docs/source-ready.json data/original_sources.json docs/hub_api.json docs/hub_api_packages.json
           git commit -m "Refresh publisher sources and public catalogue"
           git pull --rebase origin main
           git push origin HEAD:main

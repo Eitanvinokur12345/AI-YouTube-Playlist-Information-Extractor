@@ -109,7 +109,7 @@ def fetch_playlist_videos(youtube, playlist_id: str) -> list[dict]:
             maxResults=50,
             pageToken=page_token,
         )
-        response = request.execute()
+        response = request.execute(num_retries=4)
 
         for item in response.get("items", []):
             snippet = item.get("snippet", {})

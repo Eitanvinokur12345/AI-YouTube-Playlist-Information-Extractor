@@ -7,6 +7,10 @@ sources into a clean, **machine-readable hub of AI knowledge** — skills, tools
 connectors, prompts, commands, and news. This page is for **other programs / future systems** that
 want to consume the data (humans want the [dashboard](https://eitanvinokur12345.github.io/AI-YouTube-Playlist-Information-Extractor/docs/index.html)).
 
+## Direct publisher files
+
+[Search publisher source files](docs/source-finder.html) or fetch [the source-ready dictionary](docs/source-ready.json). Its keys are stable publisher IDs. Each record links the exact upstream document or implementation entry point, its pinned package and the digest for the direct file. A repository-only discovery remains pending for direct retrieval. Check the scope of each scan separately.
+
 ## One entry point
 
 ```

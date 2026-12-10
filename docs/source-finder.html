@@ -1,0 +1,17 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>חיפוש קוד מקור | EXCAVATORTRON</title><style>body{font:1rem/1.6 system-ui;max-width:55rem;margin:3rem auto;padding:0 1rem}input{padding:.6rem;width:min(90%,35rem)}li{margin:.6rem 0}a{margin-inline:.4rem}</style><main><h1>חיפוש קוד מקור</h1><label>שם, סוג או מזהה מפרסם <input id="query" type="search"></label><p><a href="source-ready.json">אינדקס JSON לכלי AI</a></p><p id="status" role="status"></p><ul id="items"></ul></main><script>
+const query=document.querySelector('#query'),items=document.querySelector('#items'),statusLine=document.querySelector('#status');
+async function start(){
+ const response=await fetch('source-ready.json'); if(!response.ok)throw Error();
+ const entries=Object.entries(await response.json());
+ function render(){
+  items.replaceChildren();
+  for(const [key,row] of entries){
+   if(!(key+' '+row.name+' '+row.type).toLowerCase().includes(query.value.trim().toLowerCase()))continue;
+   const li=document.createElement('li');li.append(row.name+' · '+row.type+' ');
+   for(const [label,url] of [['קובץ המקור',row.raw_url],['חבילה',row.package_url]]){
+    const a=document.createElement('a');a.textContent=label;a.href=url;li.append(a);
+   }items.append(li);
+  }statusLine.textContent=items.children.length+' רשומות';
+ }query.addEventListener('input',render);render();
+}start().catch(()=>statusLine.textContent='טעינת האינדקס נכשלה. אפשר לרענן ולנסות שוב.');
+</script></html>

@@ -51,7 +51,7 @@ def _compact(e: dict) -> dict:
             "url": _url(e), "verified": (e.get("verified") or {}).get("status", "unverified")}
 
 
-def build() -> dict:
+def build(*, ready_index=None) -> dict:
     """Migrated onto the Element/Package classes (fire 95) — the 2nd of 14 index consumers.
 
     This fixed a REAL orphan, not just style: packages lived in TWO stores
@@ -76,13 +76,31 @@ def build() -> dict:
 
     originals = _load(DATA / "original_sources.json", {})
     source_by_id = {r["id"]: r for r in originals.get("entries", [])}
+    implementations = _load(DATA / "implementation_sources.json", {})
+    ready = {}
+    for key, source in source_by_id.items():
+        repo = key.split(":github:", 1)[-1]
+        artifact = implementations.get(repo, source)
+        fields = ("raw_url", "sha256", "revision", "package_url", "scan")
+        if all(artifact.get(field) for field in fields):
+            ready[key] = {"name": source["name"], "type": source["type"],
+                          **{field: artifact[field] for field in fields}}
+            for field in ("finding", "os"):
+                if field in artifact:
+                    ready[key][field] = artifact[field]
+
+    if ready_index is not None:
+        ready_index.update(ready)
+
     def publisher_item(e):
         if e.get("type") not in {"skill", "tool", "connector"}:
             return e
         import re
         name = re.sub(r"[^a-z0-9]+", "-", (e.get("name") or "").lower()).strip("-")
         source = source_by_id.get(originals.get("matches", {}).get(e["type"] + ":" + name))
-        return {**e, "url": (source or {}).get("raw_url") or (source or {}).get("url", ""),
+        artifact = ready.get((source or {}).get("id"))
+        return {**e, "source_ready": bool(artifact),
+                "url": (artifact or {}).get("raw_url") or (source or {}).get("url", ""),
                 "install": "", "publisher_source": source, "source_status": "resolved" if source else "pending"}
     elements = [publisher_item(e) for e in elements]
     elements = [e for e in elements if e.get("source_status") != "pending"]
@@ -101,6 +119,7 @@ def build() -> dict:
     api = {
         "version": 2,
         "publisher_index": "../data/original_sources.json",
+        "source_ready_index": "source-ready.json",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "endpoint": ENDPOINT,
         "usage": "GET this file. Find a package in .packages[], or an element in .elements[] "
@@ -115,7 +134,9 @@ def build() -> dict:
 
 def main() -> int:
     DOCS.mkdir(parents=True, exist_ok=True)
-    api = build()
+    ready = {}
+    api = build(ready_index=ready)
+    (DOCS / "source-ready.json").write_text(json.dumps(ready, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     (DOCS / "hub_api.json").write_text(json.dumps(api, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # a smaller packages-only file for cheap package pulls
     (DOCS / "hub_api_packages.json").write_text(

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "format:terminal-based-ai-assistant",
+    "occurrences": [
+      "formats/formats/59"
+    ],
+    "name": "Terminal-based AI Assistant",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+      "description": "An interactive command-line interface where an AI agent responds to natural language prompts, executes commands, plans tasks, writes code, and shows diffs, with features like model switching and command palettes.",
+      "rebuild_hint": "Implement a command-line interface using a terminal emulator, integrate with various AI models for natural language processing and code generation, display code diffs, and include keyboard shortcuts for navigation and commands."
+    },
+    "analyst_finding": "Natural-language terminal control combines planning, code generation and command authority. Require a visible plan, per-command permission boundary, working directory, diff review, exit status and an audit trail for model and tool changes.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:task-oriented-ai-interface",
+    "occurrences": [
+      "formats/formats/70"
+    ],
+    "name": "Task-Oriented AI Interface",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=1wRoctFbLDk",
+      "description": "An AI interface designed for managing tasks and projects, with specific options for scheduling, live artifacts, and dispatch, alongside a primary task input.",
+      "rebuild_hint": "Adapt the chat interface with project-specific navigation in the sidebar and task management features in the main content area."
+    },
+    "analyst_finding": "Scheduling, artifacts and dispatch are separate state machines rather than navigation labels. Each task needs an owner, input snapshot, schedule, permissions, execution status and immutable result reference.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:terminal-status-bar",
+    "occurrences": [
+      "formats/formats/88"
+    ],
+    "name": "Terminal Status Bar",
+    "kind": "component",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=2cfTV29dRcA",
+      "description": "A horizontal status bar integrated into a terminal interface, showing real-time metrics such as session token limits and plan quotas (e.g., 5-hour and 7-day windows) with visual progress bars and percentage indicators.",
+      "rebuild_hint": "Implement a custom status line within a terminal emulator or IDE. This would involve scripting to fetch API usage data and render it as text and ASCII-art progress bars in a dedicated line at the bottom of the terminal window."
+    },
+    "analyst_finding": "Quota indicators need an authoritative endpoint, retrieval time, reset window and stale or unavailable state. A locally estimated percentage must not be presented as provider-reported remaining capacity.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:workflow-builder",
+    "occurrences": [
+      "formats/formats/92"
+    ],
+    "name": "Workflow Builder",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=2haJxT0cc-0",
+      "description": "A visual, node-based interface for creating automation workflows, allowing users to define triggers, conditions, and actions.",
+      "rebuild_hint": "Implement a canvas with a grid background. Create draggable and connectable 'nodes' representing steps (e.g., 'Send Text Message', 'Condition', 'AI Step'). Use lines/arrows to show the flow between nodes, supporting conditional branching."
+    },
+    "analyst_finding": "A node canvas must compile to a versioned executable graph with typed ports, branch rules, credential scopes and validation for cycles and unreachable steps. The visual arrangement alone is not the workflow contract.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:terminal-output-with-formatted-report",
+    "occurrences": [
+      "formats/formats/109"
+    ],
+    "name": "Terminal Output with Formatted Report",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=3Z5opS1E0bg",
+      "description": "A command-line interface display that shows both user input commands and structured text output, including tables and summaries.",
+      "rebuild_hint": "Use a monospace font within a dark-themed container. Commands can be prefixed with a prompt. Output should be clearly formatted, using ASCII art for tables or pre-formatted text blocks."
+    },
+    "analyst_finding": "Commands, stdout, stderr and analyst summaries should remain distinct machine-readable streams. Tables need accessible text, and a formatted success summary must preserve the underlying exit status and evidence.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-edit-workflow",
+    "occurrences": [
+      "formats/formats/112"
+    ],
+    "name": "AI Edit Workflow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=3frHo6r_VUY",
+      "description": "A reusable sequence of AI operations (e.g., dithering, retro CRT effect) that can be saved as a 'skill' and applied to multiple assets.",
+      "rebuild_hint": "Define a series of AI prompts/edits, save them as a named 'skill' with a slash command, and apply this skill to various images or videos."
+    },
+    "analyst_finding": "A reusable edit recipe is not ready merely because it has a slash command. Preserve the ordered operations, exact prompts, model revisions, parameters, supported media types and before-and-after acceptance checks as a versioned package.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:three-pane-agent-dashboard",
+    "occurrences": [
+      "formats/formats/149"
+    ],
+    "name": "Three-Pane Agent Dashboard",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=4wO-uRGweeM",
+      "description": "A dashboard layout featuring a left navigation sidebar for listing workflows/agents, a central main content area for detailed task execution and results, and a right sidebar for displaying learned patterns or contextual information.",
+      "rebuild_hint": "Implement a responsive three-column layout. The left column for navigation, the middle for primary content, and the right for secondary/contextual information. Use clear visual separation and consistent styling."
+    },
+    "analyst_finding": "Navigation, live execution and learned context must share stable task IDs but different authority. Learned patterns need provenance and approval before reuse, while the center pane should expose actual execution and failure state.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:time-based-scheduled-task-interface",
+    "occurrences": [
+      "formats/formats/182"
+    ],
+    "name": "Time-based Scheduled Task Interface",
+    "kind": "dashboard",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=68TY4Fhrf2Y",
+      "description": "A UI for scheduling a prompt to run at regular intervals, displaying a timer and dynamic status cards for the tasks being performed.",
+      "rebuild_hint": "Include an input field for the loop command and interval. Use a circular timer component. Display task status updates in dynamic cards that change content based on the loop's progress."
+    },
+    "analyst_finding": "Persist timezone, cadence, next run, overlap policy, retry policy and disable state. Timer animation is presentation; actual runs need durable IDs, input snapshots, results and failure history.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:text-to-3d-scene-generation-flow",
+    "occurrences": [
+      "formats/formats/201"
+    ],
+    "name": "Text-to-3D Scene Generation Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=6eACNwq_7pY",
+      "description": "A workflow where a user provides a text prompt (e.g., 'Generate a 3D US city') and the AI automatically creates a basic 3D environment (wireframe/low-poly model).",
+      "rebuild_hint": "Utilize a text-to-3D environment generator that interprets natural language prompts to construct virtual landscapes and cityscapes."
+    },
+    "analyst_finding": "A prompt-to-scene request needs units, coordinate system, geometry and texture formats, model revision, seed and license metadata. Generated geometry requires inspection for topology, scale and collision before use.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:text-to-3d-object-generation-flow",
+    "occurrences": [
+      "formats/formats/202"
+    ],
+    "name": "Text-to-3D Object Generation Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=6eACNwq_7pY",
+      "description": "A workflow where a user inputs a text prompt (e.g., 'A giant robot transformer') and the AI generates a 3D model of the specified object, which can then be placed into a scene.",
+      "rebuild_hint": "Implement a text-to-3D model generator capable of creating detailed 3D assets from descriptive text inputs."
+    },
+    "analyst_finding": "Object generation should preserve prompt, reference rights, model revision, seed, mesh and texture lineage. Validate scale, topology, rigging and export compatibility before insertion into a scene.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:terminal-command-execution-flow",
+    "occurrences": [
+      "formats/formats/236"
+    ],
+    "name": "Terminal Command Execution Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=6xHZG10Th94",
+      "description": "A sequence of user input (command) followed by multi-line agent output detailing steps and success message, ending with a live URL.",
+      "rebuild_hint": "Simulate a command-line interface with a prompt, user input, and formatted text output for agent actions and results."
+    },
+    "analyst_finding": "A live URL is an output claim, not proof of successful deployment. Preserve each command, approval, working directory, stdout and stderr, exit status, deployed revision and an independent health check.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:step-by-step-wizard",
+    "occurrences": [
+      "formats/formats/242"
+    ],
+    "name": "Step-by-step Wizard",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7652Bt8LVgM",
+      "description": "A guided process for creating a store, breaking down complex tasks into sequential, manageable steps with clear choices.",
+      "rebuild_hint": "Use a multi-step form component with progress indicators. Each step presents specific questions or options, leading to the next. Include 'Continue' and 'Back' navigation."
+    },
+    "analyst_finding": "A wizard needs a versioned state model, validation at each step, reversible navigation and a final review before side effects. Progress reflects validated data, not merely pages visited.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:workflow-automation-diagram",
+    "occurrences": [
+      "formats/formats/271"
+    ],
+    "name": "Workflow Automation Diagram",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=7M93bDgfnQ8",
+      "description": "A visual representation of an automated process using interconnected nodes, where each node performs a specific action or task, and arrows indicate the flow of data or execution.",
+      "rebuild_hint": "Use a drag-and-drop workflow builder tool like n8n or Zapier to connect various API calls, data processing steps, and notification actions in a sequential or conditional flow."
+    },
+    "analyst_finding": "Separate the explanatory diagram from the executable definition. Each node needs a canonical provider action, schema, credentials, retry and idempotency behavior; arrows must label data and control flow.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:action-plan-format",
+    "occurrences": [
+      "formats/formats/315"
+    ],
+    "name": "Action Plan Format",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=8wMaASip6JA",
+      "description": "A step-by-step guide derived from research or information, designed to facilitate execution, often using numbered steps and bullet points.",
+      "rebuild_hint": "Organize research or information into clear, actionable steps, using numbered lists for sequential actions and bullet points for details within each step."
+    },
+    "analyst_finding": "Convert findings into actions only when each step has an owner, prerequisite, evidence link, expected output and acceptance criterion. Numbered prose alone does not make research executable.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:video-editing-timeline",
+    "occurrences": [
+      "formats/formats/316"
+    ],
+    "name": "Video Editing Timeline",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=91jWc3SyOYI",
+      "description": "A standard video editing timeline interface showing multiple video and audio tracks, keyframes, and a preview window. It allows for precise control over animation and timing.",
+      "rebuild_hint": "Use a video editing software with a multi-track timeline, keyframe animation, and a live preview feature."
+    },
+    "analyst_finding": "Tracks, clips and keyframes require stable IDs, source-media lineage, timebase and nondestructive edit state. Preview playback is not render verification; exported media needs a separate acceptance check.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:terminal-ui",
+    "occurrences": [
+      "formats/formats/322"
+    ],
+    "name": "Terminal UI",
+    "kind": "component",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=94ZUXHTQzQg",
+      "description": "A user interface mimicking a command-line interface, typically with a dark background and monospaced text, showing commands, output, and progress indicators.",
+      "rebuild_hint": "Use a fixed-width font, a dark background with contrasting text color (e.g., green), and simulate command prompts and output. Implement a progress bar component for ongoing tasks."
+    },
+    "analyst_finding": "A terminal-looking component must not imply real execution. Label simulated output, and for live commands expose permissions, focus and keyboard behavior, progress source, cancellation, exit status and accessible status text.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-chat-with-media-output",
+    "occurrences": [
+      "formats/formats/360"
+    ],
+    "name": "AI Chat with Media Output",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=A-4O4-JUeEU",
+      "description": "A conversational interface where user text prompts lead to the generation and display of multiple video previews directly within the chat.",
+      "rebuild_hint": "Utilize a chat UI component. Integrate a media player or thumbnail component for displaying generated video results as interactive cards within the chat bubbles."
+    },
+    "analyst_finding": "Each media card should link to the generating request, prompt, model revision, seed, rights and review state. Generation completion and an inline preview do not establish that the media is correct or safe to publish.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:video-analysis-timeline-display",
+    "occurrences": [
+      "formats/formats/370"
+    ],
+    "name": "Video Analysis Timeline Display",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=ABAuLH5sKvo",
+      "description": "A visual layout pattern that combines a video timeline, extracted keyframes, and a synchronized, timestamped transcript to provide a comprehensive overview of video content. Includes indicators for scene changes.",
+      "rebuild_hint": "Combine a video player timeline with a series of image thumbnails (keyframes) extracted at regular intervals (e.g., every second). Integrate a scrollable text area for the video transcript, with timestamps linked to the timeline. Add visual cues (e.g., colored boxes) to highlight detected scene changes."
+    },
+    "analyst_finding": "Keyframes, scene boundaries and transcript segments need a shared timebase and derivation metadata. Distinguish automated detections from source transcript text and allow jumps back to the exact source interval.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:terminal-output-simulation",
+    "occurrences": [
+      "formats/formats/382"
+    ],
+    "name": "Terminal Output Simulation",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=A_eRHk62GOQ",
+      "description": "A visual format mimicking a command-line interface, displaying commands and their corresponding outputs with distinct text colors for different elements (e.g., command, model output, verdict).",
+      "rebuild_hint": "Use a dark background container with monospaced font. Implement text styling to differentiate command input (e.g., green), model responses (e.g., white), and verdict/status messages (e.g., red or green)."
+    },
+    "analyst_finding": "Color-coded terminal text is presentation, not execution evidence. Preserve explicit roles, command versus generated text, timestamps and status semantics, with labels that remain understandable without color.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:terminal-context-display",
+    "occurrences": [
+      "formats/formats/396"
+    ],
+    "name": "Terminal Context Display",
+    "kind": "section",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=B02zy3adeb0",
+      "description": "A terminal section showing detailed breakdown of token usage, including system prompts, tools, conversation, and specific files contributing to the context window.",
+      "rebuild_hint": "Use a terminal emulator with custom text rendering to display token usage statistics, file lists, and progress bars. Implement dynamic updates for token counts."
+    },
+    "analyst_finding": "Token totals should identify tokenizer, model, counting time and inclusion rules. File names and prompt categories can expose sensitive context, so access and redaction need explicit controls and stale counts must be labeled.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:two-wall-security-flow",
+    "occurrences": [
+      "formats/formats/421"
+    ],
+    "name": "Two-Wall Security Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=BUQb7kpmy7w",
+      "description": "A diagram illustrating a two-stage security process where data is first scanned and then actions are blocked before reaching the core model.",
+      "rebuild_hint": "Create a flow diagram with distinct \"walls\" or stages, showing data progression and potential blocking points, using icons and simple text labels."
+    },
+    "analyst_finding": "The diagram should identify the threat model, inputs inspected, detection limits and enforcement point for each wall. Scanning and action blocking need independent logs and fail-closed behavior where appropriate; the picture alone proves no protection.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-video-generation-flow",
+    "occurrences": [
+      "formats/formats/422"
+    ],
+    "name": "AI Video Generation Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=BWJKoN43jms",
+      "description": "A workflow for generating videos by uploading 'ingredient images' and providing a text prompt, resulting in cinematic 4K videos with audio.",
+      "rebuild_hint": "Design an interface for image upload, text prompt input, and a 'generate' action. Display generated videos in a gallery or grid format."
+    },
+    "analyst_finding": "Ingredient images require source and rights metadata, while the request needs prompt, model, parameters, cost and seed. Claims such as 4K, cinematic quality or audio must be verified on the resulting file rather than copied from the request.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-skill-definition",
+    "occurrences": [
+      "formats/formats/477"
+    ],
+    "name": "AI Skill Definition",
+    "kind": "component",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=D9roB1GejA4",
+      "description": "A simple text file (Markdown) used to define an AI skill with a specific message. The file is stored in a 'skills' directory.",
+      "rebuild_hint": "Create a Markdown file (e.g., SKILL_1.md) within a 'skills' directory. Inside the file, write the desired message or instruction for the AI skill."
+    },
+    "analyst_finding": "A Markdown instruction file is only prompt-like content until a publisher package, invocation contract and implementation are established. Keep instructions, manifests and code separate, and do not mark a generic SKILL_1.md as source-ready.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:technical-architecture-diagram",
+    "occurrences": [
+      "formats/formats/478"
+    ],
+    "name": "Technical Architecture Diagram",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=DBOovR23v4Y",
+      "description": "Diagrams showing system components, data flow, and security aspects using icons for machines, cloud, and messaging platforms, connected by arrows with labels.",
+      "rebuild_hint": "Use standard network/system diagramming tools (e.g., draw.io, Lucidchart) with icons for computers, cloud, and messaging apps. Connect with arrows and label data flow and features."
+    },
+    "analyst_finding": "Use typed nodes and labeled trust, network and data-flow boundaries tied to real component identifiers. Icons and arrows should not imply deployment, encryption or security properties that have not been verified.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:ai-skill-building",
+    "occurrences": [
+      "formats/formats/490"
+    ],
+    "name": "AI Skill Building",
+    "kind": "component",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=DOmkThbhIu0",
+      "description": "Creating reusable, structured 'skills' or 'to-do lists' within an AI to automate repeated tasks, avoiding manual copy-pasting of prompts.",
+      "rebuild_hint": "Identify repetitive AI tasks and explore the AI's capability to define and save custom 'skills' or structured prompt templates for reuse."
+    },
+    "analyst_finding": "A reusable task template needs a stable publisher identity, versioned instruction body, inputs, outputs, permissions, failure behavior and tests. Avoid treating a saved prompt or to-do list as an implemented skill.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:video-to-video-transformation-flow",
+    "occurrences": [
+      "formats/formats/498"
+    ],
+    "name": "Video-to-Video Transformation Flow",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=DsyI4SFOTOU",
+      "description": "A user uploads an existing video and provides a text prompt to transform elements within the video, such as changing characters, adding objects, or altering the environment.",
+      "rebuild_hint": "Implement a video upload component, a text input field for prompts, and an AI model integration that processes the video based on the prompt, outputting a transformed video. A comparison slider for before/after views would enhance usability."
+    },
+    "analyst_finding": "Preserve source-video rights, prompt, temporal masks, model revision and output lineage. A before-and-after slider helps review but cannot replace frame-level checks for continuity, unintended edits and audio changes.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:universal-search",
+    "occurrences": [
+      "formats/formats/546"
+    ],
+    "name": "Universal Search",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=Fv9KErKnAMg",
+      "description": "A search mechanism that allows users to find content across various connected applications and file types using natural language queries.",
+      "rebuild_hint": "Implement a federated search engine that indexes content from multiple sources. Use natural language processing (NLP) for query understanding and relevance ranking. Display results with rich previews and filtering options."
+    },
+    "analyst_finding": "Federated search should query sources under their original permissions, retain canonical item IDs and freshness, and show per-result provenance. Ranking must distinguish missing access from no match and avoid copying protected content into a new index without policy.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:visual-workflow-editor",
+    "occurrences": [
+      "formats/formats/551"
+    ],
+    "name": "Visual Workflow Editor",
+    "kind": "component",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+      "description": "A graphical user interface for building automation workflows by connecting nodes representing different actions or tools.",
+      "rebuild_hint": "Design a canvas with draggable, interconnected nodes. Each node represents an action or tool, with inputs and outputs. Include a sidebar for tool selection and settings."
+    },
+    "analyst_finding": "The editor is a projection of a typed, versioned workflow definition. Validate port compatibility, credentials, cycles and required settings, and provide execution traces and diffs so dragging nodes cannot silently change production behavior.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:video-content-analysis-report",
+    "occurrences": [
+      "formats/formats/558"
+    ],
+    "name": "Video Content Analysis Report",
+    "kind": "layout",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=GRaIt7d3hgo",
+      "description": "A structured text report generated by Claude, breaking down a video into sections like 'Full Transcript', 'Format' (category, flavor, why it works), 'Topic & Angle', 'Storytelling Structure' (with timestamps), 'Hook Analysis', and 'Visual Layout'. Each section uses bullet points and clear headings.",
+      "rebuild_hint": "Use a large language model to process video content (via transcript and visual analysis) and generate a multi-section report. Structure the report with distinct headings for Transcript, Format, Topic & Angle, Storytelling Structure, Hook Analysis, and Visual Layout, using bullet points for details and timestamps where applicable."
+    },
+    "analyst_finding": "Transcript-derived and visually derived claims need separate evidence pointers and confidence. Timestamps must link to source intervals; hook and storytelling judgments are analyst interpretations, not facts produced merely by formatting a report.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  },
+  {
+    "id": "format:timeline-integrated-ai-plugin",
+    "occurrences": [
+      "formats/formats/573"
+    ],
+    "name": "Timeline-integrated AI Plugin",
+    "kind": "flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/formats.json",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=H1hQFOV0LAI",
+      "description": "A workflow where AI-powered features are directly accessible and applied within a video editing software's timeline, allowing users to generate content, apply effects, and enhance footage without leaving the editor.",
+      "rebuild_hint": "Integrate AI models as effects or generators within a video editing software's plugin architecture, providing a UI that allows text prompts or parameter adjustments to be applied directly to timeline clips."
+    },
+    "analyst_finding": "A timeline plugin needs a verified publisher package, host-version compatibility, requested permissions, model and data destinations, and nondestructive edit semantics. Generated effects require preview and render checks before replacing source clips.",
+    "evidence_scope": "Analysis of the frozen extracted description and rebuild hint. No source-video viewing, visual reconstruction or runtime credit.",
+    "analysis_credit": 1
+  }
+]

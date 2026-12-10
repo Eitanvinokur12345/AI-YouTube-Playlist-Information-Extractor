@@ -329,3 +329,7 @@ Version-sensitive finding: `npm star` in the v10.9.4 manual marks a favorite. On
 ### Checkpoint after batch 076
 
 3469 of 42280 frozen IDs reconciled; 38811 open. Read 21 previously untouched archived prompt bodies. Three component records point back to the composite lead-generation request. No video, execution or software readiness credit. The separate playlist snapshot contains 55 distinct IDs from 100 exported rows, with no frozen video overlap.
+
+### Checkpoint after batch 077
+
+3499 of 42280 frozen IDs reconciled; 38781 open. Reviewed 30 previously untouched format records using their frozen descriptions and rebuild hints. Findings separate reusable structure from missing state, accessibility, provenance and failure contracts; no visual reconstruction or source-video credit. The Snowflake format was checked against Twitter's pinned implementation: its 10-bit machine field is split into 5 datacenter and 5 worker bits. The 31-file pinned package, exact entry-point digest, data and OS limits are recorded in subsequent/077-snowflake-publisher.json with zero additional frozen-analysis credit. Static review found an HTTP curl bootstrap in sbt and Ruby eval in a log parser; ClamAV was unavailable and no code was executed. The subsequent playlist snapshot still contains 2245 unique IDs with four frozen overlaps, and its monitor now records page count, duplicate occurrences, inaccessible entries and the four-retry backoff policy on future snapshots.

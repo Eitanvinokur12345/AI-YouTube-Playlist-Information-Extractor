@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "tool:opencut",
+    "occurrences": [
+      "elements_index/elements/7134",
+      "tools/tools/153"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "OpenCut",
+      "slug": "opencut",
+      "company": "OpenCut",
+      "category": "video creation",
+      "open_source": true,
+      "description": "A free, open-source (MIT) CapCut-alternative video editor for web, desktop, and mobile: timeline editing, trim, text, captions, effects, and no-watermark export. Supports an API, third-party plugins, an MCP server for AI-agent integration, headless mode, and automatic batch rendering, so AI-generated content (e.g. from Higgsfield) can be piped directly onto the timeline.",
+      "source_url": "https://github.com/OpenCut-app/OpenCut",
+      "homepage": "https://opencut.app",
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The record combines a video editor with API, plugin, MCP, headless and batch-rendering claims. A GitHub repository establishes a lead but not that every surface exists in one stable release; pin the exact web, desktop and mobile packages and verify media imports, codec binaries, plugin trust, filesystem reach, export paths and whether agent control can perform destructive timeline changes.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:posthog",
+    "occurrences": [
+      "elements_index/elements/7136",
+      "tools/tools/155"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "PostHog",
+      "slug": "posthog",
+      "company": "PostHog",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Open-source product analytics platform for tracking user journeys, events, and conversion funnels in web and mobile applications.",
+      "source_url": "https://www.youtube.com/watch?v=3MHWYCsHkpE",
+      "homepage": "https://posthog.com",
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "PostHog is a broad analytics platform rather than one small tool. Self-hosting does not by itself guarantee data ownership: deployments still ingest identifiers, events, recordings and feature-flag data and may call external services. Readiness requires a pinned edition, deployment manifest, client SDKs, retention/redaction settings, supported OS or container target and a scoped package scan.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:agent-skills",
+    "occurrences": [
+      "elements_index/elements/7144",
+      "tools/tools/163"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "agent-skills (Addy Osmani)",
+      "slug": "agent-skills",
+      "company": "Addy Osmani / Google (personal open-source)",
+      "category": "agents",
+      "open_source": true,
+      "description": "A 23-file open-source SKILL.md library by Google's Addy Osmani covering a complete AI agent workflow including doubt-driven self-checking, context engineering, and coding patterns. Works across Claude Code, Gemini CLI, and OpenCode.",
+      "source_url": "https://github.com/addyosmani/agent-skills",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The publisher repository is a cross-host package of Markdown skills, agent personas, commands, manifests, hooks and validation scripts. At the reviewed revision the Codex manifest describes 25 workflows, not the frozen row's 23-file characterization. Skills can read and write repositories and recommend external commands; host permissions still govern execution. Pinned package, representative skill and manifests, complete static text scope, OS notes and data boundaries are recorded in publisher_review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "Addy Osmani",
+      "repository": "https://github.com/addyosmani/agent-skills",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "revision_tree_url": "https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "revision_archive_url": "https://github.com/addyosmani/agent-skills/archive/57d90c8b288b6d87787e6451f24af6e095ef4488.tar.gz",
+      "git_archive_sha256": "4d890ee0e96c72cfe406fd27558e850d3f067a03c3b5ffde23c537021f31f281",
+      "artifacts": [
+        {
+          "type": "codex_plugin_manifest",
+          "path": ".codex-plugin/plugin.json",
+          "direct_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/57d90c8b288b6d87787e6451f24af6e095ef4488/.codex-plugin/plugin.json",
+          "sha256": "603988416d0052a8679bbad8881d15019c275b4c1d4135e09f82971f88441761"
+        },
+        {
+          "type": "claude_plugin_manifest",
+          "path": ".claude-plugin/plugin.json",
+          "direct_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude-plugin/plugin.json",
+          "sha256": "1589b0c4c29acfde8e4864d846a721d957fa5bd185a7f695de5812ebf1e621ff"
+        },
+        {
+          "type": "skill_and_prompt_instructions",
+          "path": "skills/context-engineering/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/context-engineering/SKILL.md",
+          "sha256": "aaa46e0956c9c46a303772134fde44aab75db05a36b851b0b72526fb545650a7"
+        },
+        {
+          "type": "agent_prompt",
+          "path": "agents/security-auditor.md",
+          "direct_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/security-auditor.md",
+          "sha256": "66a3f68f1c691b600ddb44e88afb138e239d0572df37be84e1f9a427c887dd0a"
+        },
+        {
+          "type": "shell_hook",
+          "path": "hooks/session-start.sh",
+          "direct_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/57d90c8b288b6d87787e6451f24af6e095ef4488/hooks/session-start.sh",
+          "sha256": "eae078f6903521b54bf0af382ff2a0c395eb9bc1e314bea7047fe03051cfc617"
+        },
+        {
+          "type": "validation_code",
+          "path": "scripts/validate-skills.js",
+          "direct_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/57d90c8b288b6d87787e6451f24af6e095ef4488/scripts/validate-skills.js",
+          "sha256": "29c71e4004a379100b36bf5096bf2deac9d929940988d3c0c6c7a9e91f29d56b"
+        }
+      ],
+      "scan_scope": {
+        "tracked_entries": 290,
+        "regular_text_files_scanned_under_1_mib": 289,
+        "symlinks_skipped": 1,
+        "binary_files_skipped": 0,
+        "files_over_1_mib_skipped": 0,
+        "method": "Static case-insensitive regex indicator scan over every tracked regular text file under 1 MiB. The .opencode/skills symlink was recorded but not followed as a second copy.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 15,
+            "lines": 38
+          },
+          "network": {
+            "files": 63,
+            "lines": 170
+          },
+          "credentials_or_secrets": {
+            "files": 67,
+            "lines": 260
+          },
+          "deletion": {
+            "files": 45,
+            "lines": 80
+          },
+          "dynamic_execution": {
+            "files": 3,
+            "lines": 4
+          }
+        }
+      },
+      "os": "Skills are portable Markdown, while validation scripts require Node 24 in CI and shell hooks require a compatible shell. Publisher CI says validators are exercised on Ubuntu, macOS and Windows; host-specific adapters determine actual compatibility.",
+      "data_handling": "Skills and personas can read project files and instruct the host to edit, test, commit or use browser tooling. The package itself is local source, but selected host models and MCP tools determine remote transmission. Some instructions invoke pinned npx tools or Chrome DevTools; repository data, test output and browser state can enter agent context.",
+      "malware_check": "No malware clearance. Static indicators were counted across 289 regular text files; the symlink was not traversed twice. No Node scripts, hooks, external commands, dependencies, agent hosts or AV engine were executed. Indicator hits include instructional examples and tests and require context-specific review.",
+      "readiness_interpretation": "Exact publisher package, skills, prompts, manifests, hooks and validation code are revision-pinned and integrity-addressed. Host permissions and referenced external tools remain separately untrusted."
+    }
+  },
+  {
+    "id": "tool:shadcn-improve",
+    "occurrences": [
+      "elements_index/elements/7146",
+      "tools/tools/165"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "shadcn/improve",
+      "slug": "shadcn-improve",
+      "company": "shadcn",
+      "category": "code",
+      "open_source": true,
+      "description": "An open-source Claude Code skill by shadcn that implements a tiered model workflow: a frontier model audits the codebase across nine quality dimensions and generates self-contained execution plans with verification gates, then cheaper models carry out the implementation. Installed via `npx skills add shadcn/improve`.",
+      "source_url": "https://github.com/shadcn/improve",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The package is a planning and audit skill, not a general autonomous implementation system. Its core skill restricts itself to plan files, but an execute variant can dispatch another agent in a worktree and an optional flag can publish GitHub issues. The exact SKILL.md, references and plugin manifest are pinned and fully text-scanned in publisher_review; repository secrets, public issue disclosure and executor writes remain trust boundaries.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "shadcn",
+      "repository": "https://github.com/shadcn/improve",
+      "revision": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
+      "revision_tree_url": "https://github.com/shadcn/improve/tree/cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
+      "revision_archive_url": "https://github.com/shadcn/improve/archive/cac56e1ebd3c279aa9153616cfeac7b174ab90f9.tar.gz",
+      "git_archive_sha256": "9aa4067c152f18270a220b01dce8d83da9e5a8f30cd264f3a2ad30eedc1d14b1",
+      "artifacts": [
+        {
+          "type": "plugin_manifest",
+          "path": ".claude-plugin/plugin.json",
+          "direct_url": "https://raw.githubusercontent.com/shadcn/improve/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/.claude-plugin/plugin.json",
+          "sha256": "042e87feadbad50a7d8b9b5fb4a066bd2edfa9b64226608c8643b314d4ca0cda"
+        },
+        {
+          "type": "skill_and_prompt_instructions",
+          "path": "skills/improve/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/shadcn/improve/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/skills/improve/SKILL.md",
+          "sha256": "1599aa29e9b16424cb767779efac53fa56e3f38be92dff4ac587393a1ad5070a"
+        },
+        {
+          "type": "audit_prompt_reference",
+          "path": "skills/improve/references/audit-playbook.md",
+          "direct_url": "https://raw.githubusercontent.com/shadcn/improve/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/skills/improve/references/audit-playbook.md",
+          "sha256": "587c1b927070f3c28139ad95ac34cc21a7da32618cfeb966cb774e58a865d4c8"
+        },
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/shadcn/improve/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/README.md",
+          "sha256": "cd5d80a2ebf109380c54875cbcc33298071f91fa2e26f7ca4ffa300ea1e92ef1"
+        }
+      ],
+      "scan_scope": {
+        "tracked_files": 10,
+        "text_files_scanned_under_1_mib": 10,
+        "binary_files_skipped": 0,
+        "files_over_1_mib_skipped": 0,
+        "method": "Complete static regex indicator scan of all tracked package files.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 0,
+            "lines": 0
+          },
+          "network": {
+            "files": 3,
+            "lines": 6
+          },
+          "credentials_or_secrets": {
+            "files": 5,
+            "lines": 12
+          },
+          "deletion": {
+            "files": 1,
+            "lines": 1
+          },
+          "dynamic_execution": {
+            "files": 0,
+            "lines": 0
+          }
+        }
+      },
+      "os": "Text-only Claude plugin with no bundled executable. Its optional workflows assume git, GitHub CLI and an agent host capable of subagents and worktrees; OS support follows those tools.",
+      "data_handling": "Reads code, repository metadata and project documentation, writes plans under plans/ or advisor-plans/, and can send scoped context to parallel model agents. Optional execute uses an isolated worktree; optional --issues publishes plans to GitHub after visibility checks. Secret values are explicitly prohibited from output.",
+      "malware_check": "All ten tracked text files were statically scanned. There are no bundled binaries or dependencies. The skill was not invoked, no repository was audited, no subagent or worktree was created, no GitHub issue was published and no AV engine was used.",
+      "readiness_interpretation": "Exact publisher SKILL.md, references and plugin manifest are retrievable and integrity-addressed. Safety still depends on the host obeying prompt restrictions and on separately trusted executor agents."
+    }
+  },
+  {
+    "id": "tool:appflowy",
+    "occurrences": [
+      "elements_index/elements/7195",
+      "tools/tools/214"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "AppFlowy",
+      "slug": "appflowy",
+      "company": "AppFlowy Inc.",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Open-source Notion replacement for notes, wikis, and project management — self-hostable with full data ownership and AI features.",
+      "source_url": "https://www.youtube.com/watch?v/zoGiSJ_ZAsQ",
+      "homepage": "https://appflowy.io",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The row describes AppFlowy as a self-hosted Notion replacement with full ownership and AI. Those are deployment-dependent claims: sync, collaboration, authentication, AI providers and mobile clients can still transmit content. Pin the exact client/server releases and inspect storage encryption, telemetry, migrations, model endpoints, backups and platform signing before treating self-hosting as a privacy guarantee.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:botpress",
+    "occurrences": [
+      "elements_index/elements/7197",
+      "tools/tools/216"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Botpress",
+      "slug": "botpress",
+      "company": "Botpress",
+      "category": "agents",
+      "open_source": false,
+      "description": "Dedicated chatbot builder platform with drag-and-drop flow editor, suitable for building conversational bots for customer support and lead capture.",
+      "source_url": "https://www.youtube.com/watch?v=5MmToIaVvFc",
+      "homepage": "https://botpress.com",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The GitHub organization repository does not automatically establish that the current hosted drag-and-drop product is open source or matches the described feature set. Separate any historical SDK/runtime from Botpress Cloud, then verify official builder access, channel integrations, lead data, conversation retention, credentials, webhook writes and export/hosting terms.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:claude-of-duty",
+    "occurrences": [
+      "elements_index/elements/7202",
+      "tools/tools/221"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Claude of Duty",
+      "slug": "claude-of-duty",
+      "company": "Matt Shumer",
+      "category": "agents",
+      "open_source": true,
+      "description": "A browser-playable first-person shooter (~55,000 lines) built entirely by a fleet of AI coding agents with zero binary asset files — every texture and sound is generated procedurally by code rather than loaded from image/audio files.",
+      "source_url": "https://www.youtube.com/watch?v=5y8u0QkJPWs",
+      "homepage": "https://explainx.ai/blog/claude-of-duty",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "This is a demonstration game repository and an AI-development provenance claim, not a reusable coding tool. Verify the pinned source, license, generated-code history and build chain before repeating the '55,000 lines' or 'zero binary assets' claims; browser code can still fetch assets or execute third-party dependencies even when the repository stores no media binaries.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:design-motion-principles-kyle-zen",
+    "occurrences": [
+      "elements_index/elements/7204",
+      "tools/tools/223"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Design Motion Principles (Kyle Zen)",
+      "slug": "design-motion-principles-kyle-zen",
+      "company": null,
+      "category": "design",
+      "open_source": false,
+      "description": "A Claude skill combining UI/UX design philosophies from three leading designers into one motion framework that audits and fixes design problems.",
+      "source_url": "https://www.youtube.com/watch?v=0jnKJerpEWc",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The publisher package is a text skill with separate create and audit workflows, design references and self-contained HTML report templates. Audit mode reads project code and writes motion-audits HTML, then attempts to open a browser; create mode may modify UI code through the host. The exact package and workflow digests, complete scan, cross-platform browser-open behavior and data notes are recorded in publisher_review. Named designers are inspiration, not publisher endorsements.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "Kyle Zantos",
+      "repository": "https://github.com/kylezantos/design-motion-principles",
+      "revision": "4a9ca879f24a361f4dca4174fe2da0f67b5ddee3",
+      "revision_tree_url": "https://github.com/kylezantos/design-motion-principles/tree/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3",
+      "revision_archive_url": "https://github.com/kylezantos/design-motion-principles/archive/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3.tar.gz",
+      "git_archive_sha256": "6ed57c7dac664b6e50c1468e86642619bf6630190c48d59ce5f892d237e53542",
+      "artifacts": [
+        {
+          "type": "skill_and_prompt_instructions",
+          "path": "skills/design-motion-principles/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/kylezantos/design-motion-principles/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3/skills/design-motion-principles/SKILL.md",
+          "sha256": "599f42dbf011df38f3fcaf1497533af447d91cf97443b92439455af103c25b2e"
+        },
+        {
+          "type": "audit_workflow_prompt",
+          "path": "skills/design-motion-principles/workflows/audit.md",
+          "direct_url": "https://raw.githubusercontent.com/kylezantos/design-motion-principles/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3/skills/design-motion-principles/workflows/audit.md",
+          "sha256": "a570e7e112781b949da9ce5c1b3934b7c8a3128cc9cb96198293959e97a64d68"
+        },
+        {
+          "type": "create_workflow_prompt",
+          "path": "skills/design-motion-principles/workflows/create.md",
+          "direct_url": "https://raw.githubusercontent.com/kylezantos/design-motion-principles/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3/skills/design-motion-principles/workflows/create.md",
+          "sha256": "8560fdf2476eeb783b7cf70feb750f5ab743fa644bb0d486388b762868785282"
+        },
+        {
+          "type": "accessibility_reference",
+          "path": "skills/design-motion-principles/references/accessibility.md",
+          "direct_url": "https://raw.githubusercontent.com/kylezantos/design-motion-principles/4a9ca879f24a361f4dca4174fe2da0f67b5ddee3/skills/design-motion-principles/references/accessibility.md",
+          "sha256": "1cb43ec768e800e31b8017d90a0ba0c050e3bc94d027cb2cac32c4b4834f1c0d"
+        }
+      ],
+      "scan_scope": {
+        "tracked_files": 18,
+        "text_files_scanned_under_1_mib": 18,
+        "binary_files_skipped": 0,
+        "files_over_1_mib_skipped": 0,
+        "method": "Complete static regex indicator scan of every tracked package file, including HTML templates.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 0,
+            "lines": 0
+          },
+          "network": {
+            "files": 6,
+            "lines": 16
+          },
+          "credentials_or_secrets": {
+            "files": 4,
+            "lines": 21
+          },
+          "deletion": {
+            "files": 0,
+            "lines": 0
+          },
+          "dynamic_execution": {
+            "files": 0,
+            "lines": 0
+          }
+        }
+      },
+      "os": "Text skill for agent hosts. Audit output includes platform-specific browser-open commands for macOS, Linux and Windows with a manual fallback. UI implementation targets web/app stacks and must be tested in the target environment.",
+      "data_handling": "Reads audited project UI code and may generate or modify motion code through the host. Default audit writes a self-contained HTML report under motion-audits/ and opens it locally; the report template references Google Fonts CDN but has system fallbacks. No package service or credential store is bundled.",
+      "malware_check": "All 18 tracked text and HTML files were statically scanned. No dependency, binary or install script is bundled. The skill did not read a user project, write a report, open a browser or execute agent-generated UI code, and no AV engine was used.",
+      "readiness_interpretation": "Exact publisher skill, workflow prompts, references and complete package are revision-pinned and integrity-addressed. Generated UI still requires independent accessibility, performance and visual testing."
+    }
+  },
+  {
+    "id": "tool:glm-5-1",
+    "occurrences": [
+      "elements_index/elements/7209",
+      "tools/tools/228"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GLM 5.1",
+      "slug": "glm-5-1",
+      "company": "ZhipuAI",
+      "category": "code",
+      "open_source": true,
+      "description": "Open-source AI model under MIT license by ZhipuAI; beats GPT-4 (57.7) and Claude Opus 4.6 (57.3) on SweBench Pro software engineering benchmark with a score of 58.4. Weights available on Hugging Face for local deployment and fine-tuning.",
+      "source_url": "https://www.youtube.com/watch?v=0T3xgE_diIw",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The linked THUDM/GLM repository is a family-level location, not exact proof of a GLM 5.1 release, MIT weights or the quoted SWE-bench Pro scores. Pin the publisher model card, weight commit, tokenizer, license and evaluation harness/results; the comparison names and scores require a reproducible dated benchmark, and local deployment requirements must be separated from hosted API data handling.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:motionsites-ai",
+    "occurrences": [
+      "elements_index/elements/7228",
+      "tools/tools/247"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Motionsites AI",
+      "slug": "motionsites-ai",
+      "company": null,
+      "category": "design",
+      "open_source": false,
+      "description": "⚡ MotionSites Prompts Collection\n\n The absolute largest open-source collection of production-ready, hyper-fidelity AI web design prompts — 661 prompts and growing. (LICENSE)\n (https://github.com/nomaan5541/motionsites-prompt-collection/stargazers)\n (https://github.com/nomaan5541/motionsites-prompt-collection/network/members)\n (https://github.com/nomaan5541/motionsites-prompt-collection/issues)\n (CONTRIBUTING.md)\n\n661 free, production-ready AI prompts that generate stunning landing pages, hero se",
+      "source_url": "https://www.youtube.com/watch?v=sL5HG4a8DDA",
+      "homepage": "https://motionsites.ai",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The repository is described as a prompt collection, while the row name makes it sound like an AI product. Preserve the prompt texts separately from any executable tool identity, verify the actual prompt count at a pinned revision and inspect license/provenance for templates and brand examples. Prompt availability is not evidence that generated sites are production-ready or accessible.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:nvidia-eagle2",
+    "occurrences": [
+      "elements_index/elements/7230",
+      "tools/tools/249"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "NVIDIA Eagle2",
+      "slug": "nvidia-eagle2",
+      "company": "NVIDIA",
+      "category": "image creation",
+      "open_source": true,
+      "description": "NVIDIA's open-source computer vision model that predicts entire bounding boxes in parallel instead of token-by-token, achieving up to 10x faster object detection than models like Qwen3-VL. Trained on over 100 million queries and hundreds of millions of bounding boxes; available on Hugging Face and GitHub.",
+      "source_url": "https://www.youtube.com/watch?v=E2-e_AkT56g",
+      "homepage": "https://developer.nvidia.com",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The URL is NVIDIA's whole GitHub organization and cannot identify exact Eagle2 model bytes. Pin the publisher model repository and Hugging Face revision, weights, code, dataset statement and license, then reproduce the detection benchmark and hardware conditions. Training-query counts and a 10x speed claim are not validated by an organization homepage.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:superpowers-for-ai-agents",
+    "occurrences": [
+      "elements_index/elements/7240",
+      "tools/tools/259"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Superpowers for AI Agents (obra/superpowers)",
+      "slug": "superpowers-for-ai-agents",
+      "company": null,
+      "category": "code",
+      "open_source": true,
+      "description": "A framework designed to make AI code like a senior developer, covering TDD, debugging, planning, and execution.",
+      "source_url": "https://www.youtube.com/watch?v=7eZ2Qg6jUbU",
+      "homepage": "https://superpowers.ai",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The record describes a workflow framework in one sentence. Although it names a plausible publisher repository, this batch did not re-pin or rescan the package; readiness must attach exact skill files, plugin manifests and any hooks or scripts, distinguish prompt guidance from executable helpers, and report host permissions, OS and project-data exposure.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:anthropic-marketing-plugin",
+    "occurrences": [
+      "elements_index/elements/7249",
+      "tools/tools/268"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Anthropic Marketing Plugin",
+      "slug": "anthropic-marketing-plugin",
+      "company": "Anthropic",
+      "category": "marketing",
+      "open_source": false,
+      "description": "Claude Code Plugins Directory\n\nA curated directory of high-quality plugins for Claude Code. > ⚠️ Important: Make sure you trust a plugin before installing, updating, or using it. Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended or that they won't change.",
+      "source_url": "https://www.youtube.com/watch?v=ACwHpJZOZB4",
+      "homepage": "https://www.anthropic.com",
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The source points to a directory of official and third-party Claude plugins, not directly to one marketing package revision. Locate the exact marketing subdirectory and pin its manifest, skills, commands, MCP servers and scripts. Anthropic's own warning means directory inclusion is not security verification; credentials, external services and write actions require package-specific review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:chatgpt-sites",
+    "occurrences": [
+      "elements_index/elements/7254",
+      "tools/tools/273"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "ChatGPT Sites",
+      "slug": "chatgpt-sites",
+      "company": "OpenAI",
+      "category": "design",
+      "open_source": false,
+      "description": "A website-builder feature inside ChatGPT that generates and hosts a live, shareable site from a single text prompt — no code required, aimed at quick brand/landing pages.",
+      "source_url": "https://www.youtube.com/watch?v=mgyPwYfemz4",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The row describes a hosted ChatGPT feature, while a GitHub repository link suggests a separable implementation. Verify that the repository is the publisher original for the shipped Sites feature, pin its license and deployment code, and distinguish local source from OpenAI hosting. Site prompts, uploaded assets, published content, analytics, custom domains and deletion behavior need explicit data terms.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:codeburn-claude-plugin",
+    "occurrences": [
+      "elements_index/elements/7257",
+      "tools/tools/276"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Codeburn",
+      "slug": "codeburn-claude-plugin",
+      "company": null,
+      "category": "code",
+      "open_source": true,
+      "description": "See where your AI spend goes. If CodeBurn shows you something your bill never did,  star the repo  so other developers find it, and consider  sponsoring  to keep 36 integrations honest. Desktop  \n        \n         \n         \n         \n         \n         \n         \n     \n     \n       Web  \n        \n       npx codeburn web \n     \n   \n   \n     \n       Terminal  \n        \n       npx codeburn \n     \n     \n       macOS Menubar  \n        \n       codeburn menubar \n     \n   \n \n\n  Four surfaces, one sourc",
+      "source_url": "https://www.youtube.com/watch?v=k9ITfjnNAok",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The extracted description is a truncated README fragment listing desktop, web, terminal and menu-bar surfaces. Pin the exact release and inspect how each integration discovers local AI usage, which log and billing files it reads, whether prompts or credentials are parsed, what is sent remotely and how updates are signed. A repository star request is not product evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:glm-5",
+    "occurrences": [
+      "elements_index/elements/7261",
+      "tools/tools/280"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GLM-5",
+      "slug": "glm-5",
+      "company": "Tsinghua University",
+      "category": "productivity",
+      "open_source": false,
+      "description": "GLM-5 is an AI language model by Tsinghua University, covered in a comprehensive comparison of all major LLMs as of 2026.",
+      "source_url": "https://www.youtube.com/watch?v=9UpLmjlDgPg",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The generic THUDM/GLM repository does not prove the exact GLM-5 identity or the broad comparison claimed by the row. Require a dated model card, weight and tokenizer revisions, license, API identifier, context and hardware limits, plus the underlying comparison methodology; do not merge GLM-5 with GLM 5.1 without publisher evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:headroom-claude-plugin",
+    "occurrences": [
+      "elements_index/elements/7269",
+      "tools/tools/288"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Headroom (Claude Code plugin)",
+      "slug": "headroom-claude-plugin",
+      "company": null,
+      "category": "code",
+      "open_source": true,
+      "description": "██╗  ██╗███████╗ █████╗ ██████╗ ██████╗  ██████╗  ██████╗ ███╗   ███╗\n  ██║  ██║██╔════╝██╔══██╗██╔══██╗██╔══██╗██╔═══██╗██╔═══██╗████╗ ████║\n  ███████║█████╗  ███████║██║  ██║██████╔╝██║   ██║██║   ██║██╔████╔██║\n  ██╔══██║██╔══╝  ██╔══██║██║  ██║██╔══██╗██║   ██║██║   ██║██║╚██╔╝██║\n  ██║  ██║███████╗██║  ██║██████╔╝██║  ██║╚██████╔╝╚██████╔╝██║ ╚═╝ ██║\n  ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝\n              The context compression layer for AI agents\n  \n\n  60–95%",
+      "source_url": "https://www.youtube.com/watch?v=k9ITfjnNAok",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The frozen text is mostly banner art and an uncontextualized 60–95% compression claim. A source repository is only a lead: pin the plugin manifest and implementation, reproduce quality and token savings, and inspect whether prompts, tool results or code are persisted or sent to a service. Compression can remove security or acceptance context, so preservation tests are required.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:localsend",
+    "occurrences": [
+      "elements_index/elements/7274",
+      "tools/tools/293"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LocalSend",
+      "slug": "localsend",
+      "company": "Community",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Free open-source cross-platform AirDrop alternative for sending files between devices locally without internet — works on Windows, Mac, Linux, iOS, Android.",
+      "source_url": "https://www.youtube.com/watch?v/zoGiSJ_ZAsQ",
+      "homepage": "https://localsend.org",
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "LocalSend has a plausible cross-platform publisher repository, but 'without internet' does not mean risk-free transfer. Pin each desktop/mobile release and verify LAN discovery, transport encryption, device approval, filename/path sanitization, overwrite behavior, firewall permissions and update signing. No package scan was completed in this batch, so readiness remains zero.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:social-media-post-generation",
+    "occurrences": [
+      "elements_index/elements/7284",
+      "tools/tools/303"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Social media post generation",
+      "slug": "social-media-post-generation",
+      "company": null,
+      "category": "social",
+      "open_source": false,
+      "description": "Social Media Post Generator\n\nSocial Media Post Generator is an AI-powered tool that helps you create engaging and platform-optimized social media content. With support for multiple platforms and customization options, it streamlines your social media content creation process. Built with Next.js and cutting-edge AI technology, this open-source template enables developers to create an AI-powered social media content generator.",
+      "source_url": "https://www.youtube.com/watch?v=7YUTjb27Mto",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "This is an open-source Next.js template, not a verified hosted service. Pin the application and dependency lock, identify the configured model provider and environment secrets, and inspect prompt/content transmission, platform-specific claims, image handling, persistence and rate limits. Generated marketing text still requires human review and platform policy compliance.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:upscayl",
+    "occurrences": [
+      "elements_index/elements/7285",
+      "tools/tools/304"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Upscayl",
+      "slug": "upscayl",
+      "company": "Community",
+      "category": "image creation",
+      "open_source": true,
+      "description": "Free open-source AI-powered image upscaler that enhances photo resolution locally, replacing paid alternatives like Topaz Gigapixel.",
+      "source_url": "https://www.youtube.com/watch?v/zoGiSJ_ZAsQ",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The row's local-upscaling claim needs a pinned desktop release, model weights and backend packages. Verify model download endpoints, GPU drivers, telemetry, update signatures, temporary image storage and supported OS/architecture; local inference reduces upload exposure but does not automatically cover installers, plugins or downloaded models.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:gbrain",
+    "occurrences": [
+      "elements_index/elements/7301",
+      "tools/tools/320"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GBrain",
+      "slug": "gbrain",
+      "company": "Garry Tan (Y Combinator)",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Garry Tan's personal AI second brain, open-sourced on GitHub. Automatically links people, projects, and companies mentioned in notes, and runs nightly cleanup passes to connect dots across the knowledge base.",
+      "source_url": "https://www.youtube.com/watch?v=GX2b7WvtNVg",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 4
+    },
+    "analyst_finding": "A personal second-brain system processes highly sensitive notes about people, projects and companies. Pin the exact repository and inspect ingestion, embeddings/model providers, nightly schedulers, database and backups, deletion and access control before use. 'Open-sourced' does not establish that all services are local or that inferred relationship links are accurate.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:handdraw-story-video",
+    "occurrences": [
+      "elements_index/elements/7307",
+      "tools/tools/326"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "HandDraw Story Video",
+      "slug": "handdraw-story-video",
+      "company": null,
+      "category": "video creation",
+      "open_source": true,
+      "description": "Handdraw Story Video\n\n把 7–9 幅手绘故事母图制作成 35–45 秒竖屏短视频：先从左到右显现黑白线稿，再沿相同方向逐步填入低饱和色彩。项目包含故事配置校验、线稿提取、HyperFrames 页面生成，以及可安装的 Codex Skill。\n\n \n\n新手直接看：中文使用方法(docs/usage.md) · 生图模型接入(docs/image-generation.md) · 固定画风提示词(docs/prompts.md)\n\n想直接按主题批量生成：一键成片配置(config.example.json)\n\n 特点\n\n- 默认 40 秒、720×960、30 fps，适合竖屏平台\n- 每幕使用一张独立彩色母图，本地提取完全对齐的线稿\n- 线稿和颜色统一从左向右推进，不重复调用生图模型\n- 支持可选故事字幕和画面内道具文字\n- 自动检查时长、重复素材、字幕行数与字号范围\n- 不绑定生图服务、音乐来源或私有 API\n\n 环境要求\n\n- Python 3.10+\n- Node.js 18+\n- FFmpeg\n- HyperFrames(https://www.npmjs",
+      "source_url": "https://www.youtube.com/watch?v=z8Y50ZjL8Cs",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 4
+    },
+    "analyst_finding": "The publisher package contains a SKILL.md, agent manifest, prompts, Python builders and example media. It derives line art locally and renders via local Python, Node, FFmpeg and HyperFrames, but the optional one-click path can upload reference images and prompts to Atlas Cloud or another configured image API. Exact package and artifact digests, complete text scope, skipped binary examples, OS requirements and data paths are recorded in publisher_review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "xiejunjie524",
+      "repository": "https://github.com/xiejunjie524/handdraw-story-video",
+      "revision": "13bd9dc3cf77c0144404d8db79d72a1e5075374e",
+      "revision_tree_url": "https://github.com/xiejunjie524/handdraw-story-video/tree/13bd9dc3cf77c0144404d8db79d72a1e5075374e",
+      "revision_archive_url": "https://github.com/xiejunjie524/handdraw-story-video/archive/13bd9dc3cf77c0144404d8db79d72a1e5075374e.tar.gz",
+      "git_archive_sha256": "13efb04a6c082184363215d7e3cc0d6dddcb27f2ad5d59f45d6af0df3e8e60aa",
+      "artifacts": [
+        {
+          "type": "skill_and_prompt_instructions",
+          "path": "SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/xiejunjie524/handdraw-story-video/13bd9dc3cf77c0144404d8db79d72a1e5075374e/SKILL.md",
+          "sha256": "670858bca81d38abede28f22072feafd9b6c147ab64675ac5a069d6305b1710c"
+        },
+        {
+          "type": "agent_manifest",
+          "path": "agents/openai.yaml",
+          "direct_url": "https://raw.githubusercontent.com/xiejunjie524/handdraw-story-video/13bd9dc3cf77c0144404d8db79d72a1e5075374e/agents/openai.yaml",
+          "sha256": "e021254ae256feea31de04a79ef3e2121ca399934b17e0e0156755e1857bc80a"
+        },
+        {
+          "type": "dependency_manifest",
+          "path": "requirements.txt",
+          "direct_url": "https://raw.githubusercontent.com/xiejunjie524/handdraw-story-video/13bd9dc3cf77c0144404d8db79d72a1e5075374e/requirements.txt",
+          "sha256": "d1c3c7e8576b8f743e993d53a4f5f6bb25b7cd8b9a086ab675965ceec2043ac3"
+        },
+        {
+          "type": "implementation_code",
+          "path": "scripts/one_click.py",
+          "direct_url": "https://raw.githubusercontent.com/xiejunjie524/handdraw-story-video/13bd9dc3cf77c0144404d8db79d72a1e5075374e/scripts/one_click.py",
+          "sha256": "e2bc246fce2c8010f83ea27e6bd7bfab667b0834f25464a8c61fa73133fc2ca0"
+        },
+        {
+          "type": "implementation_code",
+          "path": "scripts/build_story.py",
+          "direct_url": "https://raw.githubusercontent.com/xiejunjie524/handdraw-story-video/13bd9dc3cf77c0144404d8db79d72a1e5075374e/scripts/build_story.py",
+          "sha256": "a9ccf281e359ea03577f9f76ab73848f43bfcf2dc952bfcc0584cbf9dcedef0d"
+        },
+        {
+          "type": "prompt_template",
+          "path": "templates/style-prompt.txt",
+          "direct_url": "https://raw.githubusercontent.com/xiejunjie524/handdraw-story-video/13bd9dc3cf77c0144404d8db79d72a1e5075374e/templates/style-prompt.txt",
+          "sha256": "bf75387cc1dcff0228c0d371a03a5b435b16dfccac01a0b7d87e96d92b5187eb"
+        }
+      ],
+      "scan_scope": {
+        "tracked_files": 25,
+        "text_files_scanned_under_1_mib": 20,
+        "binary_files_skipped": 5,
+        "files_over_1_mib_skipped": 0,
+        "method": "Static case-insensitive regex indicator scan of every tracked text file under 1 MiB; five example image files were excluded from text scanning.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 1,
+            "lines": 4
+          },
+          "network": {
+            "files": 6,
+            "lines": 22
+          },
+          "credentials_or_secrets": {
+            "files": 5,
+            "lines": 25
+          },
+          "deletion": {
+            "files": 0,
+            "lines": 0
+          },
+          "dynamic_execution": {
+            "files": 0,
+            "lines": 0
+          }
+        }
+      },
+      "os": "Publisher instructions require Python 3.10+, Node 18+, FFmpeg and HyperFrames and include Windows PowerShell plus macOS/Linux commands. The agent skill assumes terminal, filesystem and optional network access.",
+      "data_handling": "Local scripts read story JSON and images, derive line art, create HTML and media outputs and invoke rendering tools. Optional image-generation configuration uses API keys and may upload local reference images to Atlas Cloud before generation. Outputs, configuration and API credentials reside in local project paths unless the chosen provider receives them.",
+      "malware_check": "No malware clearance. All 20 tracked text files were statically scanned; five example images were skipped. Python dependencies, npm packages, HyperFrames and FFmpeg were not installed or audited, images were not decoded, no subprocess or API was run and no AV engine was used.",
+      "readiness_interpretation": "Exact publisher skill, agent manifest, prompt template, implementation and package are revision-pinned and integrity-addressed. External rendering and image-generation dependencies remain separately unverified."
+    }
+  },
+  {
+    "id": "tool:cli-anything",
+    "occurrences": [
+      "elements_index/elements/7336",
+      "tools/tools/355"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "CLI-anything",
+      "slug": "cli-anything",
+      "company": null,
+      "category": "agents",
+      "open_source": true,
+      "description": "Open-source repo that turns any website or software into a CLI interface your AI agent can call, enabling agent-friendly API access without MCP overhead.",
+      "source_url": "https://www.youtube.com/watch?v=AaWPmHiABic",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "The claim that one repository turns any website or software into a CLI is too broad without target-specific adapters. Pin the framework revision and inspect generated commands, browser or application control, authentication, shell quoting, filesystem reach and confirmation boundaries. CLI convenience is not equivalent to an agent-safe API and can amplify destructive actions.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:comfyui",
+    "occurrences": [
+      "elements_index/elements/7341",
+      "tools/tools/360"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "ComfyUI",
+      "slug": "comfyui",
+      "company": null,
+      "category": "other",
+      "open_source": null,
+      "description": "ComfyUI\nThe most powerful and modular AI engine for content creation. !Websitewebsite-shieldwebsite-url\n!Dynamic JSON Badgediscord-shielddiscord-url\n!Twittertwitter-shieldtwitter-url\n!Matrixmatrix-shieldmatrix-url\n \n!github-release-shieldgithub-release-link\n!github-release-date-shieldgithub-release-link\n!github-downloads-shieldgithub-downloads-link\n!github-downloads-latest-shieldgithub-downloads-link\n\nmatrix-shield: https://img.shields.io/badge/Matrix-000000?style=flat&logo=matrix&logoColor=whit",
+      "source_url": "https://raw.githubusercontent.com/steven2358/awesome-generative-ai/master/README.md",
+      "homepage": "",
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "ComfyUI is a modular execution engine whose risk depends heavily on custom nodes, model files and workflows. Pin core source separately from every extension and checkpoint, scan installers and Python dependencies, verify model provenance and license, and document GPU/OS support, network listeners, upload/output directories and workflow metadata. A general README snapshot cannot confer package readiness.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:flash-attention",
+    "occurrences": [
+      "elements_index/elements/7344",
+      "tools/tools/363"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "FlashAttention",
+      "slug": "flash-attention",
+      "company": "Tri Dao / Stanford",
+      "category": "code",
+      "open_source": true,
+      "description": "An open-source memory-efficient attention algorithm that dramatically reduces GPU memory usage and speeds up transformer inference and training by computing attention in IO-aware tiled blocks rather than materializing the full attention matrix. Used by AirLLM and many other LLM frameworks.",
+      "source_url": "https://www.youtube.com/watch?v=WgYS3W04aVA",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "FlashAttention is a CUDA extension and algorithm, not a generic end-user tool. Pin the exact release, wheel/source, CUDA and PyTorch matrix, supported GPU architectures and benchmark harness; compilation scripts and native code need platform-specific review. Speed and memory gains depend on shape, dtype, kernel and hardware and should not be stated universally.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:flashkda",
+    "occurrences": [
+      "elements_index/elements/7345",
+      "tools/tools/364"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "FlashKDA",
+      "slug": "flashkda",
+      "company": "Moonshot AI",
+      "category": "code",
+      "open_source": true,
+      "description": "FlashKDA\n\nFlashKDA: Flash Kimi Delta Attention — high-performance KDA kernels built on CUTLASS\n\n News\n\n- 2026-04-22 — Deep-Dive Blog: the design decisions behind FlashKDA v1, read it here(docs/20260420-flashkda-v1-deep-dive.md). Requirements\n- SM90 and above\n- CUDA 12.9 and above\n- PyTorch 2.4 and above\n\n Installation\nbash\ngit clone https://github.com/MoonshotAI/FlashKDA.git flash-kda\ncd flash-kda\ngit submodule update --init --recursive\npip install -v --no-build-isolation . By default, the build",
+      "source_url": "https://www.youtube.com/watch?v=Bpm9c12Fqjo",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "The record itself exposes strict requirements: SM90+, CUDA 12.9+, PyTorch 2.4+ and recursive submodules. Pin the repository and every submodule, CUTLASS revision, build scripts and wheel artifacts; scan native compilation and reproduce tests on supported hardware. The installation command executes a source build, so readiness cannot be inferred from README text alone.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:oh-my-pi",
+    "occurrences": [
+      "elements_index/elements/7362",
+      "tools/tools/381"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Oh My Pi",
+      "slug": "oh-my-pi",
+      "company": "can1357 (community)",
+      "category": "code",
+      "open_source": true,
+      "description": "Open-source AI coding agent (GitHub: can1357/oh-my-pi) that runs directly from the terminal and edits files using hash-anchored patches for precise, version-stable code modifications.",
+      "source_url": "https://www.youtube.com/watch?v=Kn0mboo_mXQ",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "A terminal coding agent that edits files through hash-anchored patches still has broad repository and command authority. Pin the implementation, package manager locks and release, then inspect shell execution, model endpoints, authentication, telemetry, patch validation, symlink/path handling, approvals and rollback. Precise patches reduce drift but do not remove agent or dependency risk.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:planttalk",
+    "occurrences": [
+      "elements_index/elements/7366",
+      "tools/tools/385"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "PlantTalk",
+      "slug": "planttalk",
+      "company": "OpenAI",
+      "category": "voice",
+      "open_source": true,
+      "description": "Plant Talk is a houseplant you can have a conversation with using ChatGPT. Using just a computer (equipped with a webcam and a microphone) and the\nOpenAI API, Plant Talk gives a plant a voice. Level up the project with an\nArduino or similar microcontroller and you'll be able to add more interesting\ndata like moisture and light too.",
+      "source_url": "https://www.youtube.com/watch?v=jaJms6XpyY4",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "PlantTalk is an example application using webcam, microphone and the OpenAI API, with optional sensor hardware. Pin its source and dependencies and document capture consent, audio/video transmission, API-key storage, retention, hardware wiring and device permissions. It is a demonstrator, not evidence that a plant senses or understands its environment.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:anything-llm",
+    "occurrences": [
+      "elements_index/elements/7401",
+      "tools/tools/420"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "AnythingLLM",
+      "slug": "anything-llm",
+      "company": "Mintplex Labs",
+      "category": "productivity",
+      "open_source": true,
+      "description": "All-in-one self-hosted AI app with built-in RAG, multi-agent support, MCP server connections, and support for any LLM provider and document type — a private ChatGPT replacement you run locally.",
+      "source_url": "https://github.com/Mintplex-Labs/anything-llm",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 9
+    },
+    "analyst_finding": "AnythingLLM combines RAG, agents, MCP, documents and many model providers, so 'private ChatGPT replacement' is deployment-dependent. Pin desktop/server images and connectors, inspect document parsing, vector stores, credentials, network listeners, telemetry, provider uploads and agent tool permissions, and separate local models from cloud inference. No full package scan was performed here.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:azure-mcp-server",
+    "occurrences": [
+      "elements_index/elements/7402",
+      "tools/tools/421"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Azure MCP Server",
+      "slug": "azure-mcp-server",
+      "company": "Microsoft",
+      "category": "integration",
+      "open_source": true,
+      "description": "Microsoft's official MCP implementation connecting AI agents to 40+ Azure services including Blob Storage, Cosmos DB, Key Vault, and Resource Manager — works standalone or with GitHub Copilot for Azure.",
+      "source_url": "https://github.com/microsoft/mcp",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 9
+    },
+    "analyst_finding": "The frozen URL points to Microsoft's broad MCP repository rather than an exact Azure server package. Pin the Azure subproject, executable and manifest, enumerate each service's scopes and write tools, and verify authentication, tenant/subscription selection, Key Vault secret redaction, destructive Resource Manager confirmations, audit logs and supported OS. '40+' service coverage is not a security review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  }
+]

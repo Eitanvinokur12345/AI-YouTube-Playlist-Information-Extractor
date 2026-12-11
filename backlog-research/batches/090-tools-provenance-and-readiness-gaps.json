@@ -1,0 +1,811 @@
+[
+  {
+    "id": "tool:mcp",
+    "occurrences": [
+      "tools/tools/4"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Mcp",
+      "slug": "mcp",
+      "company": "Anthropic",
+      "category": "integration",
+      "open_source": true,
+      "description": "Model Context Protocol is an AI tool by Anthropic. It integrates AI capabilities into other tools and workflows.",
+      "source_url": "https://www.youtube.com/watch?v=ZSvcxjNZdxk",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "MCP is a protocol and ecosystem, not one AI tool or one implementation. Readiness must be assigned separately to the specification, SDK and each server or client; verify publisher repository, transport, manifest and schemas, authentication, tool scopes, secrets, data destinations and confirmation behavior for writes.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:deepseek",
+    "occurrences": [
+      "tools/tools/8"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Deepseek",
+      "slug": "deepseek",
+      "company": "DeepSeek",
+      "category": "code",
+      "open_source": true,
+      "description": "Deepseek is an AI tool by DeepSeek. It assists with software development, code generation, and debugging tasks.",
+      "source_url": "https://www.youtube.com/watch?v=fGVulKhmQbY",
+      "homepage": "https://deepseek.ai",
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "This generic coding-assistant summary does not identify a model, app, API or release. The open-source flag is overbroad because code, model weights and hosted services can have different licenses and data paths; record exact model and revision, license, endpoint or local runtime, prompt retention, tool support and reproducible evaluation.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:n8n",
+    "occurrences": [
+      "tools/tools/16"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "N8N",
+      "slug": "n8n",
+      "company": "n8n GmbH",
+      "category": "automation",
+      "open_source": true,
+      "description": "Open-source workflow automation tool with a visual node-based editor; gives AI a fixed, constrained execution path for reliable, repeatable automation.",
+      "source_url": "https://www.youtube.com/watch?v=QXR6xJcY8aQ",
+      "homepage": "https://n8n.io",
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen description correctly points toward visual workflow automation, but a fixed graph is not automatically reliable: credentials, node code, retries, partial writes and external services remain risks. Existing publisher evidence pins n8n's repository and confirms self-hosted or cloud operation; only README and root package metadata were inspected, so implementation and package malware status remain unknown.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "publisher_review": {
+      "alias_id": "repo:n8n-io/n8n",
+      "revision": "d046b0cbe52c39996f69cdb8d4665fb4663e6190",
+      "source_url": "https://github.com/n8n-io/n8n/blob/d046b0cbe52c39996f69cdb8d4665fb4663e6190/README.md",
+      "raw_url": "https://raw.githubusercontent.com/n8n-io/n8n/d046b0cbe52c39996f69cdb8d4665fb4663e6190/README.md",
+      "package_url": "https://github.com/n8n-io/n8n/tree/d046b0cbe52c39996f69cdb8d4665fb4663e6190",
+      "checked_files": [
+        {
+          "path": "README.md",
+          "kind": "documentation",
+          "sha256": "2883ac16a971679a2b46fbedd2b8361fc3bde58388ac463a707ff66687a34225",
+          "static_indicators": [
+            "remote command piped to interpreter in text"
+          ]
+        },
+        {
+          "path": "package.json",
+          "kind": "manifest",
+          "sha256": "9943ae308b711696bf3e8e51f31f7ff5fd0921ea70bbf45f364217e3e5d98415",
+          "static_indicators": [
+            "pre/postinstall declaration"
+          ]
+        }
+      ],
+      "actual_scan_scope": "Two named text files only: README.md and root package.json. Static string and manifest review; no dependency, full-tree, binary, AV, execution or runtime scan.",
+      "os": "Publisher documentation describes cloud or self-hosted Docker or Node tooling; an OS compatibility matrix was not assessed.",
+      "data": "Workflow payloads and connector credentials pass through the selected deployment and connected services; selected model providers receive configured AI inputs.",
+      "readiness": "partial publisher identity and named-file integrity only; full implementation bytes and package-wide safety remain unverified."
+    }
+  },
+  {
+    "id": "tool:codex",
+    "occurrences": [
+      "tools/tools/17"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Codex",
+      "slug": "codex",
+      "company": "OpenAI",
+      "category": "code",
+      "open_source": false,
+      "description": "video 2nAymXixUAk · Codex is unreal 🤯 ai chatgpt openai codex claudecode\nEveryone's talking about Claude code, but here are three reasons why you might consider switching to Codex. So, if Claude code seems a little too intimidating or you're sick of hitting your rate limits, you're going to want to save this for later. Number one is the Codex app.",
+      "source_url": "https://www.youtube.com/watch?v=2nAymXixUAk",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The record is a promotional transcript fragment about choosing a Codex app, not a versioned product assessment. Verify the exact official client and model, repository and environment mapping, plugin and skill sources, permission and network controls, data retention, rate limits and OS support; dislike of another tool's limits is not comparative evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:elevenlabs",
+    "occurrences": [
+      "tools/tools/18"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Elevenlabs",
+      "slug": "elevenlabs",
+      "company": "ElevenLabs",
+      "category": "music",
+      "open_source": false,
+      "description": "AI voice synthesis platform for creating ultra-realistic voiceovers for content creators, YouTubers, and faceless channel creators.",
+      "source_url": "https://www.youtube.com/watch?v=VMvZuhcDdnw",
+      "homepage": "https://elevenlabs.io",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The description establishes only a voice-generation use case. Production use requires exact product and model identity, voice-owner consent, anti-impersonation controls, input and output retention, training choices, regional processing, commercial rights, pronunciation and accessibility review and disclosure of synthetic speech.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:openclaw",
+    "occurrences": [
+      "tools/tools/19"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "OpenClaw",
+      "slug": "openclaw",
+      "company": "OpenClaw Foundation",
+      "category": "voice",
+      "open_source": true,
+      "description": "Open-source, self-hosted personal AI agent gateway (OpenClaw Foundation) that runs one agent across 25+ messaging channels (WhatsApp, Telegram, Discord, Slack, iMessage, and more) from a single control plane, with voice wake, a live agent-driven canvas UI, and multi-agent routing across workspaces. Installed with a one-line script (curl | bash) or Docker on a VPS/local box; commonly run against Ollama for zero-API-cost local inference. The satellite-imagery B2B lead-gen workflow this record previously described as OpenClaw's own definition is actually one example business built ON TOP of OpenClaw (see the 'OpenClaw Satellite-Based B2B Lead Generation' skill) — corrected 2026-07-30.",
+      "source_url": "https://www.youtube.com/watch?v=-V-9ESJNfkY",
+      "homepage": "https://openclaw.ai",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The entry combines broad channel, voice, canvas, routing, install and local-cost claims without a pinned publisher repository. A curl-to-shell path is high risk and must not be treated as readiness; recover the original implementation, inspect installer and package bytes, verify each channel's credentials and data flow, isolate workspaces and test upgrades, revocation and rollback.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:claude-opus-4-8",
+    "occurrences": [
+      "tools/tools/20"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Claude Opus 4.8",
+      "slug": "claude-opus-4-8",
+      "company": "Anthropic",
+      "category": "code",
+      "open_source": false,
+      "description": "video 2obIq3tYKvE · The Golden Era Of Cheap AI Is Ending claudecode aitools aiagents\nClaude's Fable 5 has just released, and this is proof that the golden era of AI is quite literally disappearing as we know it. Think about it. For years, every time you open Claude or ChatGPT, someone else was paying for it.",
+      "source_url": "https://www.youtube.com/watch?v=KHdxJ398eHE",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The description does not describe the named model and instead promotes an alleged Fable release and pricing narrative. Product identity, model existence and pricing are unverified; retain the conflicting fields, locate dated Anthropic documentation and separate model capabilities from client autonomy and third-party commentary before any benchmark or cost conclusion.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:fable-5",
+    "occurrences": [
+      "tools/tools/21"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Fable 5",
+      "slug": "fable-5",
+      "company": "Anthropic",
+      "category": "other",
+      "open_source": false,
+      "description": "Claude's latest flagship model, released as 'Fable 5'. Offers high capability but at roughly double the API cost of Opus 4.8. Also shown driving software-cloning (recreate an app locally with full customization), agentic-OS style session audits, and browser-based game development use cases.",
+      "source_url": "https://www.youtube.com/watch?v=1KsuTWvQikk",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The claimed flagship model, price relation and autonomous use cases are not backed by publisher evidence in this record. Treat the identity as unverified, then require official model ID and release notes, API pricing, limits, tool and checkpoint semantics, safety controls and reproducible software tasks; cloning an app also raises license and originality checks.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:notebooklm",
+    "occurrences": [
+      "tools/tools/22"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "NotebookLM",
+      "slug": "notebooklm",
+      "company": "Google",
+      "category": "research",
+      "open_source": false,
+      "description": "video 6EOF5_YVn6M description\nIf you're a student or developer, these 3 AI tools can save you hours every week:\n\n\n💻 Perplexity → AI-powered search and answer engine\n📚 NotebookLM → Learns from your notes, PDFs, and documents\n\nWork smarter, not harder. Which one do you use the most? AI ArtificialIntelligence ClaudeAI CursorAI NotebookLM Coding Programming Developer Students Tech Productivity AITools YouTubeShorts perplexity",
+      "source_url": "https://www.youtube.com/watch?v=6EOF5_YVn6M",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 3
+    },
+    "analyst_finding": "This is a social-video list of suggested tools, not a product review. The note and PDF grounding claim should be checked against current Google documentation together with source limits, citations, account and region eligibility, sharing, retention and training policy; ingestion and conversational access do not establish answer accuracy.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:ruflo",
+    "occurrences": [
+      "tools/tools/24"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Ruflo (formerly Claude Flow)",
+      "slug": "ruflo",
+      "company": "ruvnet (Reuven Cohen)",
+      "category": "3d",
+      "open_source": true,
+      "description": "Agent meta-harness / multi-agent orchestration platform for Claude Code by Reuven Cohen (ruvnet). Originally released (~May 2025) as 'claude-flow'; renamed to Ruflo in Jan/Feb 2026 for trademark reasons, though the `claude-flow` npm package and CLI command name are still kept for backward compatibility. Coordinates 60-100+ specialized agents (planning, coding, testing, security, docs, architecture) across hierarchical/mesh/ring/star swarm topologies with shared self-learning memory (SONA patterns, AgentDB/HNSW vector search), and automatically routes cheap subtasks to lower-cost models to cut Claude API spend — videos in this playlist claim up to 75% cost reduction. Open source; setup is `git clone github.com/ruvnet/ruflo` then handing it to Claude Code.",
+      "source_url": "https://www.youtube.com/watch?v=KeeOBXqZAyQ",
+      "homepage": "https://github.com/ruvnet/ruflo",
+      "repo_url": null,
+      "quality_score": 4
+    },
+    "analyst_finding": "The record supplies a plausible publisher lead but mixes rename history, agent counts, topology, memory and a 75-percent cost claim. Pin the repository and released package, inspect manifests, install scripts and memory stores, test routing against a simpler baseline and document credentials, provider data paths, permissions and conflict handling before readiness credit.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:slack",
+    "occurrences": [
+      "tools/tools/26"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Slack",
+      "slug": "slack",
+      "company": "Slack Technologies",
+      "category": "social",
+      "open_source": false,
+      "description": "Connected to Slack through one-click integration, Claude Co-work can efficiently scrape and summarize conversations from a specified period into a Notion database for better productivity and organization. This allows users like you to keep their work environment updated daily without manual effort.",
+      "source_url": "https://www.youtube.com/watch?v=2Kbi2V8SFdU",
+      "homepage": "https://slack.com",
+      "repo_url": null,
+      "quality_score": 9
+    },
+    "analyst_finding": "The text actually describes a Claude connector workflow across Slack and Notion, not Slack itself. It needs separate publisher and permission evidence for all three services, exact channels and date ranges, member consent, retention and redaction, Notion database write previews, duplicate handling and an audit trail; scraping language may conflict with workspace policy.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:openrouter",
+    "occurrences": [
+      "tools/tools/27"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Openrouter",
+      "slug": "openrouter",
+      "company": "OpenRouter",
+      "category": "integration",
+      "open_source": false,
+      "description": "A unified API/router that gives access to hundreds of LLMs, including free-tier models, through one endpoint; used here as a fallback backend for Claude Code when the primary Claude quota is exhausted.",
+      "source_url": "https://www.youtube.com/watch?v=y6Jo7lq3i8s",
+      "homepage": "https://openrouter.ai/",
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "A unified endpoint can simplify model access but does not make models interchangeable. Verify current provider routing, effective model and revision, pricing and free-tier limits, prompt retention and logging, region, fallback policy, tool and structured-output compatibility and credential custody for every request.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:midjourney",
+    "occurrences": [
+      "tools/tools/28"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Midjourney",
+      "slug": "midjourney",
+      "company": "Midjourney",
+      "category": "image creation",
+      "open_source": false,
+      "description": "video -jzHuhLLglY · All AI tools in one ai tools editing\nAccess to over 400 AI tools right at your fingertips. Chat GPT, Gemini, Grok, Midjourney, Ideogram, Sora, Kling, and many more. Sounds incredible, right?",
+      "source_url": "https://www.youtube.com/watch?v=3ENWYl1laZk",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The description is an unrelated promotion for an aggregator claiming hundreds of tools and provides no Midjourney capability evidence. Preserve it as a contaminated lead only; identify the actual product and plan, official access method, model revision, input and output rights, privacy and commercial terms before use.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:kimi",
+    "occurrences": [
+      "tools/tools/29"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Kimi",
+      "slug": "kimi",
+      "company": "",
+      "category": "code",
+      "open_source": false,
+      "description": "video A5rXgA37fkk description\nMost developers are spending hundreds of dollars per month on Claude Code. This GitHub project takes a different approach. Instead of sending requests directly to Claude, it routes them through alternative models like:\n\n• DeepSeek\n• Kimi\n• GLM\n• Local Ollama models\n\nSetup takes minutes:\n\n• Install the repo\n• Choose a provider\n• Connect your API key or local model\n• Start coding\n\nThe result is a Claude Code-style workflow at a fraction of the cost.",
+      "source_url": "https://www.youtube.com/watch?v=1Y6AEcxzrOo",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The stored text describes a separate multi-provider gateway and merely names Kimi as one possible backend. It cannot support a Kimi product finding; recover the gateway source independently and verify the exact Kimi model, endpoint or weights, license, context and tool behavior, pricing, retention and effective routing evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:nano-banana",
+    "occurrences": [
+      "tools/tools/31"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Nano Banana Pro",
+      "slug": "nano-banana",
+      "company": "",
+      "category": "design",
+      "open_source": false,
+      "description": "video 1ApAgXwicXg · The best AI tools for your everyday tasks. If you need a copywriter, be sure to use Claude. If you need a graphic designer, just use Nano Banana, too.",
+      "source_url": "https://www.youtube.com/watch?v=1ApAgXwicXg",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 1
+    },
+    "analyst_finding": "A one-line recommendation that labels the product a graphic designer is neither identity nor quality evidence. Resolve the official product and model name, version and access path, then evaluate editing and generation tasks, provenance and watermarking, prompt and image retention, rights, safety and export quality.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:notion",
+    "occurrences": [
+      "tools/tools/32"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Notion",
+      "slug": "notion",
+      "company": "Notion Labs",
+      "category": "productivity",
+      "open_source": false,
+      "description": "An all-in-one workspace for notes, tasks, databases, and collaboration, often used as a personal knowledge base.",
+      "source_url": "https://www.youtube.com/watch?v=2CNGCVaq9HM",
+      "homepage": "https://www.notion.so",
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The generic workspace description is reasonable but too broad for readiness. Verify the exact Notion product and API or connector surface, workspace and page scopes, sharing inheritance, automation write behavior, export and backup, retention, region and third-party integration data flows.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:obsidian",
+    "occurrences": [
+      "tools/tools/33"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Obsidian",
+      "slug": "obsidian",
+      "company": "Obsidian.md",
+      "category": "productivity",
+      "open_source": false,
+      "description": "A personal knowledge base and note-taking app that organizes notes in folders and supports tagging and linking.",
+      "source_url": "https://www.youtube.com/watch?v=2CNGCVaq9HM",
+      "homepage": "https://obsidian.md",
+      "repo_url": null,
+      "quality_score": 8
+    },
+    "analyst_finding": "The description covers basic note organization but omits the important local-vault and optional sync or plugin boundaries. Record exact app and plugin versions, OS support, vault paths, encryption and sync behavior, community-plugin provenance and permissions, link and file mutation controls and recoverable backups.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:continue",
+    "occurrences": [
+      "tools/tools/34"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Continue",
+      "slug": "continue",
+      "company": "Continue Dev",
+      "category": "code",
+      "open_source": true,
+      "description": "Continue is an AI tool by Continue Dev. It assists with software development, code generation, and debugging tasks.",
+      "source_url": "https://www.youtube.com/watch?v=40QEnEMiCWY",
+      "homepage": "https://continue.dev/",
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "This generic coding-tool sentence provides no repository or package evidence. Resolve Continue's original publisher repository and exact client or extension, pin source and manifests, inspect install scripts and model-provider configuration, and document IDE and OS support, repository access, telemetry, prompt routing and secret storage before readiness.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:gpt-image-2",
+    "occurrences": [
+      "tools/tools/35"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GPT Image 2",
+      "slug": "gpt-image-2",
+      "company": "OpenAI",
+      "category": "image creation",
+      "open_source": false,
+      "description": "video 2nAymXixUAk · Codex is unreal 🤯 ai chatgpt openai codex claudecode\n you don't need to install anything in the terminal. Just go here and click download. Now, anything you want to do lives directly inside of your Codex app, so you can add plugins, connect to any other apps, install skills, you can even set up automations.",
+      "source_url": "https://www.youtube.com/watch?v=2nAymXixUAk",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The description is a Codex-app transcript fragment and contains no image-model evidence, so the record is misclassified. Do not infer a GPT Image 2 product, capability or release; repair provenance and then verify official model ID, API or client, image retention and training choices, rights, safety, provenance metadata, pricing and limits.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:github-copilot",
+    "occurrences": [
+      "tools/tools/36"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Github Copilot",
+      "slug": "github-copilot",
+      "company": "GitHub/Microsoft",
+      "category": "code",
+      "open_source": false,
+      "description": "GitHub's AI coding assistant that now supports any model provider in its standalone app, giving developers the flexibility to switch between AI models while coding.",
+      "source_url": "https://www.youtube.com/watch?v=lKU3X-7zNWA",
+      "homepage": "https://github.com/features/copilot",
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The assertion that a standalone app supports any model provider is broad and time-sensitive. Confirm the exact GitHub client, eligible plans and supported providers from dated documentation, then record effective model, repository and organization policy scopes, telemetry and retention, extension permissions and fallback behavior.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:llama",
+    "occurrences": [
+      "tools/tools/37"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Llama",
+      "slug": "llama",
+      "company": "Meta",
+      "category": "code",
+      "open_source": true,
+      "description": "Llama is an AI tool by Meta. It assists with software development, code generation, and debugging tasks.",
+      "source_url": "https://www.youtube.com/watch?v=Ro3Xf1AxVjs",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "Llama is a model family rather than one coding tool, and the blanket open-source flag obscures version-specific community licenses and acceptable-use terms. Identify exact weights and revision, license, tokenizer and runtime, hardware and OS, quantization, prompt locality and benchmark task before making capability or deployment claims.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:seedance",
+    "occurrences": [
+      "tools/tools/38"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Seedance",
+      "slug": "seedance",
+      "company": "ByteDance",
+      "category": "video creation",
+      "open_source": false,
+      "description": "video w3vgbHop1ZA description\n5 Best AI Tools in 2026 | Taiwan vs India Edition\n\nHi everyone, in this video I'm collaborating with Selina on discussing which all AI tools are used in India versus Taiwan for image generation, video generation, coding, writing, and research. I've talked about tools like Claude, Seedance, ChatGPT, images, and more that we use in India, versus what are the tools that she uses. video P19XDsu8VPQ description\nsponsored Save massive tokens!",
+      "source_url": "https://www.youtube.com/watch?v=w3vgbHop1ZA",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The description concatenates promotional video text, a country comparison and a sponsored fragment rather than documenting Seedance. Recover the exact source span and official model or service, then verify availability, version, input and output rights, training and retention, region, watermarking, duration and export limits and comparative tests.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:21st-dev",
+    "occurrences": [
+      "tools/tools/40"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "21st.dev",
+      "slug": "21st-dev",
+      "company": "",
+      "category": "code",
+      "open_source": false,
+      "description": "A Magic MCP Server and design resource hub for Claude Code that provides access to 50+ UI components, professional animations, glassmorphism, and gradient styles. Install via 21st.dev's Magic MCP command for instant professional website generation.",
+      "source_url": "https://www.youtube.com/watch?v=30vM1da1tyA",
+      "homepage": "https://21st.dev",
+      "repo_url": null,
+      "quality_score": 5
+    },
+    "analyst_finding": "The entry names a design site and Magic MCP but provides no pinned server source, manifest or package. Verify the publisher implementation and install command, tool schemas, network destinations and credentials, component licenses and provenance, generated dependency and accessibility quality and write permissions before enabling it in a coding agent.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:mythos",
+    "occurrences": [
+      "tools/tools/41"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Mythos",
+      "slug": "mythos",
+      "company": "Anthropic",
+      "category": "productivity",
+      "open_source": false,
+      "description": "Claimed upcoming Anthropic AI model described as too dangerous to release publicly, referenced in speculative videos. Limited verified details available.",
+      "source_url": "https://www.youtube.com/watch?v/7S-ecZEtsFA",
+      "homepage": "https://www.anthropic.com/",
+      "repo_url": null,
+      "quality_score": 2
+    },
+    "analyst_finding": "The record explicitly describes speculation and supplies no publisher confirmation, so the alleged model must not be treated as real or upcoming. Keep it as an unsupported claim, avoid operational planning around it and close only if dated Anthropic evidence establishes identity, release state and capabilities.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:canva",
+    "occurrences": [
+      "tools/tools/42"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Canva",
+      "slug": "canva",
+      "company": "Canva",
+      "category": "design",
+      "open_source": false,
+      "description": "Professional graphic design platform now integrated with Claude via native connector, enabling direct creation and editing of carousels, posters, and banners through AI-driven commands without leaving Claude.",
+      "source_url": "https://www.youtube.com/watch?v=52Jerl-jOqw",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 9
+    },
+    "analyst_finding": "The native-connector claim and direct editing abilities are version-sensitive. Verify official connector availability, supported object types and plans, OAuth scopes, destination workspace and ownership, uploaded brand-guide retention, asset and template rights, previews for edits and export fidelity.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:claude-design",
+    "occurrences": [
+      "tools/tools/44"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Claude Design",
+      "slug": "claude-design",
+      "company": "Anthropic",
+      "category": "design",
+      "open_source": false,
+      "description": "Claude's prototype 'Design' mode for generating motion-graphic animations, map animations, and static visual slides directly from a script and brand style guide PDF. Renders in 5–10 minutes; export by screen-recording (no MP4 export yet).",
+      "source_url": "https://www.youtube.com/watch?v=1x6iQo7ysh0",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The record labels the feature a prototype and makes precise render-time and export claims without publisher evidence. Confirm whether the named mode exists, its account eligibility and output format, then document script and PDF data handling, asset rights, animation fidelity, accessibility, revisions and the risks of screen-recording as the only export path.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:google-ai-overviews",
+    "occurrences": [
+      "tools/tools/45"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Google AI Overviews",
+      "slug": "google-ai-overviews",
+      "company": "Google",
+      "category": "research",
+      "open_source": false,
+      "description": "Google's generative AI search feature that summarizes answers at the top of search results; performance data now visible in Google Search Console for qualifying sites.",
+      "source_url": "https://www.youtube.com/watch?v=-uUa0iAbsH8",
+      "homepage": "https://search.google.com/search-console/about",
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The search-summary description is plausible, but the claim that qualifying-site performance is visible in Search Console needs dated Google documentation and exact metric semantics. Separate AI Overview appearance from clicks and ranking, preserve query and date evidence, respect privacy thresholds and do not infer causal SEO benefit from aggregate reporting.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:opencode",
+    "occurrences": [
+      "tools/tools/46"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "OpenCode",
+      "slug": "opencode",
+      "company": "SST",
+      "category": "code",
+      "open_source": true,
+      "description": "video g8nC0kJWtCc description\nRanked every agentic coding harness I actually use. OpenClaw drops to D, it breaks every time they ship an update and the codebase is a slop factory. Pi lands in B, rock solid and barely touches memory.",
+      "source_url": "https://www.youtube.com/watch?v=-yGzMqYUzG8",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 7
+    },
+    "analyst_finding": "The stored text is a creator's negative ranking of multiple harnesses and does not describe OpenCode. Cross-lane evidence nevertheless identifies the current anomalyco OpenCode publisher at a pinned revision and distinguishes it from an archived Go namesake; only README and root manifest bytes were inspected, not the 15,681-file implementation or binaries.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "publisher_review": {
+      "alias_id": "repo:anomalyco/opencode",
+      "revision": "22ab0613120d3078af7eac93359bffbf342b8afd",
+      "source_url": "https://github.com/anomalyco/opencode/blob/22ab0613120d3078af7eac93359bffbf342b8afd/README.md",
+      "raw_url": "https://raw.githubusercontent.com/anomalyco/opencode/22ab0613120d3078af7eac93359bffbf342b8afd/README.md",
+      "manifest_url": "https://github.com/anomalyco/opencode/blob/22ab0613120d3078af7eac93359bffbf342b8afd/package.json",
+      "package_url": "https://github.com/anomalyco/opencode/tree/22ab0613120d3078af7eac93359bffbf342b8afd",
+      "checked_files": [
+        {
+          "path": "README.md",
+          "kind": "documentation",
+          "sha256": "df8e642cd42bf26246dc9aaac2d5ef60a26cbb500aa631667da294112a1c6fc6",
+          "static_indicators": []
+        },
+        {
+          "path": "package.json",
+          "kind": "manifest",
+          "sha256": "419aa11c4c3d87fe9b857e018367bddf0f158806e817756d2447598d2aab613f",
+          "static_indicators": [
+            "postinstall script",
+            "prepare script"
+          ]
+        }
+      ],
+      "actual_scan_scope": "Two named files out of 15,681 tracked paths at the pinned revision. Static documentation and root-manifest review only; no dependency, implementation, desktop binary, AV, execution or runtime scan.",
+      "os": "Publisher README review recorded macOS, Windows and Linux desktop support; not runtime-tested in this review.",
+      "data": "Local project content is available to the client and the selected model backend receives configured prompts or code; provider retention and credentials vary by backend.",
+      "identity_note": "Current Bun workspace kept distinct from the archived opencode-ai/opencode Go CLI.",
+      "readiness": "partial publisher identity and named-file integrity only; implementation and distributed binaries remain unverified."
+    }
+  },
+  {
+    "id": "tool:nvidia-nim",
+    "occurrences": [
+      "tools/tools/49"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "NVIDIA NIM",
+      "slug": "nvidia-nim",
+      "company": "NVIDIA",
+      "category": "code",
+      "open_source": false,
+      "description": "NVIDIA's free, OpenAI-compatible inference API hosting 80+ top AI models (DeepSeek, Kimi, MiniMax, GLM, GPT-OSS) at integrate.api.nvidia.com/v1 — no credit card required, plugs into Cursor, Zed, and agent frameworks.",
+      "source_url": "https://www.youtube.com/watch?v=c-f08OUeVGE",
+      "homepage": "https://developer.nvidia.com/nim",
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The free access, model count, hosted model list, compatibility and no-card claims are all time-sensitive. Verify official endpoints and catalog on the date of use, authentication, quotas and pricing, effective model revision, region and retention, tool and streaming semantics, rate-limit fallback and whether client code or prompts traverse additional providers.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:sora",
+    "occurrences": [
+      "tools/tools/51"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Sora",
+      "slug": "sora",
+      "company": "OpenAI",
+      "category": "video creation",
+      "open_source": false,
+      "description": "video -jzHuhLLglY · All AI tools in one ai tools editing\nAccess to over 400 AI tools right at your fingertips. Chat GPT, Gemini, Grok, Midjourney, Ideogram, Sora, Kling, and many more. Sounds incredible, right?",
+      "source_url": "https://www.youtube.com/watch?v=-jzHuhLLglY",
+      "homepage": null,
+      "repo_url": null,
+      "quality_score": 6
+    },
+    "analyst_finding": "The stored text is an aggregator promotion that only lists Sora among many brands, so it supplies no Sora evidence. Resolve the official product and model version, eligible plans and regions, upload and output rights, likeness consent, safety and watermarking, retention, generation limits and export behavior from first-party sources.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked video or homepage content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  }
+]

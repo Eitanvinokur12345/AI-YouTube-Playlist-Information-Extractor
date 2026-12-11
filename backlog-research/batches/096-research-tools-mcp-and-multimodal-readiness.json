@@ -1,0 +1,982 @@
+[
+  {
+    "id": "tool:deerflow",
+    "occurrences": [
+      "elements_index/elements/7466",
+      "tools/tools/485"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "DeerFlow",
+      "slug": "deerflow",
+      "company": "ByteDance",
+      "category": "research",
+      "open_source": true,
+      "description": "ByteDance's open-source deep multi-agent research framework with 25k+ stars that orchestrates specialized agents for web research, code execution, Python REPL, and structured report generation.",
+      "source_url": "https://github.com/bytedance/deer-flow",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row describes a broad research framework with web access, code execution and a Python REPL. Pin the exact ByteDance release, frontend/backend packages, sandbox image and model/search providers; inspect shell and filesystem authority, outbound network, credentials, report citations, telemetry and cancellation. Star counts and multi-agent topology do not establish research quality or isolation.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:docker-mcp-server",
+    "occurrences": [
+      "elements_index/elements/7468",
+      "tools/tools/487"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Docker MCP Server",
+      "slug": "docker-mcp-server",
+      "company": "Anthropic / Community",
+      "category": "code",
+      "open_source": true,
+      "description": "MCP reference server for Docker that lets AI agents manage container lifecycle—create, start, stop, remove—inspect images, stream logs, and orchestrate multi-container setups through natural language commands.",
+      "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/docker",
+      "quality_score": 8
+    },
+    "analyst_finding": "The URL targets a subdirectory in a large reference-server monorepo, so package identity and historical availability must be pinned at a commit rather than main. Container create, start, stop and remove tools are high-impact: enumerate socket access, host mounts, privileged flags, image pulls, secrets, network exposure and confirmation/rollback. A Docker socket can be equivalent to host control.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:e2b",
+    "occurrences": [
+      "elements_index/elements/7469",
+      "tools/tools/488"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "E2B",
+      "slug": "e2b",
+      "company": "E2B",
+      "category": "code",
+      "open_source": true,
+      "description": "--->\n What is E2B? E2B(https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=E2B) is an open-source infrastructure that allows you to run AI-generated code in secure isolated sandboxes in the cloud. To start and control sandboxes, use our JavaScript SDK(https://www.npmjs.com/package/e2b) or Python SDK(https://pypi.org/project/e2b).",
+      "source_url": "https://github.com/e2b-dev/e2b",
+      "homepage": "https://e2b.dev",
+      "github": "https://github.com/e2b-dev/e2b",
+      "quality_score": 8
+    },
+    "analyst_finding": "E2B combines open-source SDKs and infrastructure with a hosted sandbox service. Pin SDK, template and orchestration components separately, plus the exact base image and digest. Document uploaded code and files, environment secrets, outbound network, sandbox lifetime, logs, region and deletion; 'secure isolated' requires escape testing and tenant-boundary evidence, not only a README.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:figma-context-mcp",
+    "occurrences": [
+      "elements_index/elements/7470",
+      "tools/tools/489"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Figma Context MCP",
+      "slug": "figma-context-mcp",
+      "company": "Community (GLips)",
+      "category": "design",
+      "open_source": true,
+      "description": "MCP server giving coding agents direct read access to Figma design files — hierarchy, auto-layout rules, component variants, and design tokens — enabling pixel-accurate design-to-code without manual handoff.",
+      "source_url": "https://github.com/GLips/Figma-Context-MCP",
+      "quality_score": 8
+    },
+    "analyst_finding": "The publisher package, now branded Framelink MCP for Figma, reads Figma file hierarchy, styles, components and images using a personal access token and exposes simplified design data to the model. Exact package, registry manifest and implementation are pinned and fully text-scanned in publisher_review. Token scope, private design disclosure, image downloads, telemetry and generated-code accuracy remain runtime boundaries; pixel accuracy is not guaranteed by source access.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "GLips / Framelink",
+      "repository": "https://github.com/GLips/Figma-Context-MCP",
+      "revision": "c083d65c7e002923e7cb98f4e3bdafb105e90f6d",
+      "revision_tree_url": "https://github.com/GLips/Figma-Context-MCP/tree/c083d65c7e002923e7cb98f4e3bdafb105e90f6d",
+      "revision_archive_url": "https://github.com/GLips/Figma-Context-MCP/archive/c083d65c7e002923e7cb98f4e3bdafb105e90f6d.tar.gz",
+      "git_archive_sha256": "ebad60fac6b0e0bf89e0aeaee392aac14dc399b3acf90ad3d9b8b67dd70c1c44",
+      "artifacts": [
+        {
+          "type": "package_manifest",
+          "path": "package.json",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/package.json",
+          "sha256": "3e48ec5de1e5ad1976b512d78a3a35c46c25605b00d23ec25cdfd7079b023f3c"
+        },
+        {
+          "type": "mcp_registry_manifest",
+          "path": "server.json",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/server.json",
+          "sha256": "4c0692baf13f4e0d4af59f5f9ff2339fe0df723c7b83151f4acc700aaa679eea"
+        },
+        {
+          "type": "configuration_example",
+          "path": ".env.example",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/.env.example",
+          "sha256": "17a8a332fc14ecfe430b202371f15b1f76406c193c876d14067bbaa79afa2193"
+        },
+        {
+          "type": "implementation_entry",
+          "path": "src/bin.ts",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/src/bin.ts",
+          "sha256": "f8783363200dbbb4c5d2d666bd0f8300fd20bb7139f62bc50e8c75284ce8ba27"
+        },
+        {
+          "type": "configuration_implementation",
+          "path": "src/config.ts",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/src/config.ts",
+          "sha256": "e0f8a78435a8feb83c6ef670a085ff2580d7e6b97fca194732101e26d39fb435"
+        },
+        {
+          "type": "mcp_implementation",
+          "path": "src/mcp-server.ts",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/src/mcp-server.ts",
+          "sha256": "1598e74553070edf8f2fa2d26718c848b5922ad064c046c4ae22d165107d9f2d"
+        },
+        {
+          "type": "tool_implementation",
+          "path": "src/mcp-tools/get-figma-data-tool.ts",
+          "direct_url": "https://raw.githubusercontent.com/GLips/Figma-Context-MCP/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/src/mcp-tools/get-figma-data-tool.ts",
+          "sha256": "fa3404829243722670b54bfe759bba4fbcf62ca3b8b0d985425394bd687f07fc"
+        }
+      ],
+      "artifact_distinction": "Code and two manifests are listed separately. .env.example is configuration, not executable code or prompt text. No SKILL.md or standalone prompt artifact exists in the reviewed package.",
+      "scan_scope": {
+        "tracked_files": 105,
+        "text_files_scanned_under_1_mib": 105,
+        "binary_files_skipped": 0,
+        "files_over_1_mib_skipped": 0,
+        "method": "Static case-insensitive regex indicator scan of every tracked text file under 1 MiB; dependency lock data was not installed or executed.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 2,
+            "lines": 4
+          },
+          "network": {
+            "files": 26,
+            "lines": 177
+          },
+          "credentials_or_secrets": {
+            "files": 31,
+            "lines": 82
+          },
+          "deletion": {
+            "files": 7,
+            "lines": 11
+          },
+          "dynamic_execution": {
+            "files": 2,
+            "lines": 4
+          }
+        }
+      },
+      "os": "Node >=20.20 package using local stdio or HTTP/SSE-compatible MCP transports. README setup covers macOS, Linux and Windows; actual compatibility follows Node, the MCP host and network access to Figma.",
+      "data_handling": "Uses a Figma personal access token to retrieve private or public design hierarchy, styles, components and image references from Figma. Simplified design metadata and downloaded images can enter the MCP/model context. The package includes posthog-node, so telemetry configuration and opt-out behavior must be checked before private-design use.",
+      "malware_check": "No malware clearance. All 105 tracked text files under 1 MiB were statically indicator-scanned; dependencies were not installed or audited, no token was used, no Figma request was sent and no AV or sandbox execution ran.",
+      "readiness_interpretation": "Exact publisher implementation, MCP manifest and package manifest are revision-pinned and integrity-addressed. Figma authorization, telemetry settings and generated-code validation remain runtime controls."
+    }
+  },
+  {
+    "id": "tool:gpt-researcher",
+    "occurrences": [
+      "elements_index/elements/7471",
+      "tools/tools/490"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GPT Researcher",
+      "slug": "gpt-researcher",
+      "company": "Community (assafelovic)",
+      "category": "research",
+      "open_source": true,
+      "description": "Autonomous research agent performing structured multi-source web research on any topic and generating detailed reports with citations using configurable LLM providers — 27.7k GitHub stars.",
+      "source_url": "https://github.com/assafelovic/gpt-researcher",
+      "quality_score": 8
+    },
+    "analyst_finding": "An autonomous research agent depends on search providers, model choice, scraping and citation handling. Pin the exact application and Docker/package releases, inspect API keys, browsing, code execution, report storage and telemetry, and evaluate claim-to-source support on a fixed corpus. A detailed report with links is not automatically an evidence-backed synthesis.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:gpt4all",
+    "occurrences": [
+      "elements_index/elements/7472",
+      "tools/tools/491"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GPT4All",
+      "slug": "gpt4all",
+      "company": "Nomic AI",
+      "category": "productivity",
+      "open_source": true,
+      "description": "GPT4All \n\n \n  Now with support for DeepSeek R1 Distillations\n \n\n \n   Website  &bull;  Documentation  &bull;  Discord  &bull;  YouTube Tutorial \n \n\n \n  GPT4All runs large language models (LLMs) privately on everyday desktops & laptops. No API calls or GPUs required - you can just download the application and  get started . Read about what's new in  our blog .",
+      "source_url": "https://github.com/nomic-ai/gpt4all",
+      "homepage": "https://gpt4all.io",
+      "github": "https://github.com/nomic-ai/gpt4all",
+      "quality_score": 8
+    },
+    "analyst_finding": "Local desktop inference can reduce remote data transfer, but models, app updates and optional services still need separate review. Pin the signed installer, source revision, model file and license; verify hashes, supported CPU/GPU/OS, local API binding, chat database, document/RAG storage and telemetry. 'No GPU or API calls required' is configuration- and model-dependent.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:github-copilot-sdk",
+    "occurrences": [
+      "elements_index/elements/7474",
+      "tools/tools/493"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GitHub Copilot SDK",
+      "slug": "github-copilot-sdk",
+      "company": "GitHub / Microsoft",
+      "category": "code",
+      "open_source": false,
+      "description": "GitHub Copilot\n\nThis repository was used for GitHub Copilot documentation during the technical preview. GitHub Copilot is now generally available to all developers(https://github.blog/2022-06-21-github-copilot-is-generally-available-to-all-developers/). For up to date documentation for GitHub Copilot, please visit https://docs.github.com/en/copilot.",
+      "source_url": "https://github.blog",
+      "homepage": "https://github.com/github/copilot-docs",
+      "github": "https://github.com/github/copilot-docs",
+      "quality_score": 8
+    },
+    "analyst_finding": "The frozen description is generic, obsolete Copilot preview documentation and supplies no SDK artifact. Identify the exact GitHub Copilot SDK product, supported languages and publisher repository/package, then pin version, authentication, model endpoints, repository-context collection, telemetry and tool permissions. A docs repository is not implementation bytes.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:copilot-sandboxes",
+    "occurrences": [
+      "elements_index/elements/7475",
+      "tools/tools/494"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "GitHub Copilot Sandboxes",
+      "slug": "copilot-sandboxes",
+      "company": "GitHub / Microsoft",
+      "category": "code",
+      "open_source": false,
+      "description": "GitHub Copilot\n\nThis repository was used for GitHub Copilot documentation during the technical preview. GitHub Copilot is now generally available to all developers(https://github.blog/2022-06-21-github-copilot-is-generally-available-to-all-developers/). For up to date documentation for GitHub Copilot, please visit https://docs.github.com/en/copilot.",
+      "source_url": "https://github.blog",
+      "homepage": "https://github.com/features/copilot",
+      "github": "https://github.com/github/copilot-docs",
+      "quality_score": 8
+    },
+    "analyst_finding": "This row repeats the same obsolete Copilot documentation text as the SDK row and contains no sandbox specification. Recover the actual Copilot Sandboxes publisher page or package and verify environment image, repository/secret injection, network, lifetime, logs, persistence and escape controls. Do not infer isolation from the product name.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:google-adk",
+    "occurrences": [
+      "elements_index/elements/7476",
+      "tools/tools/495"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Google ADK",
+      "slug": "google-adk",
+      "company": "Google",
+      "category": "agents",
+      "open_source": true,
+      "description": "Google's open-source Agent Development Kit — a flexible framework for building multi-agent AI applications with Gemini models, featuring a built-in evaluation harness, tool integration, streaming, and both local and cloud deployment options.",
+      "source_url": "https://github.com/google/adk-python",
+      "quality_score": 8
+    },
+    "analyst_finding": "Google ADK spans agents, evaluation, tools, streaming and local/cloud deployment. Pin the Python package, optional plugins and deployment templates separately; inspect model/provider credentials, code/tool execution, session and artifact stores, telemetry and evaluation data. Multi-agent examples and Gemini integration do not make every deployment Google-hosted or safe.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:google-mcp-servers",
+    "occurrences": [
+      "elements_index/elements/7478",
+      "tools/tools/497"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Google MCP Servers",
+      "slug": "google-mcp-servers",
+      "company": "Google",
+      "category": "integration",
+      "open_source": true,
+      "description": "Google's official open-source collection of MCP servers giving AI agents unified access to Google Workspace, Search, Cloud, and developer services—covering Docs, Drive, Calendar, Maps, BigQuery, and more through a single repository.",
+      "source_url": "https://github.com/google/mcp",
+      "quality_score": 8
+    },
+    "analyst_finding": "The claimed single collection covering Workspace, Search, Cloud and Maps needs exact repository and subpackage evidence; broad organization naming may hide separate servers and auth models. Pin each server manifest and enumerate OAuth scopes, read/write tools, quotas, user/account selection, secret redaction and audit. Workspace messaging and Cloud resource changes require human confirmation.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:headroom",
+    "occurrences": [
+      "elements_index/elements/7481",
+      "tools/tools/500"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Headroom (MCP/Python library)",
+      "slug": "headroom",
+      "company": "Community",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Headroom · Service personnalisé en sonorisation pour la location d'équipement audio, la planification, l'installation et l'enregistrement de tous type de projets, notamment les séries télévisées, les publicités et le cinéma.",
+      "source_url": "https://github.com/chopratejas/headroom",
+      "homepage": "https://headroom.io",
+      "quality_score": 8
+    },
+    "analyst_finding": "The frozen description is for a French audio-equipment and recording service, while the repository points to an unrelated AI context-compression project. This is a hard identity collision: do not merge the business with the library. Recover the originating entity for each, assign distinct stable IDs and only then pin code, privacy, OS and data behavior.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:helicone",
+    "occurrences": [
+      "elements_index/elements/7482",
+      "tools/tools/501"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Helicone",
+      "slug": "helicone",
+      "company": "Helicone",
+      "category": "productivity",
+      "open_source": true,
+      "description": "One-line LLM observability proxy — rerouting API calls through Helicone adds automatic request logging, cost tracking, latency metrics, and prompt versioning for any OpenAI or Anthropic model without SDK changes.",
+      "source_url": "https://github.com/Helicone/helicone",
+      "homepage": "https://helicone.ai",
+      "quality_score": 8
+    },
+    "analyst_finding": "An observability proxy sees prompts, responses, headers, model identifiers, latency and cost. Pin the gateway and dashboard deployments, inspect authentication, provider-key forwarding, redaction, sampling, caching, regional storage and retention, and separate self-hosted from Helicone Cloud. A one-line endpoint change can expand the data processor boundary substantially.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:hunyuan-video",
+    "occurrences": [
+      "elements_index/elements/7485",
+      "tools/tools/504"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "HunyuanVideo",
+      "slug": "hunyuan-video",
+      "company": "Tencent",
+      "category": "video creation",
+      "open_source": true,
+      "description": "Tencent's open-source video generation model optimized for consumer GPUs, producing cinematic-quality video from text prompts at resolutions competitive with closed commercial video generation models.",
+      "source_url": "https://github.com/Tencent/HunyuanVideo",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row makes quality and consumer-GPU claims without exact weights, model version or benchmark. Pin Tencent's code, checkpoints, VAE/text encoders and licenses, scan download/build scripts, and state VRAM, precision, resolution, runtime and supported OS. Prompts and generated media may remain local only in a complete local deployment.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:jadx-ai-mcp",
+    "occurrences": [
+      "elements_index/elements/7487",
+      "tools/tools/506"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "JADX AI MCP",
+      "slug": "jadx-ai-mcp",
+      "company": "Community",
+      "category": "code",
+      "open_source": true,
+      "description": "MCP server wrapping JADX, the popular Android/Java decompiler — enables AI agents to reverse-engineer APKs and JAR files, browse decompiled classes, and analyze security vulnerabilities. 2.3k GitHub stars.",
+      "source_url": "https://github.com/zinja-coder/jadx-ai-mcp",
+      "quality_score": 8
+    },
+    "analyst_finding": "The publisher repository is a Java 11+ JADX GUI plugin with an embedded Javalin HTTP server and routes that expose decompiled classes, resources, cross-references, comments and refactoring functions to an AI client. Exact Maven manifest and implementation are pinned in publisher_review. Bind address, project/APK confidentiality, write-capable routes and client authorization require strict local isolation; use only on binaries the operator may analyze.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "zinja-coder",
+      "repository": "https://github.com/zinja-coder/jadx-ai-mcp",
+      "revision": "e2275bfb47afbc9e6b7022a19e78456b1ff7f078",
+      "revision_tree_url": "https://github.com/zinja-coder/jadx-ai-mcp/tree/e2275bfb47afbc9e6b7022a19e78456b1ff7f078",
+      "revision_archive_url": "https://github.com/zinja-coder/jadx-ai-mcp/archive/e2275bfb47afbc9e6b7022a19e78456b1ff7f078.tar.gz",
+      "git_archive_sha256": "9669b4d48bd304b48ac4f93676aa8ff2d6d7737e270897b971fdcee7d3ace486",
+      "artifacts": [
+        {
+          "type": "maven_manifest",
+          "path": "pom.xml",
+          "direct_url": "https://raw.githubusercontent.com/zinja-coder/jadx-ai-mcp/e2275bfb47afbc9e6b7022a19e78456b1ff7f078/pom.xml",
+          "sha256": "f3f4fc88912dafaacd2f179a7e7167dbf0bbe1fd92133e682f713cbd6f2ec4fb"
+        },
+        {
+          "type": "plugin_implementation",
+          "path": "src/main/java/com/zinja/JadxAIPlugin.java",
+          "direct_url": "https://raw.githubusercontent.com/zinja-coder/jadx-ai-mcp/e2275bfb47afbc9e6b7022a19e78456b1ff7f078/src/main/java/com/zinja/JadxAIPlugin.java",
+          "sha256": "9449a866b9243cdb9e7b916e3f36b84538a0b5b5d9e7024b90ec9e9f11d4ccb3"
+        },
+        {
+          "type": "server_implementation",
+          "path": "src/main/java/com/zinja/PluginServer.java",
+          "direct_url": "https://raw.githubusercontent.com/zinja-coder/jadx-ai-mcp/e2275bfb47afbc9e6b7022a19e78456b1ff7f078/src/main/java/com/zinja/PluginServer.java",
+          "sha256": "1e0d6a554ce1feef4440782bd0c277b73e69e06b22a475ba47589011cbf07b6f"
+        },
+        {
+          "type": "write_route_implementation",
+          "path": "src/main/java/com/zinja/routes/RefactoringRoutes.java",
+          "direct_url": "https://raw.githubusercontent.com/zinja-coder/jadx-ai-mcp/e2275bfb47afbc9e6b7022a19e78456b1ff7f078/src/main/java/com/zinja/routes/RefactoringRoutes.java",
+          "sha256": "30b97473376febbb9976a82a877cc97293dd9ec94ce63ba960478a187b8795ba"
+        },
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/zinja-coder/jadx-ai-mcp/e2275bfb47afbc9e6b7022a19e78456b1ff7f078/README.md",
+          "sha256": "a516b3bd97ae9924388f0c1ad7545bdcdc46dee1cf0a560103e105e956b09536"
+        }
+      ],
+      "artifact_distinction": "The Maven manifest, Java plugin/server code and documentation are separate artifacts. No SKILL.md or standalone prompt text is present in the reviewed package.",
+      "scan_scope": {
+        "tracked_files": 65,
+        "text_files_scanned_under_1_mib": 50,
+        "binary_files_skipped": 13,
+        "files_over_1_mib_skipped": 2,
+        "method": "Static case-insensitive regex indicator scan of every tracked text file under 1 MiB; binary assets and two oversized files were excluded from text indicators.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 0,
+            "lines": 0
+          },
+          "network": {
+            "files": 20,
+            "lines": 149
+          },
+          "credentials_or_secrets": {
+            "files": 3,
+            "lines": 3
+          },
+          "deletion": {
+            "files": 4,
+            "lines": 7
+          },
+          "dynamic_execution": {
+            "files": 0,
+            "lines": 0
+          }
+        }
+      },
+      "os": "Java 11+ Maven plugin loaded into the JADX GUI; desktop OS support follows Java and JADX. External MCP clients may add their own Python or Node requirements but are not part of the reviewed Java package.",
+      "data_handling": "The embedded Javalin HTTP server exposes decompiled APK/JAR classes, resources, cross-references, comments and refactoring operations to connected clients. Decompiled proprietary code and write-capable project state can leave the GUI process through the local server; bind address, authentication and client trust are critical.",
+      "malware_check": "No malware clearance. Fifty text files under 1 MiB were statically indicator-scanned; 13 binary files and two oversized files were skipped. Maven dependencies were not downloaded or audited, the plugin was not loaded and no APK/JAR was analyzed.",
+      "readiness_interpretation": "Exact publisher plugin implementation and Maven package are revision-pinned and integrity-addressed. Runtime server binding, client authentication, target authorization and write-route controls remain unresolved deployment requirements."
+    }
+  },
+  {
+    "id": "tool:kokoro-tts",
+    "occurrences": [
+      "elements_index/elements/7491",
+      "tools/tools/510"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Kokoro TTS",
+      "slug": "kokoro-tts",
+      "company": "Community (hexgrad)",
+      "category": "voice",
+      "open_source": true,
+      "description": "Apache 2.0 text-to-speech model with 82M parameters ranked #1 on the TTS Arena leaderboard, supporting 9 languages with real-time inference speed deployable on consumer hardware.",
+      "source_url": "https://github.com/hexgrad/kokoro",
+      "quality_score": 8
+    },
+    "analyst_finding": "Pin the exact Kokoro code, model weights, voice packs and licenses; the row's 82M parameters, language count, leaderboard rank and real-time claim need dated model-card and benchmark evidence. Document phonemizer dependencies, voice data provenance, CPU/GPU/OS, output rights and whether text or audio leaves the machine.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:llm-guard",
+    "occurrences": [
+      "elements_index/elements/7493",
+      "tools/tools/512"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LLM Guard",
+      "slug": "llm-guard",
+      "company": "Protect AI",
+      "category": "security",
+      "open_source": true,
+      "description": "A local AI firewall for developers. Point your agent or app at Domestique and it redacts secrets and PII out of your prompts\n   before  they reach OpenAI, Anthropic, or any LLM. For CLI/API tools the setup is just one env var — no CA, no system proxy, no admin.",
+      "source_url": "https://github.com/protectai/llm-guard",
+      "github": "https://github.com/llm-guard/llm-guard",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row describes a product called Domestique and a transparent local proxy, while source_url and github identify two differently named LLM Guard repositories. This is provenance contamination. Resolve the exact publisher and implementation before evaluating secret/PII redaction, TLS/proxy behavior, false negatives, logs and failure mode; never rely on a filter as the sole control for sensitive data.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:ltx-video",
+    "occurrences": [
+      "elements_index/elements/7495",
+      "tools/tools/514"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LTX Video",
+      "slug": "ltx-video",
+      "company": "Lightricks",
+      "category": "video creation",
+      "open_source": true,
+      "description": "LTX-Video\n\n (https://ltx.video)\n (https://huggingface.co/Lightricks/LTX-Video)\n (https://app.ltx.studio/ltx-2-playground/t2v)\n (https://arxiv.org/abs/2501.00103)\n (https://github.com/Lightricks/LTX-Video-Trainer)\n (https://discord.gg/ltxplatform)\n\nThis is the official repository for LTX-Video. ---\n\n 🚀 New: LTX-2 is Now Available! We're excited to announce LTX-2(https://github.com/Lightricks/LTX-2) - the next generation of LTX with synchronized audio+video generation!",
+      "source_url": "https://github.com/Lightricks/LTX-Video",
+      "github": "https://github.com/Lightricks/ltx-video",
+      "quality_score": 8
+    },
+    "analyst_finding": "The record mixes LTX-Video, LTX-2, trainer, hosted playground and paper links. Treat each model generation separately and pin exact weights, code and license. Scan model-download and native dependencies; document GPU/VRAM, prompt and media paths, audio generation, safety filters and output rights. A newer linked generation must not silently replace the frozen artifact.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:langflow",
+    "occurrences": [
+      "elements_index/elements/7496",
+      "tools/tools/515"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LangFlow",
+      "slug": "langflow",
+      "company": "DataStax",
+      "category": "agents",
+      "open_source": true,
+      "description": "(https://github.com/langflow-ai/langflow/releases)\n (https://opensource.org/licenses/MIT)\n (https://pypistats.org/packages/langflow)\n (https://twitter.com/langflow_ai)\n (https://www.youtube.com/@Langflow)\n (https://discord.gg/EqksyE2EX9)\n (https://deepwiki.com/langflow-ai/langflow)\n\nLangflow(https://langflow.org) is a powerful platform for building and deploying AI-powered agents and workflows. It provides developers with both a visual authoring experience and built-in API and MCP servers that t",
+      "source_url": "https://github.com/langflow-ai/langflow",
+      "github": "https://github.com/logspace-ai/langflow",
+      "quality_score": 8
+    },
+    "analyst_finding": "The repository ownership changed from logspace-ai to langflow-ai, so pin the canonical redirect and exact release. Langflow can store flows, credentials, uploaded documents and expose API/MCP servers; inspect authentication, secret encryption, custom components, code execution, network binding, telemetry and database migrations. Visual authoring does not constrain component authority.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:livekit-agents",
+    "occurrences": [
+      "elements_index/elements/7502",
+      "tools/tools/521"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LiveKit Agents",
+      "slug": "livekit-agents",
+      "company": "LiveKit",
+      "category": "voice",
+      "open_source": true,
+      "description": "LiveKit: Real-time video, audio and data for developers\n\nLiveKit(https://livekit.io) is an open source project that provides scalable, multi-user conferencing based on WebRTC. It's designed to provide everything you need to build real-time video audio data capabilities in your applications. LiveKit's server is written in Go, using the awesome Pion WebRTC(https://github.com/pion/webrtc) implementation.",
+      "source_url": "https://github.com/livekit/agents",
+      "github": "https://github.com/livekit/livekit",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row describes the LiveKit WebRTC server while source_url points to the Agents repository and github points to livekit/livekit. Separate real-time infrastructure from the agent framework. Pin each package, then document audio/video/data transport, recording, STT/TTS/LLM providers, room tokens, egress, retention, latency and consent.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:lobechat",
+    "occurrences": [
+      "elements_index/elements/7504",
+      "tools/tools/523"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LobeChat",
+      "slug": "lobechat",
+      "company": "LobeHub",
+      "category": "voice",
+      "open_source": true,
+      "description": "Open-source self-hosted ChatGPT/Claude-style UI with a plugin system, 100+ integrations, file upload, TTS, and simultaneous multi-model switching — highly customizable alternative to vendor chat UIs.",
+      "source_url": "https://github.com/lobehub/lobe-chat",
+      "quality_score": 8
+    },
+    "analyst_finding": "A self-hosted chat UI with plugins, uploads, TTS and many model providers has a wide data and extension surface. Pin the exact web/server release and deployment image, inspect authentication, database/object storage, provider keys, plugins, telemetry, SSRF and file parsing. Self-hosting the UI does not keep prompts local when cloud providers are configured.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:mcp-agent-lastmile",
+    "occurrences": [
+      "elements_index/elements/7508",
+      "tools/tools/527"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "MCP Agent",
+      "slug": "mcp-agent-lastmile",
+      "company": "LastMile AI",
+      "category": "agents",
+      "open_source": true,
+      "description": "Purpose-built agent framework pairing Anthropic's Building Effective Agents workflow patterns with a batteries-included MCP runtime — provides pre-built parallel, orchestrator, and pipeline topologies.",
+      "source_url": "https://github.com/lastmile-ai/mcp-agent",
+      "quality_score": 8
+    },
+    "analyst_finding": "The framework packages reusable orchestration patterns around MCP, but topology names do not prove safe execution. Pin Python/TypeScript distributions and examples, inspect model and server credentials, tool approvals, memory, tracing and cancellation, and test parallel/orchestrator failure behavior. Anthropic workflow inspiration is not publisher endorsement or correctness evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:mcp-toolbox-databases",
+    "occurrences": [
+      "elements_index/elements/7509",
+      "tools/tools/528"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "MCP Toolbox for Databases",
+      "slug": "mcp-toolbox-databases",
+      "company": "Google",
+      "category": "integration",
+      "open_source": true,
+      "description": "Google's open-source MCP server that connects AI agents, IDEs, and LLM applications directly to enterprise databases — handles authentication, connection pooling, and schema introspection so agents can query data without manual setup.",
+      "source_url": "https://github.com/googleapis/mcp-toolbox",
+      "quality_score": 8
+    },
+    "analyst_finding": "A database MCP server can expose schemas and execute queries under application credentials. Pin the exact toolbox release, database drivers and deployment image; enumerate supported auth, TLS, connection pooling, statement parameterization, read-only controls, row/column filtering, query limits and audit logs. Human confirmation is required for mutations and expensive scans.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:mcp-use",
+    "occurrences": [
+      "elements_index/elements/7510",
+      "tools/tools/529"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "MCP Use",
+      "slug": "mcp-use",
+      "company": "MCP Use",
+      "category": "integration",
+      "open_source": true,
+      "description": "Fullstack MCP framework for developing MCP apps for Claude/ChatGPT and MCP servers for AI agents — 10.1k stars providing a unified development surface from server to client.",
+      "source_url": "https://github.com/mcp-use/mcp-use",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row describes a full-stack framework rather than one installable server. Pin client, server, web and cloud packages separately and inspect remote MCP trust, OAuth/API keys, tool schemas, browser/UI state, telemetry and deployment defaults. A unified surface can obscure which process holds credentials and where prompts, tool results and traces are sent.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:mastra",
+    "occurrences": [
+      "elements_index/elements/7512",
+      "tools/tools/531"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Mastra",
+      "slug": "mastra",
+      "company": "Mastra AI",
+      "category": "agents",
+      "open_source": true,
+      "description": "Mastra\n\n (https://www.npmjs.com/package/@mastra/core)\n (https://github.com/mastra-ai/mastra/actions/workflows/github-code-scanning/codeql)\n (https://github.com/mastra-ai/mastra/stargazers)\n (https://discord.gg/mastra-ai)\n (https://x.com/mastra)\n (https://www.npmjs.com/package/@mastra/core)\n (https://www.ycombinator.com/companies?batch=W25)\n\nMastra is a framework for building AI-powered applications and agents with a modern TypeScript stack. It includes everything you need to go from early protot",
+      "source_url": "https://github.com/mastra-ai/mastra",
+      "homepage": "https://mastra.ai",
+      "github": "https://github.com/mastra-ai/mastra",
+      "quality_score": 8
+    },
+    "analyst_finding": "Mastra is a large TypeScript framework spanning agents, workflows, memory, evals and deployment. Pin the relevant packages and adapters rather than the monorepo as one unit; inspect provider credentials, code/tool execution, storage, tracing, telemetry and remote services. Promotional completeness and star counts are not package-readiness evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:mem0",
+    "occurrences": [
+      "elements_index/elements/7514",
+      "tools/tools/533"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Mem0",
+      "slug": "mem0",
+      "company": "Mem0 AI",
+      "category": "agents",
+      "open_source": true,
+      "description": "Learn more \n  ·\n   Join Discord \n  ·\n   Demo \n \n\n \n   \n     \n   \n   \n     \n   \n   \n     \n   \n   \n     \n   \n   \n     \n   \n   \n     \n   \n \n\n \n    📄 Benchmarking Mem0's token-efficient memory algorithm →  \n \n\n New Memory Algorithm (April 2026)\n\n| Benchmark | Old | New  | Tokens  | Latency p50  |\n| --- | --- | --- | --- | --- |\n| LoCoMo | 71.4 | 92.5 | 7.0K  | 0.88s  |\n| LongMemEval | 67.8 | 94.4 | 6.8K  | 1.09s  |\n| BEAM (1M) | — | 64.1 | 6.7K  | 1.00s  |\n| BEAM (10M) | — | 48.6 | 6.9K  | 1.05s  |\n",
+      "source_url": "https://github.com/mem0ai/mem0",
+      "github": "https://github.com/mem0ai/mem0",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row embeds benchmark results for a newer memory algorithm without dataset revision, evaluator or reproducibility details. Pin the exact Mem0 code and memory backend, then reproduce metrics and document user/profile storage, embeddings and LLM calls, graph/vector databases, tenant isolation, deletion and retention. Persistent memory can amplify stale or injected facts.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:microsoft-fabric-mcp",
+    "occurrences": [
+      "elements_index/elements/7517",
+      "tools/tools/536"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Microsoft Fabric MCP",
+      "slug": "microsoft-fabric-mcp",
+      "company": "Microsoft",
+      "category": "integration",
+      "open_source": true,
+      "description": "Official MCP server providing comprehensive access to Microsoft Fabric's data analytics APIs — supports querying lakehouses, warehouses, and real-time intelligence services from AI agents.",
+      "source_url": "https://github.com/microsoft/mcp",
+      "quality_score": 8
+    },
+    "analyst_finding": "The broad microsoft/mcp repository does not identify an exact Fabric server package or tool list. Pin its subdirectory, manifest and release, then enumerate tenant/workspace scopes, lakehouse and warehouse query permissions, write operations, secrets, data residency and audit. Analytics queries may expose large sensitive datasets and incur compute costs.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:microsoft-teams-mcp",
+    "occurrences": [
+      "elements_index/elements/7518",
+      "tools/tools/537"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Microsoft Teams MCP",
+      "slug": "microsoft-teams-mcp",
+      "company": "Microsoft",
+      "category": "integration",
+      "open_source": true,
+      "description": "Official MCP server giving AI agents full control over Microsoft Teams — creating and reading chats, managing channels, sending messages, and looking up users across the workspace.",
+      "source_url": "https://github.com/microsoft/mcp",
+      "homepage": "https://docs.microsoft.com/en-us/microsoftteams/platform/",
+      "quality_score": 8
+    },
+    "analyst_finding": "The record claims full Teams control but points only to Microsoft's broad MCP repository. Locate and pin the exact Teams package and verify whether it is official and current. Enumerate delegated/application Graph scopes, tenant and user selection, message and membership writes, attachments, retention, confirmation and audit; messaging actions affect real people.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:minimax-mcp",
+    "occurrences": [
+      "elements_index/elements/7520",
+      "tools/tools/539"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "MiniMax MCP",
+      "slug": "minimax-mcp",
+      "company": "MiniMax",
+      "category": "voice",
+      "open_source": true,
+      "description": "Official MiniMax MCP server that gives AI agents API access to MiniMax's text-to-speech, image generation, and video generation capabilities, enabling multimodal content creation directly from Claude or other MCP clients.",
+      "source_url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "quality_score": 8
+    },
+    "analyst_finding": "The publisher Python package exposes speech, voice cloning, image and video generation over stdio or SSE and can use local files or URLs. Exact code, manifests and static scope are pinned in publisher_review. Prompts and media go to the selected regional MiniMax API, outputs may download locally, and voice cloning requires consent. The demo config contains a credential-shaped JWT example and must never be reused as a real secret.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "MiniMax AI",
+      "repository": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "revision": "2904f3333474cc020676b6c91676656bc4d03b3b",
+      "revision_tree_url": "https://github.com/MiniMax-AI/MiniMax-MCP/tree/2904f3333474cc020676b6c91676656bc4d03b3b",
+      "revision_archive_url": "https://github.com/MiniMax-AI/MiniMax-MCP/archive/2904f3333474cc020676b6c91676656bc4d03b3b.tar.gz",
+      "git_archive_sha256": "288025df53f899de2e8859f66abd5d301ba74d6c7a9d26f37e0ea86a66b930c8",
+      "artifacts": [
+        {
+          "type": "python_package_manifest",
+          "path": "pyproject.toml",
+          "direct_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-MCP/2904f3333474cc020676b6c91676656bc4d03b3b/pyproject.toml",
+          "sha256": "68517efaf346c5e592b9123e36d583733f5ea6dc2037e02c01e3d2cf170f1537"
+        },
+        {
+          "type": "mcp_client_configuration_example",
+          "path": "mcp_server_config_demo.json",
+          "direct_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-MCP/2904f3333474cc020676b6c91676656bc4d03b3b/mcp_server_config_demo.json",
+          "sha256": "f5c47b385e6c61b38acf03e24c7ebda4715187efd093cb874405567124b8e53e"
+        },
+        {
+          "type": "environment_configuration_example",
+          "path": ".env.example",
+          "direct_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-MCP/2904f3333474cc020676b6c91676656bc4d03b3b/.env.example",
+          "sha256": "f8a60a4df4b194fdd3fea610596292205dab12ecc69e8b8b2057c30a3f445a14"
+        },
+        {
+          "type": "mcp_server_implementation",
+          "path": "minimax_mcp/server.py",
+          "direct_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-MCP/2904f3333474cc020676b6c91676656bc4d03b3b/minimax_mcp/server.py",
+          "sha256": "35a93f541971a977c899f99b68018226a923007a829fcb686f920d07db8ad4cb"
+        },
+        {
+          "type": "api_client_implementation",
+          "path": "minimax_mcp/client.py",
+          "direct_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-MCP/2904f3333474cc020676b6c91676656bc4d03b3b/minimax_mcp/client.py",
+          "sha256": "90e9486c737b167ed57b8fbbe1ce348c125d9e701ba94ba940310484b102e114"
+        },
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-MCP/2904f3333474cc020676b6c91676656bc4d03b3b/README.md",
+          "sha256": "1a08c2f06c685cbfe73d32404253937d42f3a5a2bf7070b5bbc19112c81d5178"
+        }
+      ],
+      "artifact_distinction": "Python code, package manifest and configuration examples are separated. The demo configuration contains a credential-shaped example literal; it is not verified as a live secret and must not be reused. No SKILL.md or standalone prompt package is present.",
+      "scan_scope": {
+        "tracked_files": 29,
+        "text_files_scanned_under_1_mib": 29,
+        "binary_files_skipped": 0,
+        "files_over_1_mib_skipped": 0,
+        "method": "Static case-insensitive regex indicator scan of every tracked text file under 1 MiB; dependencies were not installed or executed.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 1,
+            "lines": 5
+          },
+          "network": {
+            "files": 13,
+            "lines": 115
+          },
+          "credentials_or_secrets": {
+            "files": 7,
+            "lines": 23
+          },
+          "deletion": {
+            "files": 2,
+            "lines": 2
+          },
+          "dynamic_execution": {
+            "files": 0,
+            "lines": 0
+          }
+        }
+      },
+      "os": "Python >=3.10 package supporting stdio and SSE. Documentation covers common MCP clients and notes Windows Developer Mode for local filesystem behavior; service compatibility depends on the chosen regional MiniMax API endpoint.",
+      "data_handling": "Prompts, text, voice samples, images, video inputs or local file contents are sent to the configured MiniMax regional API. Generated output may be returned as remote URLs or downloaded to a configured local output/base path. API keys and voice-cloning inputs require strict secret handling and explicit subject consent.",
+      "malware_check": "No malware clearance. All 29 tracked text files were statically indicator-scanned; dependencies were not installed or audited, no API key was used, no media was uploaded and no generated URL or file was retrieved.",
+      "readiness_interpretation": "Exact publisher implementation and Python package are revision-pinned and integrity-addressed. Regional service terms, media rights, voice consent, billing and output handling remain runtime controls."
+    }
+  },
+  {
+    "id": "tool:notion-mcp",
+    "occurrences": [
+      "elements_index/elements/7524",
+      "tools/tools/543"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Notion MCP Server",
+      "slug": "notion-mcp",
+      "company": "Notion",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Official Notion MCP exposing pages, databases, and blocks as queryable tools so AI agents can read, search, create, and update workspace content without leaving their session.",
+      "source_url": "https://github.com/notionhq/notion-mcp-server",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row names an official Notion server with read and write access, but the referenced repository could not be cloned anonymously in this run and returned a credential prompt. It therefore receives no readiness credit. Retry the canonical publisher endpoint later; once accessible, pin OAuth scopes, manifests, page/database/block tools, workspace selection, write confirmation and content retention.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "publisher_exception": "backlog-research/exceptions/096-publishers.json#tool:notion-mcp"
+  },
+  {
+    "id": "tool:open-webui",
+    "occurrences": [
+      "elements_index/elements/7525",
+      "tools/tools/544"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Open WebUI",
+      "slug": "open-webui",
+      "company": "Community",
+      "category": "productivity",
+      "open_source": true,
+      "description": "Open WebUI 👋\n\n \n \n \n \n \n \n \n (https://discord.gg/5rJgQTnV4s)\n (https://github.com/sponsors/open-webui)\n\n \n\nOpen WebUI is an extensible(https://docs.openwebui.com/features/extensibility/plugin), feature-rich, and user-friendly self-hosted AI platform designed to operate entirely offline. It supports various LLM runners like Ollama and OpenAI-compatible APIs, with built-in inference engine for RAG, making it a powerful AI deployment solution. Passionate about open-source AI?",
+      "source_url": "https://github.com/open-webui/open-webui",
+      "github": "https://github.com/open-webui/open-webui",
+      "quality_score": 8
+    },
+    "analyst_finding": "The statement that Open WebUI operates entirely offline is configuration-dependent: OpenAI-compatible providers, web search, plugins and update checks can use the network. Pin the exact image/source release, scan extensions and dependencies, and document authentication, database, uploads/RAG vectors, model endpoints, telemetry, network binding, backups and deletion.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  }
+]

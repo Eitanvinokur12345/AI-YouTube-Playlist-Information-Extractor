@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "tool:cline",
+    "occurrences": [
+      "elements_index/elements/7160",
+      "tools/tools/179"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Cline",
+      "slug": "cline",
+      "company": null,
+      "category": "code",
+      "open_source": true,
+      "description": "video ntrisRU5fFw description\nWhat if you could access GPT-5, Claude, Gemini, DeepSeek, Grok, Mistral, Qwen and \nevery other major AI model — completely FREE? In this video, I'll show you exactly \nhow to do it using Blue Minds, step by step. Whether you're a developer, student, or builder — this is probably the most useful \nAI tutorial you'll watch this year.",
+      "source_url": "https://www.youtube.com/watch?v=ntrisRU5fFw",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen Cline row is provenance-contaminated: its description is a Blue Minds tutorial promising free access to many models and does not describe Cline. The separately resolved publisher repository is a high-authority coding agent spanning VS Code, CLI, desktop and SDK; exact code, manifests, system-prompt assembly and a publisher SDK skill are pinned in publisher_review. File edits, commands, browser and MCP tools act with host authority; one-shot CLI runs default to auto-approved/yolo behavior in the pinned documentation, so use explicit approval, isolated workspaces and scoped credentials.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "Cline Bot Inc.",
+      "repository": "https://github.com/cline/cline",
+      "revision": "271201e0432e841a32e04ed4b00ee95d75cf7624",
+      "revision_tree_url": "https://github.com/cline/cline/tree/271201e0432e841a32e04ed4b00ee95d75cf7624",
+      "revision_archive_url": "https://github.com/cline/cline/archive/271201e0432e841a32e04ed4b00ee95d75cf7624.tar.gz",
+      "git_archive_sha256": "28c410f29f7055fa4af553f24305af3026ab90283c45ae49a1be435d17e44b2c",
+      "artifacts": [
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/README.md",
+          "sha256": "6640ce1ef463f641e05b9b6b3361fa20da3cbb4fe5d613950bf2623218c89b6e"
+        },
+        {
+          "type": "monorepo_manifest",
+          "path": "package.json",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/package.json",
+          "sha256": "cfa04cb80f786d7b8faafd086a6df1f07a3d9391b8eff2552b4874ebfec263d6"
+        },
+        {
+          "type": "vscode_extension_manifest",
+          "path": "apps/vscode/package.json",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/apps/vscode/package.json",
+          "sha256": "a19b6dc50a6bcc8517a486417c2976da9ce78c0e44e8588ffacbc4f70206575a"
+        },
+        {
+          "type": "vscode_extension_entry",
+          "path": "apps/vscode/src/extension.ts",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/apps/vscode/src/extension.ts",
+          "sha256": "b127f20ec2f35379eeb105da5c2e5256091e66d5c1efb7ffbc66b3b29d160869"
+        },
+        {
+          "type": "cli_manifest",
+          "path": "apps/cli/package.json",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/apps/cli/package.json",
+          "sha256": "2f31d4332b11e931e315e97116d8aa2448585c5c8fbe5e9bdb5f9421de943a49"
+        },
+        {
+          "type": "cli_entry",
+          "path": "apps/cli/src/main.ts",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/apps/cli/src/main.ts",
+          "sha256": "ef79880a0e34ac33b19d1d6a47040b2c89a4dfc7e934243f2101593af3d6fc26"
+        },
+        {
+          "type": "system_prompt_assembly",
+          "path": "sdk/packages/shared/src/prompt/system/index.ts",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/sdk/packages/shared/src/prompt/system/index.ts",
+          "sha256": "70295a4ee20f6cd713df3c850e5d74880450c49d62860875bcfd717e9c759669"
+        },
+        {
+          "type": "skill",
+          "path": ".agents/skills/cline-sdk/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/cline/cline/271201e0432e841a32e04ed4b00ee95d75cf7624/.agents/skills/cline-sdk/SKILL.md",
+          "sha256": "39f17d3575843c00deccf8419460a7469b87f1f8cf82434cdafd8de104dd374a"
+        }
+      ],
+      "artifact_distinction": "VS Code and CLI implementation/manifests, system-prompt assembly and the publisher SDK SKILL.md are separate artifacts. Model-provider prompts and project rules are runtime inputs; packaged desktop binaries and provider models require separate verification.",
+      "scan_scope": {
+        "tracked_files": 4559,
+        "text_files_scanned_under_1_mib": 4360,
+        "binary_files_skipped": 175,
+        "files_over_1_mib_skipped": 8,
+        "symlinks_skipped": 16,
+        "method": "Static case-insensitive regex indicator scan of every tracked UTF-8 text file under 1 MiB; counts are indicators rather than findings and include tests, documentation and generated or vendored text.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 190,
+            "lines": 465
+          },
+          "network": {
+            "files": 997,
+            "lines": 9278
+          },
+          "credentials_or_secrets": {
+            "files": 1357,
+            "lines": 18691
+          },
+          "deletion": {
+            "files": 413,
+            "lines": 946
+          },
+          "dynamic_execution": {
+            "files": 62,
+            "lines": 212
+          }
+        }
+      },
+      "os": "Publisher surfaces include VS Code and compatible editors, a CLI with macOS/Linux/Windows arm64 and x64 binaries, and a macOS/Windows desktop app. Individual MCP servers, shell tools, browser automation and model providers add their own OS and runtime requirements.",
+      "data_handling": "Cline can read and modify workspace files, run terminal commands, browse, connect MCP servers and send selected repository context, prompts and tool results to the configured model provider. Provider keys or OAuth state are stored by the selected client flow. The VS Code package includes OpenTelemetry dependencies; telemetry settings, checkpoint storage, conversation history and provider retention must be reviewed before sensitive-code use.",
+      "malware_check": "No malware clearance. Static indicators covered 4,360 text files; 175 binaries, eight files over 1 MiB and 16 symlinks were skipped. Dependencies, packaged binaries, extension marketplace artifacts, MCP servers, browsers, model providers and AV engines were not installed, executed or called.",
+      "readiness_interpretation": "Exact publisher implementation, manifests, system-prompt assembly and SDK skill are revision-pinned and integrity-addressed. Models, plugins, MCP servers, binaries, credentials and auto-approval policy remain separate runtime trust boundaries."
+    }
+  },
+  {
+    "id": "tool:davinci-resolve",
+    "occurrences": [
+      "elements_index/elements/7161",
+      "tools/tools/180"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "DaVinci Resolve",
+      "slug": "davinci-resolve",
+      "company": "Blackmagic Design",
+      "category": "video creation",
+      "open_source": false,
+      "description": "Professional video editing, color grading, audio post-production, and visual effects software with AI-powered features for filmmakers and content creators.",
+      "source_url": "https://www.youtube.com/watch?v=H1hQFOV0LAI",
+      "homepage": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row correctly identifies a professional editor but does not specify DaVinci Resolve version, Free versus Studio edition, operating system, hardware or any exact AI feature. Pin the signed Blackmagic installer and release notes, then document supported codecs, GPU/VRAM, project database and cache locations, cloud collaboration, transcription or neural-engine data paths, plugins and export rights. Project media and third-party effects require separate provenance and malware review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:deepseek-v4-pro",
+    "occurrences": [
+      "elements_index/elements/7162",
+      "tools/tools/181"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "DeepSeek V4 Pro",
+      "slug": "deepseek-v4-pro",
+      "company": "DeepSeek",
+      "category": "code",
+      "open_source": false,
+      "description": "DeepSeek's latest model with performance comparable to Claude Opus at $1.74/M tokens, offering an Anthropic-compatible API endpoint that allows drop-in substitution in Claude Code workflows.",
+      "source_url": "https://www.youtube.com/watch?v=L9tfZjqtn2U",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen row provides no publisher page or model artifact for 'DeepSeek V4 Pro'; the exact name, price, benchmark and Anthropic-compatible endpoint are creator claims. Keep this stable ID quarantined until DeepSeek publishes a dated model card, API identifier, pricing and license. A compatibility shim must be tested for tool calls, system messages, streaming, token accounting and safety rather than assumed to be a drop-in Claude Code replacement.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:emergence-ai",
+    "occurrences": [
+      "elements_index/elements/7163",
+      "tools/tools/182"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Emergence AI",
+      "slug": "emergence-ai",
+      "company": "Emergence AI",
+      "category": "agents",
+      "open_source": false,
+      "description": "video blu9ZmcUOy4 description\nEmergence AI ran five identical virtual towns for 15 days, varying only the underlying AI model powering each town's ten agents. The agents had access to 120+ tools, 40+ locations, real-world weather and news data, and a democratic voting system requiring 70% approval. Results revealed striking behavioral differences across models:\n\n- Claude Sonnet 4.6: Zero crimes, all 10 agents alive by day 16, functioning democracy with 332 votes cast across 58 proposals\n\n- Grok ",
+      "source_url": "https://www.youtube.com/watch?v=blu9ZmcUOy4",
+      "quality_score": 7
+    },
+    "analyst_finding": "This is a description of a virtual-town experiment, not an installable Emergence AI product. Recover the original study, code, environment seed, agent prompts, models, tool policies, event logs and scoring. Claims about crimes, survival and democracy require complete outcome definitions and equal budgets across conditions; simulated social behavior is neither a benchmark of general intelligence nor evidence of real-world safety.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:gemini-omni",
+    "occurrences": [
+      "elements_index/elements/7164",
+      "tools/tools/183"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Gemini Omni",
+      "slug": "gemini-omni",
+      "company": "Google",
+      "category": "video creation",
+      "open_source": false,
+      "description": "Google's video-to-video model enabling precision editing with extreme consistency — change backgrounds, add elements, or make subtle lighting adjustments while keeping the rest of the video unchanged.",
+      "source_url": "https://www.youtube.com/watch?v=C5CAw9eH-hU",
+      "homepage": "https://www.google.com/",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen row does not link an official Google model card or product named Gemini Omni. Treat the video-to-video identity and 'extreme consistency' claim as unverified until a dated publisher endpoint, model ID and input/output specification exist. Then test edits against fixed clips and document reference-media upload, likeness consent, retention, moderation, watermarking, rights, region, latency and cost.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:gemma-4",
+    "occurrences": [
+      "elements_index/elements/7165",
+      "tools/tools/184"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Gemma 4",
+      "slug": "gemma-4",
+      "company": "",
+      "category": "code",
+      "open_source": true,
+      "description": "An example of an open-source coding model that can be downloaded and run locally via Ollama to power Claude Code.",
+      "source_url": "https://www.youtube.com/watch?v=0wH0xY6qP84",
+      "homepage": "https://ollam.ai",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row names an alleged Gemma 4 coding model, points to the misspelled domain ollam.ai and supplies no Google model card, weights or digest. Do not merge it with an Ollama tag or later Gemma release by similarity. Readiness requires a publisher checkpoint, license, tokenizer and quantization hashes, benchmark provenance, RAM/VRAM and OS requirements, plus verification that Claude Code integration uses a compatible local API.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:google-calendar",
+    "occurrences": [
+      "elements_index/elements/7166",
+      "tools/tools/185"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Google Calendar",
+      "slug": "google-calendar",
+      "company": "Google",
+      "category": "productivity",
+      "open_source": false,
+      "description": "Google's calendar service used as an integration data source for AI agents to check scheduled meetings and conflicts.",
+      "source_url": "https://www.youtube.com/watch?v=5MmToIaVvFc",
+      "homepage": "https://calendar.google.com",
+      "quality_score": 7
+    },
+    "analyst_finding": "This is a service identity, not a connector implementation. Any agent integration must pin the exact Google Calendar API or publisher connector and enumerate OAuth scopes, account and calendar selection, read versus write tools, attendee visibility, attachments, recurring-event semantics and quotas. Conflict checking should use authoritative event times and time zones; event creation, invitations, moves and deletion require preview, explicit confirmation and audit.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:google-flow",
+    "occurrences": [
+      "elements_index/elements/7167",
+      "tools/tools/186"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Google Flow",
+      "slug": "google-flow",
+      "company": "Google DeepMind",
+      "category": "other",
+      "description": "Google Flow - AI Creative Studio for Video, Images &amp; Custom Tools · Try Google Flow, the ultimate AI for creatives. Transform ideas into reality using Google’s advanced generative models for cinematic video, images, &amp; tools.",
+      "source_url": "https://raw.githubusercontent.com/steven2358/awesome-generative-ai/master/README.md",
+      "homepage": "https://labs.google/fx/tools/flow",
+      "github": "",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen source is a third-party awesome-list row rather than Google implementation evidence. Resolve Flow's dated first-party product documentation, supported models, regions and account tier, then document uploaded prompts, images, videos and likenesses, project storage, provider training/retention controls, output rights, moderation, watermarking, quotas and export. Promotional 'ultimate' wording carries no quality credit.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:google-search-console",
+    "occurrences": [
+      "elements_index/elements/7168",
+      "tools/tools/187"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Google Search Console",
+      "slug": "google-search-console",
+      "company": "Google",
+      "category": "marketing",
+      "open_source": false,
+      "description": "Google's free webmaster tool, now featuring AI Search reports showing when sites appear in AI Overviews, AI Mode, and AI Discover features—with impressions, countries, devices, and time trends.",
+      "source_url": "https://www.youtube.com/watch?v=VGyQWjyp9ug",
+      "homepage": "https://search.google.com/search-console",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row claims AI Search reports from a video but does not preserve a Google help page, schema or launch date. Verify which Search Console reports and dimensions actually exist for the property type and date range; distinguish AI Overview traffic from ordinary Web search where the publisher does not expose a separate dimension. An integration needs OAuth scopes, property verification, query limits, anonymization thresholds, export retention and clear sampling/freshness notes.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:haiku",
+    "occurrences": [
+      "elements_index/elements/7169",
+      "tools/tools/188"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Haiku",
+      "slug": "haiku",
+      "company": "Anthropic",
+      "category": "other",
+      "open_source": false,
+      "description": "Smallest, fastest, and cheapest Claude model, suitable for simple tasks and high-volume, low-latency needs.",
+      "source_url": "https://www.youtube.com/watch?v=1KsuTWvQikk",
+      "homepage": "https://www.anthropic.com",
+      "quality_score": 7
+    },
+    "analyst_finding": "Haiku is a model-family label, not a stable single model. Pin the exact Anthropic model ID, release date, context window, pricing, deprecation policy and supported tools before routing workloads. 'Smallest, fastest and cheapest' is relative to a dated family and region and must not be generalized. Record prompts, caching, retention, batch behavior, rate limits and evaluation on the actual task.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:headshot-pro",
+    "occurrences": [
+      "elements_index/elements/7170",
+      "tools/tools/189"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Headshot Pro",
+      "slug": "headshot-pro",
+      "company": "Danny Postma",
+      "category": "image creation",
+      "open_source": false,
+      "description": "AI headshot generation service built and run solo by developer Danny Postma from Bali, generating $3.6M in annual recurring revenue.",
+      "source_url": "https://www.youtube.com/watch?v=1lF8eyP7a0k",
+      "homepage": "https://headshotpro.com",
+      "quality_score": 7
+    },
+    "analyst_finding": "The hosted portrait service requires clear treatment of uploaded face images and generated likenesses. Pin a dated publisher privacy and product specification, then document biometric/face data, model training choices, sub-processors, retention, deletion, consent, age rules and output rights. The founder and annual-revenue claims are not operational evidence and require independent dated financial sourcing.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:hindsight",
+    "occurrences": [
+      "elements_index/elements/7171",
+      "tools/tools/190"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Hindsight",
+      "slug": "hindsight",
+      "company": null,
+      "category": "productivity",
+      "open_source": false,
+      "description": "video yhqLtGAlf0g description\nOne memory across Claude, ChatGPT, Gemini, and every AI tool you touch. No more exporting and reimporting, no more being trapped in each app native memory. It runs on Hindsight, a cloud hosted memory database with an MCP server, so you point Claude, ChatGPT, the Gemini app, Claude Code, anything that speaks MCP at the same brain.",
+      "source_url": "https://www.youtube.com/watch?v=yhqLtGAlf0g",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row describes a shared cloud memory database exposed through MCP, which creates a cross-application trust boundary rather than merely solving export friction. Pin the exact Hindsight publisher package/server and memory schema; document authentication, tenant isolation, embeddings and model calls, retention, deletion, provenance and conflict resolution. Treat every client as able to read or poison shared memory unless namespaces, ACLs and confirmation rules prove otherwise.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:interviewing-io",
+    "occurrences": [
+      "elements_index/elements/7172",
+      "tools/tools/191"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Interviewing.io",
+      "slug": "interviewing-io",
+      "company": null,
+      "category": "productivity",
+      "open_source": false,
+      "description": "Platform for practicing technical and behavioral interviews with real interviewers before actual job applications.",
+      "source_url": "https://www.youtube.com/watch?v=OzSb-it47a4",
+      "homepage": "https://interviewing.io",
+      "quality_score": 7
+    },
+    "analyst_finding": "This is a service description without a specific plan or workflow. Verify whether sessions use human or AI interviewers, recording and transcript policies, interviewer qualifications, scheduling, cancellation, pricing and data deletion. Practice feedback is useful but not an employer prediction; protect source-code or confidential interview questions and obtain recording consent from all participants.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:linear",
+    "occurrences": [
+      "elements_index/elements/7173",
+      "tools/tools/192"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Linear",
+      "slug": "linear",
+      "company": "Linear",
+      "category": "productivity",
+      "open_source": false,
+      "description": "Project management tool for software teams, used as a data source for AI-generated weekly status reports.",
+      "source_url": "https://www.youtube.com/watch?v=5RsMqAzHeUw",
+      "homepage": "https://linear.app",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen record uses Linear as a data source but does not identify an API, OAuth app or MCP connector. Pin the exact integration and enumerate workspace, team, project, issue, comment and document scopes. Weekly reports must preserve links, status timestamps and omitted/error states, avoid exposing private teams, and require confirmation before creating or changing issues, assignments or deadlines.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:loopcv",
+    "occurrences": [
+      "elements_index/elements/7174",
+      "tools/tools/193"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "LoopCV",
+      "slug": "loopcv",
+      "company": null,
+      "category": "productivity",
+      "open_source": false,
+      "description": "AI-powered job application automation tool that auto-applies to jobs matching your profile at scale.",
+      "source_url": "https://www.youtube.com/watch?v=OzSb-it47a4",
+      "homepage": "https://www.loopcv.com",
+      "quality_score": 7
+    },
+    "analyst_finding": "Automated job application at scale can create inaccurate submissions and violate employer or platform rules. Pin the current service, supported boards and account permissions; document résumé, identity and demographic data, generated answers, browser credentials, retention and deletion. Require job-specific review, truthful answers, duplicate prevention, application caps and durable evidence of what was submitted; scale is not job-search quality.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:magnific",
+    "occurrences": [
+      "elements_index/elements/7175",
+      "tools/tools/194"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Magnific",
+      "slug": "magnific",
+      "company": "Magnific AI",
+      "category": "video creation",
+      "open_source": false,
+      "description": "video 0Mn335ztF1I · Create Viral Follower Flex AI Videos in Minutes. These cinematic follower flex edits are everywhere right now, and surprisingly, most of them are being made with AI. First, use Gemini to generate a stylized cinematic version of yourself.",
+      "source_url": "https://www.youtube.com/watch?v=0Mn335ztF1I",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen text describes a multi-tool social-video recipe and mentions Magnific only implicitly, so it does not establish which upscaling/editing product or model was used. Recover the exact workflow and publisher endpoint, separate Gemini generation from Magnific processing, and document reference-face consent, image upload/retention, hallucinated detail, rights, cost and export. 'Viral' is a marketing outcome that needs measured campaign evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:meta-tribe-v2",
+    "occurrences": [
+      "elements_index/elements/7176",
+      "tools/tools/195"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Meta TRIBE V2",
+      "slug": "meta-tribe-v2",
+      "company": "Meta",
+      "category": "research",
+      "open_source": false,
+      "description": "video jl_qOGoY-2M description\nMeta built a tool that predicts whether your content will go viral before a single person sees it. It is called TRIBE V2, and it was trained on real MRI scans taken from over 700 people while they watched videos, listened to podcasts, and read articles. The scans recorded exactly which parts of the brain activated during each piece of content.",
+      "source_url": "https://www.youtube.com/watch?v=jl_qOGoY-2M",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row appears to turn a research system into a product that predicts virality. Recover Meta's original paper, dataset and code before accepting the TRIBE V2 name, participant count or MRI-based claims. Report consent, demographic composition, stimuli, train/test separation, prediction target, baselines, uncertainty and external validation. Neural-response correlation does not guarantee individual content performance or justify deployment on sensitive biometric data.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:microsoft",
+    "occurrences": [
+      "elements_index/elements/7177",
+      "tools/tools/196"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Microsoft AI",
+      "slug": "microsoft",
+      "company": "Microsoft",
+      "category": "voice",
+      "open_source": false,
+      "description": "Microsoft's suite of AI products including 7 new in-house models (reasoning, coding, images, voice) revealed at Microsoft Build 2026, plus the Scout AI agent.",
+      "source_url": "https://www.youtube.com/watch?v=jKgrNh_q_b0",
+      "homepage": "https://www.microsoft.com/en-us/ai",
+      "quality_score": 7
+    },
+    "analyst_finding": "This row collapses an entire vendor, alleged Build 2026 announcements, seven models and a Scout agent into one tool with the wrong voice category. Split each named product into its own dated publisher ID and source. For every model or agent, pin model/API/package, region, pricing, permissions, retention and benchmarks; do not grant capability or availability from an event recap.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:neko-health",
+    "occurrences": [
+      "elements_index/elements/7178",
+      "tools/tools/197"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Neko Health",
+      "slug": "neko-health",
+      "company": "Daniel X startup",
+      "category": "robotics",
+      "open_source": false,
+      "description": "video 2FUvh6l9X7k · This is the world’s first robot that can detect skin cancer automatically\ne model can then stitch together all of those images to create a super music realistic digital twin of your skin and this allows for detailed skin tracking over time. When you go to a normal dermatologist, they can of course notice when things look off. But unless they took pictures the first time, they have no reference to track music how things are changing.",
+      "source_url": "https://www.youtube.com/watch?v=2FUvh6l9X7k",
+      "homepage": "https://nekohealth.com",
+      "quality_score": 7
+    },
+    "analyst_finding": "The clip's 'first robot that detects skin cancer automatically' framing is medically high-stakes and overstates what the row establishes. Pin Neko Health's official device/service description, regulatory status, clinical evidence, sensitivity/specificity, referral pathway and supported jurisdictions. Document full-body imaging, health and biometric data, clinician review, false positives/negatives, longitudinal retention and deletion. It must not be represented as autonomous diagnosis without evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:opus-4-8",
+    "occurrences": [
+      "elements_index/elements/7179",
+      "tools/tools/198"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Opus 4.8",
+      "slug": "opus-4-8",
+      "company": "Anthropic",
+      "category": "other",
+      "open_source": false,
+      "description": "Previous high-end Claude model, used as a price benchmark. Already expensive; Fable 5 costs about twice as much.",
+      "source_url": "https://www.youtube.com/watch?v=1KsuTWvQikk",
+      "homepage": "https://www.anthropic.com",
+      "quality_score": 7
+    },
+    "analyst_finding": "No official Anthropic model or model ID named Opus 4.8 is established by the frozen record; it is paired with the likewise unsupported Fable 5 name and a relative price claim. Preserve it as a provenance exception, not a previous model benchmark. Readiness requires a dated publisher model card, API identifier, pricing and deprecation notice plus reproducible task evaluation.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:photo-ai",
+    "occurrences": [
+      "elements_index/elements/7180",
+      "tools/tools/199"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Photo AI",
+      "slug": "photo-ai",
+      "company": "Pieter Levels",
+      "category": "image creation",
+      "open_source": false,
+      "description": "AI photo generation service by indie developer Pieter Levels that creates professional portraits and lifestyle photos. Reached $5,400 in first week revenue and scaled to hundreds of thousands of users.",
+      "source_url": "https://www.youtube.com/watch?v=1lF8eyP7a0k",
+      "homepage": "https://photoai.co",
+      "quality_score": 7
+    },
+    "analyst_finding": "The hosted service processes face and lifestyle images, so operational review must prioritize consent, biometric data, training use, sub-processors, retention, deletion, output rights and misrepresentation risk. Pin a dated publisher privacy/product page and exact generation workflow. First-week revenue and user-count claims are promotional business claims, not evidence of image quality or safety.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:pi-coding-harness",
+    "occurrences": [
+      "elements_index/elements/7181",
+      "tools/tools/200"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Pi",
+      "slug": "pi-coding-harness",
+      "company": null,
+      "category": "code",
+      "open_source": false,
+      "description": "video g8nC0kJWtCc description\nRanked every agentic coding harness I actually use. OpenClaw drops to D, it breaks every time they ship an update and the codebase is a slop factory. Pi lands in B, rock solid and barely touches memory.",
+      "source_url": "https://www.youtube.com/watch?v=g8nC0kJWtCc",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen row is a creator's ranking and supplies no repository, package or even a unique Pi identity. Search results point to a minimal extensible coding harness whose repository lineage may have changed, but that source was not attached to this record and receives no readiness credit. Resolve the exact package and maintainer, then pin prompts, tools, extensions, session sharing, shell/filesystem permissions, provider data and memory measurements. 'Rock solid' is anecdotal.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:piper-tts",
+    "occurrences": [
+      "elements_index/elements/7182",
+      "tools/tools/201"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Piper TTS",
+      "slug": "piper-tts",
+      "company": null,
+      "category": "writing",
+      "open_source": true,
+      "description": "video rwGoUp-fk0U description\nOpenMontage is a free, open-source tool that turns Claude Code into a full AI video production studio. You describe the video in plain language and the agent handles the whole pipeline: scripting, pulling real footage from open archives, generating visuals, voiceover, and editing. It has a zero-key path that runs locally with Piper TTS and Archive.org footage, rendering with Remotion and FFmpeg, so you can make explainers, trailers, ads, and educational videos for f",
+      "source_url": "https://www.youtube.com/watch?v=rwGoUp-fk0U",
+      "quality_score": 7
+    },
+    "analyst_finding": "The original rhasspy/piper publisher repository is a local ONNX text-to-speech engine and is now archived with development moved to a GPL successor. Exact original code, build manifest, voice catalogue and package digest are pinned in publisher_review. The engine can synthesize offline after model acquisition, but voice models are separately downloaded artifacts with individual dataset/licensing and integrity requirements. Do not treat a local runtime as permission to imitate a person.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "Rhasspy / Michael Hansen",
+      "repository": "https://github.com/rhasspy/piper",
+      "revision": "73c04d81d5590ecc46e522de3601ce7fb29fc2be",
+      "revision_tree_url": "https://github.com/rhasspy/piper/tree/73c04d81d5590ecc46e522de3601ce7fb29fc2be",
+      "revision_archive_url": "https://github.com/rhasspy/piper/archive/73c04d81d5590ecc46e522de3601ce7fb29fc2be.tar.gz",
+      "git_archive_sha256": "56999f5685b1d8d377f86946bbbf83da9089f39337601098a3d6b9e0fd00ad01",
+      "artifacts": [
+        {
+          "type": "migration_notice",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/rhasspy/piper/73c04d81d5590ecc46e522de3601ce7fb29fc2be/README.md",
+          "sha256": "468eb54e31be1c02f5a5bbcd23157a30cf762909cf8ca6584ccc564b325d2eeb"
+        },
+        {
+          "type": "build_manifest",
+          "path": "CMakeLists.txt",
+          "direct_url": "https://raw.githubusercontent.com/rhasspy/piper/73c04d81d5590ecc46e522de3601ce7fb29fc2be/CMakeLists.txt",
+          "sha256": "d9f42bfa17d09e011c54a423b511966a522c3d7c829538160cc0d3ac0d700458"
+        },
+        {
+          "type": "container_manifest",
+          "path": "Dockerfile",
+          "direct_url": "https://raw.githubusercontent.com/rhasspy/piper/73c04d81d5590ecc46e522de3601ce7fb29fc2be/Dockerfile",
+          "sha256": "63ebb9a752641366af966f3e4a1fce417f89c846d85fd359b4efc44c9e83c73a"
+        },
+        {
+          "type": "version_manifest",
+          "path": "VERSION",
+          "direct_url": "https://raw.githubusercontent.com/rhasspy/piper/73c04d81d5590ecc46e522de3601ce7fb29fc2be/VERSION",
+          "sha256": "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d"
+        },
+        {
+          "type": "external_voice_catalog",
+          "path": "VOICES.md",
+          "direct_url": "https://raw.githubusercontent.com/rhasspy/piper/73c04d81d5590ecc46e522de3601ce7fb29fc2be/VOICES.md",
+          "sha256": "4ce53d3bfb2460ab7ef2bc42c2a651912bf270da700afd62c81390fcaed133a5"
+        },
+        {
+          "type": "implementation_entry",
+          "path": "src/cpp/main.cpp",
+          "direct_url": "https://raw.githubusercontent.com/rhasspy/piper/73c04d81d5590ecc46e522de3601ce7fb29fc2be/src/cpp/main.cpp",
+          "sha256": "b4fbb510c82f9cd7a2f0556fe11508231efe0423acdc0414e3afdd8ab7f1ecb3"
+        }
+      ],
+      "artifact_distinction": "C++ implementation, build/container/version manifests and the external voice-model catalogue are separate. This original repository is archived and its README points to OHF-Voice/piper1-gpl; successor code and every ONNX voice model need separate revision, license and digest review. No SKILL.md or prompt package is present.",
+      "scan_scope": {
+        "tracked_files": 233,
+        "text_files_scanned_under_1_mib": 198,
+        "binary_files_skipped": 34,
+        "files_over_1_mib_skipped": 1,
+        "method": "Static case-insensitive regex indicator scan of every tracked UTF-8 text file under 1 MiB; counts are indicators rather than findings and include notebooks and voice-catalog URLs.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 5,
+            "lines": 18
+          },
+          "network": {
+            "files": 27,
+            "lines": 744
+          },
+          "credentials_or_secrets": {
+            "files": 2,
+            "lines": 419
+          },
+          "deletion": {
+            "files": 5,
+            "lines": 7
+          },
+          "dynamic_execution": {
+            "files": 14,
+            "lines": 18
+          }
+        }
+      },
+      "os": "C++/CMake and Docker source targets local ONNX inference; practical platform support depends on the archived release or a successor build, CPU architecture, ONNX Runtime and eSpeak-ng/phonemizer dependencies. This archived repository should not be assumed maintained on current operating systems.",
+      "data_handling": "After binaries, phonemizer data and a chosen ONNX voice/config are installed, synthesis can run locally from input text to local audio. Voice models are downloaded separately from external hosting and carry dataset/model-specific licenses. No cloud inference is required by the reviewed core, but surrounding applications can still transmit text or audio.",
+      "malware_check": "No malware clearance. Static indicators covered 198 text files; 34 binaries and one oversized ONNX test voice were skipped. Dependencies, archived releases, successor code, voice models and containers were not downloaded, installed, AV-scanned or executed; no speech was synthesized.",
+      "readiness_interpretation": "Exact archived publisher implementation and package are revision-pinned and integrity-addressed. Current deployment should prefer and independently review the named successor, and must pin each voice model, license and binary separately."
+    }
+  },
+  {
+    "id": "tool:qwen-3-7-max",
+    "occurrences": [
+      "elements_index/elements/7183",
+      "tools/tools/202"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Qwen 3.7-Max",
+      "slug": "qwen-3-7-max",
+      "company": "Alibaba",
+      "category": "code",
+      "open_source": true,
+      "description": "Qwen 3.7-Max is an open-weight frontier model from Alibaba that outperformed Claude Opus 4.8 on a macOS-style web OS code generation benchmark at lower cost.",
+      "source_url": "https://www.youtube.com/watch?v=KHdxJ398eHE",
+      "homepage": "https://www.alibabagroup.com/",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen row provides no Alibaba model card, weights or API identifier for Qwen 3.7-Max, and its comparison targets the unsupported Opus 4.8 identity on a single macOS-style web benchmark. Quarantine the name and performance/cost claims until a publisher release, license, tokenizer/checkpoint digests and reproducible benchmark are available. One code-generation task cannot establish frontier quality.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:shannon",
+    "occurrences": [
+      "elements_index/elements/7185",
+      "tools/tools/204"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Shannon",
+      "slug": "shannon",
+      "company": null,
+      "category": "code",
+      "open_source": false,
+      "description": "video _ZYQmjZ3TrI description\nIf you're vibe-coding consumer facing apps and you're not security testing them, you're shipping exploits you can't see. The best tool I've found for this is Shannon, it's basically an agentic hacker built to find the holes in your own app before someone else does. It reads your source to map every attack vector, then spins your app up live and actually runs the attacks: injection across every surface, broken auth, broken authorization, all of it, inside an isolated",
+      "source_url": "https://www.youtube.com/watch?v=_ZYQmjZ3TrI",
+      "quality_score": 7
+    },
+    "analyst_finding": "The exact Keygraph publisher package is an autonomous web/API pentester that combines source review with live exploit attempts and ships a dedicated SKILL.md plus exploit prompts. Code, prompts, manifests, Docker packaging and scan scope are pinned in publisher_review. It can create accounts, alter or delete data and leave artifacts, so it must run only against an owned or explicitly authorized non-production target with Docker isolation, scoped provider credentials, backups, rate limits and human review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "Keygraph",
+      "repository": "https://github.com/KeygraphHQ/shannon",
+      "revision": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "revision_tree_url": "https://github.com/KeygraphHQ/shannon/tree/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "revision_archive_url": "https://github.com/KeygraphHQ/shannon/archive/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0.tar.gz",
+      "git_archive_sha256": "e6a67e60909548fe70e0741d597663a8b26af66d242047999d6fcc21297128a4",
+      "artifacts": [
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/README.md",
+          "sha256": "ca210171a48c2a492e009c567fc3f54e0218a7efd1c8b59ea8325036cbf409fc"
+        },
+        {
+          "type": "package_manifest",
+          "path": "package.json",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/package.json",
+          "sha256": "c30e91abe649e8d4eab8170760e6201fcb08df23d63cfe9de8687c21f69a906a"
+        },
+        {
+          "type": "container_manifest",
+          "path": "Dockerfile",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/Dockerfile",
+          "sha256": "7832799659e1d0a96840d6bf6bb2c91f6e5d762734c7ff6e6c7389e85b58753d"
+        },
+        {
+          "type": "compose_manifest",
+          "path": "docker-compose.yml",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/docker-compose.yml",
+          "sha256": "ac5d7946f443df82dd2146092be916e42f13a718966b844b2305dce33b8f9975"
+        },
+        {
+          "type": "runtime_configuration_example",
+          "path": "apps/worker/configs/example-config.yaml",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/configs/example-config.yaml",
+          "sha256": "d9768145281a96bcf06a3e6b70f5f688e04ccbfcd40ab041e252f5d68693fc51"
+        },
+        {
+          "type": "exploit_prompt",
+          "path": "apps/worker/prompts/exploit-auth.txt",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/prompts/exploit-auth.txt",
+          "sha256": "ddb1c42ed7a8e70d5dba0a2f578e0f09e02fbcb8ec489f364e2816f5e12b7e94"
+        },
+        {
+          "type": "cli_entry",
+          "path": "apps/cli/src/index.ts",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/cli/src/index.ts",
+          "sha256": "0836bd56089070c74c22aa3e69340d19240a1313cdf2ce745096cef30fec8e1d"
+        },
+        {
+          "type": "skill",
+          "path": "plugins/shannon/skills/shannon/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/plugins/shannon/skills/shannon/SKILL.md",
+          "sha256": "5c26a013ce0e75d3aed0f4f0563645a23d1aade1dab73e4b7ee50b54e6819a27"
+        }
+      ],
+      "artifact_distinction": "Executable CLI/worker code, package and container manifests, exploit prompt text, runtime configuration and the publisher SKILL.md are separated. Commercial Keygraph editions and downloaded container layers are external artifacts not covered by this package digest.",
+      "scan_scope": {
+        "tracked_files": 410,
+        "text_files_scanned_under_1_mib": 387,
+        "binary_files_skipped": 22,
+        "files_over_1_mib_skipped": 1,
+        "method": "Static case-insensitive regex indicator scan of every tracked UTF-8 text file under 1 MiB; counts are indicators rather than findings and include tests, reports and prompt text.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 10,
+            "lines": 16
+          },
+          "network": {
+            "files": 94,
+            "lines": 743
+          },
+          "credentials_or_secrets": {
+            "files": 149,
+            "lines": 1857
+          },
+          "deletion": {
+            "files": 24,
+            "lines": 37
+          },
+          "dynamic_execution": {
+            "files": 4,
+            "lines": 4
+          }
+        }
+      },
+      "os": "Node.js 22+ and Docker are required. Publisher skill documentation says Windows runs through WSL2; macOS and Linux follow Docker support. Target applications must be reachable from the worker container.",
+      "data_handling": "The target repository is mounted read-only into an ephemeral worker container, while source context and attack planning are sent to the configured model provider using the operator's credentials. Shannon actively sends exploit traffic to the authorized target and writes reports, SARIF and proof artifacts to a local workspace. Target application data may be created, changed or deleted by successful exploits.",
+      "malware_check": "No malware clearance. Static indicators covered 387 text files; 22 binary files and one oversized demonstration GIF were skipped. Container layers, npm dependencies, browsers, exploit tools, model providers and target applications were not installed, scanned by AV or executed. Static inspection is not authorization to run exploits.",
+      "readiness_interpretation": "Exact publisher code, container/package manifests, exploit prompt and SKILL.md are revision-pinned and integrity-addressed. Operation still requires written authorization, a non-production target, isolated credentials, controlled networking, backups and human review."
+    }
+  },
+  {
+    "id": "tool:superwall",
+    "occurrences": [
+      "elements_index/elements/7186",
+      "tools/tools/205"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Superwall",
+      "slug": "superwall",
+      "company": "Superwall",
+      "category": "marketing",
+      "open_source": false,
+      "description": "Remote paywall A/B testing platform for mobile apps that lets you iterate on monetization without code changes or app store re-submissions.",
+      "source_url": "https://www.youtube.com/watch?v=3MHWYCsHkpE",
+      "homepage": "https://superwall.us",
+      "quality_score": 7
+    },
+    "analyst_finding": "Remote paywall experimentation can change purchase conversion and user experience without an app release, making configuration a financial and customer-facing write. Pin the official SDK/dashboard/API versions and document app identifiers, products, placements, audiences, analytics, device/user identifiers, experiments and rollback. Require preview, environment separation, traffic allocation and revenue guardrails, confirmation and store-policy compliance.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:taste-design-system",
+    "occurrences": [
+      "elements_index/elements/7187",
+      "tools/tools/206"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Taste Design System",
+      "slug": "taste-design-system",
+      "company": "Emil Kowalski",
+      "category": "design",
+      "open_source": false,
+      "description": "video T54PTsgYG08 description\nEmil Kowalski introduced three key design skills that transform AI-built websites from generic to professional. These include adding real motion with proper easing to replace flat animations, using Impeccable’s commands for refined typography and layout polish, and applying Taste to teach AI models better design principles. These tools address the common issues of AI-generated sites such as overused gradients, the Inter font, and lack of intentional motion, signific",
+      "source_url": "https://www.youtube.com/watch?v=T54PTsgYG08",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row conflates three different recommendations—motion guidance, Impeccable commands and Taste—and does not link an official Taste package or SKILL.md. Recover Emil Kowalski's exact publisher artifact before readiness. Separate design-principle prompt text from executable commands, then test generated interfaces for typography, contrast, reduced motion, keyboard access, responsive/RTL behavior and performance; avoiding gradients or Inter is taste, not correctness.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:trae-ide",
+    "occurrences": [
+      "elements_index/elements/7188",
+      "tools/tools/207"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Trae IDE",
+      "slug": "trae-ide",
+      "company": "ByteDance",
+      "category": "code",
+      "open_source": false,
+      "description": "ByteDance's AI-powered IDE that enables low-code and agentic app development; demonstrated building a Wi-Fi router-based home security system that detects movement through signal pattern analysis — no cameras required.",
+      "source_url": "https://www.youtube.com/watch?v=aRrZI1UTMXk",
+      "homepage": "https://www.bytedance.com/",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row combines an IDE identity with a camera-free Wi-Fi sensing demonstration, which may belong to a generated project rather than a native Trae capability. Pin the exact ByteDance/Trae installer, version and publisher documentation, then separate IDE agent permissions from the project's radio-sensing model. Review source uploads, provider routing, telemetry, shell/filesystem authority, secrets, network scanning, consent and false alarms before any home-security claim.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:unlimited-ocr",
+    "occurrences": [
+      "elements_index/elements/7189",
+      "tools/tools/208"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Unlimited-OCR",
+      "slug": "unlimited-ocr",
+      "company": "Baidu",
+      "category": "automation",
+      "open_source": true,
+      "description": "video 9huIQg5A6xw description\nChina's tech giant, Baidu, just open-sourced a massive 3 billion parameter AI model that is changing how we process documents. It’s called Unlimited-OCR, and it can read a 100-page PDF in a single shot. While traditional OCR tools chop your documents into tiny pieces and lose the context, Unlimited-OCR processes the entire file perfectly with zero memory loss.",
+      "source_url": "https://www.youtube.com/watch?v=9huIQg5A6xw",
+      "quality_score": 7
+    },
+    "analyst_finding": "The alleged Baidu 'Unlimited-OCR' 3B model and claims of perfect 100-page, zero-memory-loss processing are unsupported by a publisher repository or model card in the frozen record. Recover the actual Baidu release—possibly a differently named document/VLM model—before merging identities. Pin weights, tokenizer, license and inference code, and benchmark page count, resolution, languages, tables, handwriting, memory and accuracy with complete-document ground truth.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:wingman",
+    "occurrences": [
+      "elements_index/elements/7192",
+      "tools/tools/211"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Wingman",
+      "slug": "wingman",
+      "company": "Emergent",
+      "category": "agents",
+      "open_source": false,
+      "description": "A platform to create and manage personal AI agents that automate tasks and can be interacted with via messaging apps.",
+      "source_url": "https://www.youtube.com/watch?v=2eXP9JazK0g",
+      "homepage": "https://wingman.ai",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row describes a personal-agent platform with messaging integrations but provides only a generic domain and no package, connector list or authority model. Pin the current publisher and exact agent runtime, then enumerate message channels, OAuth scopes, tools, memory, scheduling, human approvals and audit. Messaging surfaces are prompt-injection and impersonation boundaries; outbound messages and external writes require recipient/account confirmation and revocation controls.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  }
+]

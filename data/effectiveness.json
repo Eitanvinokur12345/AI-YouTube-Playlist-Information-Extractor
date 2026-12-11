@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:57:41.827137+00:00",
+  "generated_at": "2026-12-11T21:59:24.450046+00:00",
   "north_star": "A huge, machine-readable hub of all AI knowledge that also improves existing skills, integrates new parts, and tests better versions.",
   "dimensions": [
     "quality",
@@ -24,11 +24,11 @@
   "transcript_sources": {
     "transcript": 167,
     "whisper": 0,
-    "supadata": 70,
-    "description_only": 6652,
+    "supadata": 73,
+    "description_only": 6649,
     "total": 6889
   },
-  "library_quality": 3.77,
+  "library_quality": 3.78,
   "lanes": [
     {
       "id": "analysis_claude",
@@ -120,7 +120,7 @@
         "quantity",
         "time"
       ],
-      "improve_note": "Recovers ~85% of caption-less videos fast from a home IP (coverage 12.9%) + translates foreign captions. No longer required — Supadata is the unattended baseline; this is the turbo when we're in a session. Block-aware (auto-stops on the escalating IP block)."
+      "improve_note": "Recovers ~85% of caption-less videos fast from a home IP (coverage 13.0%) + translates foreign captions. No longer required — Supadata is the unattended baseline; this is the turbo when we're in a session. Block-aware (auto-stops on the escalating IP block)."
     },
     {
       "id": "analysis_free",
@@ -143,7 +143,7 @@
         "quality",
         "ease_external"
       ],
-      "improve_note": "Turns transcripts into records at 0 Claude cost via 4 VERIFIED engines (gpt-4.1-mini, OpenRouter, Groq, Gemini; pool auto-drops failures). Library avg quality 3.77/10, 1% low-source. Output is externally consumable via data/hub.json."
+      "improve_note": "Turns transcripts into records at 0 Claude cost via 4 VERIFIED engines (gpt-4.1-mini, OpenRouter, Groq, Gemini; pool auto-drops failures). Library avg quality 3.78/10, 1% low-source. Output is externally consumable via data/hub.json."
     },
     {
       "id": "web_news",
@@ -189,13 +189,13 @@
         "time",
         "ease_external"
       ],
-      "improve_note": "PROVEN working & PC-FREE (the autonomy baseline): fetches on Supadata's infra so the datacenter-IP block doesn't apply; daily, dead-video skip protects the ~100/mo free quota (70 recovered). Lever: the quota caps backlog speed, not new videos."
+      "improve_note": "PROVEN working & PC-FREE (the autonomy baseline): fetches on Supadata's infra so the datacenter-IP block doesn't apply; daily, dead-video skip protects the ~100/mo free quota (73 recovered). Lever: the quota caps backlog speed, not new videos."
     }
   ],
   "summary": {
     "weakest_lane": "Deep analysis (Claude, night-gated)",
     "weakest_effectiveness": 6.8,
     "top_improvement": "Highest quality, reserved for curation/self-improve (not bulk) to protect the small Pro budget — night-gated by design. The free pool carries the volume.",
-    "transcript_coverage_pct": 12.9
+    "transcript_coverage_pct": 13.0
   }
 }

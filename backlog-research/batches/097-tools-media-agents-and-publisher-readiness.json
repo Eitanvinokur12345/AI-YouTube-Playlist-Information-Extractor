@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "tool:kling",
+    "occurrences": [
+      "elements_index/elements/7004",
+      "tools/tools/23"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Kling",
+      "slug": "kling",
+      "company": "Kuaishou",
+      "category": "video creation",
+      "open_source": false,
+      "description": "Kling is an AI tool by Kuaishou. It creates and edits videos using generative AI.",
+      "source_url": "https://www.youtube.com/watch?v=Oi_cQZ4y7iY",
+      "homepage": "https://www.kuaishou.com/",
+      "quality_score": 6
+    },
+    "analyst_finding": "The frozen row establishes only a generic Kuaishou video-generation identity through a YouTube source; it does not identify a product version, API, model, pricing or publisher implementation. Before operational use, resolve the official regional endpoint and exact model, then document prompt/reference uploads, face and voice consent, output rights, moderation, retention, watermarking, cost and retry behavior. Do not infer current capabilities from the one-line description.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:ollama",
+    "occurrences": [
+      "elements_index/elements/7006",
+      "tools/tools/25"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Ollama",
+      "slug": "ollama",
+      "company": null,
+      "category": "code",
+      "open_source": true,
+      "description": "A local AI model runner that enables private, offline inference for models like DeepSeek and Llama.",
+      "source_url": "https://www.youtube.com/watch?v=c-f08OUeVGE",
+      "homepage": "https://ollama.com",
+      "quality_score": 3
+    },
+    "analyst_finding": "The publisher repository is a cross-platform Go/C++ model runner with a local HTTP API, model download and deletion routes, and current cloud inference, web search and fetch paths. Exact implementation and package files are pinned and broadly text-scanned in publisher_review. The frozen 'private, offline' description is therefore configuration-dependent: local models can stay local, while cloud models, pulls and web functions use network services. Bind the API to trusted interfaces, pin model blobs and licenses, and review prompts, logs and model storage.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "Ollama",
+      "repository": "https://github.com/ollama/ollama",
+      "revision": "41f5fe100f885aee7cf57b4b88292525d1e1739a",
+      "revision_tree_url": "https://github.com/ollama/ollama/tree/41f5fe100f885aee7cf57b4b88292525d1e1739a",
+      "revision_archive_url": "https://github.com/ollama/ollama/archive/41f5fe100f885aee7cf57b4b88292525d1e1739a.tar.gz",
+      "git_archive_sha256": "533d9c774722324a35350ebcba6e268c6c3b710cd3988ea8de01995d67b88c8a",
+      "artifacts": [
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/ollama/ollama/41f5fe100f885aee7cf57b4b88292525d1e1739a/README.md",
+          "sha256": "02904cdfc8865b25f7f9946af07e45acb3d257a11ec2730d75c3e4f3b5c793f5"
+        },
+        {
+          "type": "go_module_manifest",
+          "path": "go.mod",
+          "direct_url": "https://raw.githubusercontent.com/ollama/ollama/41f5fe100f885aee7cf57b4b88292525d1e1739a/go.mod",
+          "sha256": "5ff444280fed4d3ae8ba8009736647967a58d4937b08b45e0b3e6dc9fb6fcea8"
+        },
+        {
+          "type": "implementation_entry",
+          "path": "main.go",
+          "direct_url": "https://raw.githubusercontent.com/ollama/ollama/41f5fe100f885aee7cf57b4b88292525d1e1739a/main.go",
+          "sha256": "4ef8ad11f2c3c04fb6a9d91355419e5b0b7d413334d1345415f3f7b340c2fd8f"
+        },
+        {
+          "type": "api_client_implementation",
+          "path": "api/client.go",
+          "direct_url": "https://raw.githubusercontent.com/ollama/ollama/41f5fe100f885aee7cf57b4b88292525d1e1739a/api/client.go",
+          "sha256": "18cd7263794ac2ad16f7cde8e9e5b405e15f8c962622dbe0fbdacb91f82dd03a"
+        },
+        {
+          "type": "server_routes_implementation",
+          "path": "server/routes.go",
+          "direct_url": "https://raw.githubusercontent.com/ollama/ollama/41f5fe100f885aee7cf57b4b88292525d1e1739a/server/routes.go",
+          "sha256": "583829972499283af73d958d5e09b451c8e18e4f5fa908e04a1f6c034c24bdb7"
+        },
+        {
+          "type": "model_download_implementation",
+          "path": "server/download.go",
+          "direct_url": "https://raw.githubusercontent.com/ollama/ollama/41f5fe100f885aee7cf57b4b88292525d1e1739a/server/download.go",
+          "sha256": "4cca512f0167c9ebff1452c350ce6d9eb4af68f02920954380b7f88f65cf18d7"
+        }
+      ],
+      "artifact_distinction": "Go/C++ implementation and module manifest are separated from documentation. Model files and licenses are external artifacts and require their own digests. No SKILL.md or standalone prompt package is present in this repository.",
+      "scan_scope": {
+        "tracked_files": 1928,
+        "text_files_scanned_under_1_mib": 1856,
+        "binary_files_skipped": 65,
+        "files_over_1_mib_skipped": 7,
+        "method": "Static case-insensitive regex indicator scan of every tracked UTF-8 text file under 1 MiB; counts are indicators rather than findings and include tests and vendored text.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 63,
+            "lines": 220
+          },
+          "network": {
+            "files": 409,
+            "lines": 6581
+          },
+          "credentials_or_secrets": {
+            "files": 733,
+            "lines": 8645
+          },
+          "deletion": {
+            "files": 152,
+            "lines": 389
+          },
+          "dynamic_execution": {
+            "files": 181,
+            "lines": 658
+          }
+        }
+      },
+      "os": "Publisher source and installers target macOS, Windows and Linux, with Docker and multiple CPU/GPU backends. Actual model compatibility and memory requirements depend on the selected model, quantization and accelerator.",
+      "data_handling": "Local model inference is served through a local HTTP API, normally on port 11434, and stores downloaded model blobs on disk. Pulls and updates use the network. This revision also contains authenticated cloud-model, web-search and web-fetch paths that can send prompts or requests to Ollama services when enabled; local-only behavior must be configured and verified rather than inferred from the product name.",
+      "malware_check": "No malware clearance. Static indicators covered 1,856 text files; 65 binary files and seven files over 1 MiB were skipped. No model blob, installer, dependency, container, AV engine or program was executed, and no local or cloud inference request was sent.",
+      "readiness_interpretation": "Exact publisher implementation and Go module manifest are revision-pinned and integrity-addressed. Every model blob, installer and cloud path still needs separate trust, license, network and runtime review."
+    }
+  },
+  {
+    "id": "tool:heygen",
+    "occurrences": [
+      "elements_index/elements/7020",
+      "tools/tools/39"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Heygen",
+      "slug": "heygen",
+      "company": "HeyGen",
+      "category": "video creation",
+      "open_source": false,
+      "description": "Heygen is an AI tool by HeyGen. It creates and edits videos using generative AI.",
+      "source_url": "https://www.youtube.com/watch?v=9Q4yxEygG84",
+      "homepage": "https://heygen.com/",
+      "quality_score": 6
+    },
+    "analyst_finding": "This generic hosted-video row lacks a specific HeyGen product, model or dated publisher page. A usable record must distinguish avatar generation, translation, API and any multi-model gateway, then document uploaded scripts, faces, voices and source footage, subject consent, biometric retention, regional processing, output rights, moderation, cost and deletion. Source-video attribution alone does not establish current features or publisher bytes.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:runway",
+    "occurrences": [
+      "elements_index/elements/7031",
+      "tools/tools/50"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Runway",
+      "slug": "runway",
+      "company": "Runway",
+      "category": "video creation",
+      "open_source": false,
+      "description": "Runway is an AI tool by Runway. It creates and edits videos using generative AI.",
+      "source_url": "https://www.youtube.com/watch?v=tG0H9QhKpOM",
+      "homepage": "https://runwayml.com/",
+      "quality_score": 6
+    },
+    "analyst_finding": "The one-line row identifies Runway but no generation, editing or API version. Pin the exact publisher model and API/desktop product, verify input and output formats, prompt/reference-media processing, training and retention controls, rights, moderation, watermarking, quotas and cost. Generated-video quality and consistency need fixed evaluation assets; the frozen YouTube link is not implementation evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:flux",
+    "occurrences": [
+      "elements_index/elements/7047",
+      "tools/tools/66"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Flux",
+      "slug": "flux",
+      "company": "Black Forest Labs",
+      "category": "image creation",
+      "open_source": true,
+      "description": "Flux is an AI tool by Black Forest Labs. It generates and edits images using AI technology.",
+      "source_url": "https://www.youtube.com/watch?v=Oi_cQZ4y7iY",
+      "homepage": "https://bfl.ai",
+      "github": "https://github.com/black-forest-labs/flux",
+      "quality_score": 6
+    },
+    "analyst_finding": "The row names the FLUX family and points at Black Forest Labs' repository, but the family includes distinct checkpoints, hosted APIs and licenses. Pin the exact code revision, checkpoint digest, VAE/text encoders and model license separately; inspect download scripts and native dependencies, and state VRAM, precision and OS. Prompts and images may remain local only for a complete local deployment; hosted endpoints create a separate data processor.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:genspark",
+    "occurrences": [
+      "elements_index/elements/7049",
+      "tools/tools/68"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Genspark",
+      "slug": "genspark",
+      "company": "Genspark",
+      "category": "research",
+      "open_source": false,
+      "description": "Genspark is an AI tool by Genspark. It assists with research, search, and information retrieval.",
+      "source_url": "https://www.youtube.com/watch?v=jqXRrez1Y8s",
+      "homepage": "https://genspark.com/",
+      "quality_score": 6
+    },
+    "analyst_finding": "The frozen record supplies only a broad research/search label. Recover a dated first-party product page and enumerate search, browsing, agent and document features rather than treating them as one tool. Record source retrieval, citation preservation, account data, browsing actions, model/provider routing, retention, telemetry and cost, and evaluate claim-to-source support on a fixed test set.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:synthesia",
+    "occurrences": [
+      "elements_index/elements/7083",
+      "tools/tools/102"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Synthesia",
+      "slug": "synthesia",
+      "company": "Synthesia",
+      "category": "video creation",
+      "open_source": false,
+      "description": "Synthesia is an AI tool by Synthesia. It creates and edits videos using generative AI.",
+      "source_url": "https://www.youtube.com/watch?v=3ENWYl1laZk",
+      "homepage": "https://www.synthesia.io",
+      "quality_score": 6
+    },
+    "analyst_finding": "This row does not distinguish Synthesia's avatar studio, translation, API or model versions. Pin a dated publisher specification and document scripts, uploaded likeness and voice data, consent and revocation, regional processing, retention, output rights, moderation, watermarks and enterprise controls. A generic 'creates and edits videos' statement is insufficient for either automation or safety readiness.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:cytd-ai",
+    "occurrences": [
+      "elements_index/elements/7098",
+      "tools/tools/117"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Cytd.ai",
+      "slug": "cytd-ai",
+      "company": "Cytd",
+      "category": "productivity",
+      "open_source": false,
+      "description": "Recommended here as a go-to tool for 'making money' with AI (monetization workflows).",
+      "source_url": "https://www.youtube.com/watch?v=W5p3cvSF3cE",
+      "homepage": "https://cytd.ai/",
+      "quality_score": 3
+    },
+    "analyst_finding": "The frozen evidence is a promotional recommendation to make money, not a product specification. Resolve the legal entity, current endpoint and actual workflow before preserving any monetization claim. Require pricing, deliverables, required accounts, data access, evidence of customer acquisition and profit after costs; separate education or lead generation from automatic income. No source code, prompt or publisher package is established.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:openmontage",
+    "occurrences": [
+      "elements_index/elements/7135",
+      "tools/tools/154"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "OpenMontage",
+      "slug": "openmontage",
+      "company": null,
+      "category": "video creation",
+      "open_source": true,
+      "description": "video rwGoUp-fk0U description\nOpenMontage is a free, open-source tool that turns Claude Code into a full AI video production studio. You describe the video in plain language and the agent handles the whole pipeline: scripting, pulling real footage from open archives, generating visuals, voiceover, and editing. It has a zero-key path that runs locally with Piper TTS and Archive.org footage, rendering with Remotion and FFmpeg, so you can make explainers, trailers, ads, and educational videos for f",
+      "source_url": "https://www.youtube.com/watch?v=rwGoUp-fk0U",
+      "quality_score": 8
+    },
+    "analyst_finding": "The publisher package is a large Python/Node/FFmpeg video-production system with a central agent guide, a create-video SKILL.md, pipeline prompts, tool registry and local or hosted providers. Exact package bytes and representative code, prompt and manifest/config artifacts are pinned in publisher_review. The zero-key path still downloads open footage and dependencies; optional providers upload prompts, likenesses, audio and media and can incur cost. Rights, consent, provider selection, secrets, output review and deletion remain runtime controls.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "OpenMontage Inc.",
+      "repository": "https://github.com/OpenMontageInc/OpenMontage",
+      "revision": "d56b9ab8d55af571f53b13f74257dd8e2929bc74",
+      "revision_tree_url": "https://github.com/OpenMontageInc/OpenMontage/tree/d56b9ab8d55af571f53b13f74257dd8e2929bc74",
+      "revision_archive_url": "https://github.com/OpenMontageInc/OpenMontage/archive/d56b9ab8d55af571f53b13f74257dd8e2929bc74.tar.gz",
+      "git_archive_sha256": "b6458c59fa9a37a704a85c623da7c23eeb38ad54e2e6f53bb58ad72a3aefd0dd",
+      "artifacts": [
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/README.md",
+          "sha256": "ab48b4d8899a3fd99f8ffb210171cc360c24399f7a201bba1481546aec423882"
+        },
+        {
+          "type": "agent_instructions",
+          "path": "AGENT_GUIDE.md",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/AGENT_GUIDE.md",
+          "sha256": "a060300bca8786755b7b04fb4df618348b38c9806c67a910ecf3bb5a44560799"
+        },
+        {
+          "type": "python_package_manifest",
+          "path": "setup.py",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/setup.py",
+          "sha256": "a3e5ef3e0565f6313b5ee3b307b42f3f57e802a4531adc4bc5f7216466416489"
+        },
+        {
+          "type": "runtime_configuration_manifest",
+          "path": "config.yaml",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/config.yaml",
+          "sha256": "7d423c24cf30092181bcb70edebbe53916a5065254dcb00cf90b79eba01e9ff4"
+        },
+        {
+          "type": "prompt_examples",
+          "path": "PROMPT_GALLERY.md",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/PROMPT_GALLERY.md",
+          "sha256": "29b29cbb1c03a1611cba2e92acd0894cc5ed5f891f7b5699d430d2feeb7e7b6a"
+        },
+        {
+          "type": "tool_registry_implementation",
+          "path": "tools/tool_registry.py",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/tools/tool_registry.py",
+          "sha256": "45283636f6f2e8f279506992738d8091129663401f2a1b3eb8cf20e4df07dcd9"
+        },
+        {
+          "type": "video_compose_implementation",
+          "path": "tools/video/video_compose.py",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/tools/video/video_compose.py",
+          "sha256": "ca4499bcb03aeaa7e16709c9d457f8b4df1458cf5f582bc8ef3eb76540d0f2a8"
+        },
+        {
+          "type": "skill",
+          "path": ".agents/skills/create-video/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/d56b9ab8d55af571f53b13f74257dd8e2929bc74/.agents/skills/create-video/SKILL.md",
+          "sha256": "7018274f6e11127eb6eafaaf3513dc5183e986924e5c32de905170d5817ab14b"
+        }
+      ],
+      "artifact_distinction": "Implementation, Python and runtime manifests, central agent instructions, a publisher SKILL.md and prompt examples are listed as distinct artifacts. The repository also bundles many additional skills and provider instructions; their presence is not an endorsement of every external provider.",
+      "scan_scope": {
+        "tracked_files": 2285,
+        "text_files_scanned_under_1_mib": 2149,
+        "binary_files_skipped": 132,
+        "files_over_1_mib_skipped": 4,
+        "method": "Static case-insensitive regex indicator scan of every tracked UTF-8 text file under 1 MiB; counts are indicators rather than findings and include tests, examples and bundled skill text.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 130,
+            "lines": 435
+          },
+          "network": {
+            "files": 747,
+            "lines": 4150
+          },
+          "credentials_or_secrets": {
+            "files": 530,
+            "lines": 3568
+          },
+          "deletion": {
+            "files": 107,
+            "lines": 223
+          },
+          "dynamic_execution": {
+            "files": 27,
+            "lines": 63
+          }
+        }
+      },
+      "os": "README setup covers macOS, Linux and Windows with Python, Node/npm, FFmpeg, Remotion and optional HyperFrames or local-GPU providers. Individual media and GPU tools add their own hardware and native dependencies.",
+      "data_handling": "Projects, scripts, reference URLs/files, extracted transcripts, frames, generated assets, audio and rendered videos are stored locally by the pipeline. The zero-key path still retrieves media from open archives. Optional provider adapters can upload prompts, reference images, likenesses, voice samples and media to configured cloud APIs and may download remote outputs; the selected provider and cost are runtime decisions.",
+      "malware_check": "No malware clearance. Static indicators covered 2,149 text files; 132 binary files and four files over 1 MiB, including demonstration media, were skipped. Dependencies, provider SDKs, Node packages, models and media codecs were not installed or audited; no agent, API, renderer, browser, AV engine or script ran.",
+      "readiness_interpretation": "Exact publisher skill, agent instructions, prompt examples, manifests and representative implementation are revision-pinned and integrity-addressed. Provider authenticity, media rights, secrets, cost, consent and rendered-output quality remain separate controls."
+    }
+  },
+  {
+    "id": "tool:quiet-interfaces-ai-toolkit",
+    "occurrences": [
+      "elements_index/elements/7137",
+      "tools/tools/156"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Quiet Interfaces AI Toolkit",
+      "slug": "quiet-interfaces-ai-toolkit",
+      "company": "TechTonic",
+      "category": "productivity",
+      "open_source": false,
+      "description": "video 3q-h4VzOzFY · Quiet Interfaces AI Inclusive Short Studio\nIn the latest AI niche, a quiet movement reshapes everyday tools into truly music accessible interfaces for all users. A compact pocket toolkit converts text to speech, handwriting to print, and gestures to actions with a tap. In a quick demo, AI captions a video, enlarges high-contrast visuals, and reads menus music aloud for effortless navigation.",
+      "source_url": "https://www.youtube.com/watch?v=3q-h4VzOzFY",
+      "quality_score": 8
+    },
+    "analyst_finding": "The extracted text reads like a narrated accessibility concept and contains transcription noise; it does not identify a publisher, product or installable toolkit. Split the proposed functions—TTS, OCR/handwriting recognition, gesture control, captions, magnification and high contrast—and require an actual component and platform for each. Test with assistive-technology users, keyboard and switch access, contrast, caption accuracy, offline behavior and sensitive camera/document handling before calling it accessible.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:revenucat",
+    "occurrences": [
+      "elements_index/elements/7138",
+      "tools/tools/157"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "RevenueCat",
+      "slug": "revenucat",
+      "company": "RevenueCat",
+      "category": "integration",
+      "open_source": false,
+      "description": "Mobile subscription and in-app purchase management platform with integrated analytics dashboard and an MCP server for AI agent-controlled payment configuration.",
+      "source_url": "https://www.youtube.com/watch?v=3MHWYCsHkpE",
+      "homepage": "https://revenuecat.com",
+      "quality_score": 8
+    },
+    "analyst_finding": "RevenueCat's official AI Toolkit contains Agent Plugins manifests, 49 SKILL.md files and a remote OAuth MCP endpoint for project configuration and data access. Exact plugin, MCP manifests and selected skills are pinned and text-scanned in publisher_review. This is not merely analytics: tools can inspect revenue and configure products, entitlements, offerings and experiments. Use least-privilege project access, environment separation, previews and confirmation for mutations; subscription, customer and revenue data leave the agent client for RevenueCat's service.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 1,
+    "publisher_review": {
+      "publisher": "RevenueCat",
+      "repository": "https://github.com/RevenueCat/ai-toolkit",
+      "revision": "1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3",
+      "revision_tree_url": "https://github.com/RevenueCat/ai-toolkit/tree/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3",
+      "revision_archive_url": "https://github.com/RevenueCat/ai-toolkit/archive/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3.tar.gz",
+      "git_archive_sha256": "b21b88051e1b307b723a7bb99e9af5e749be9184b6cc31d50ac176f1d7cff24e",
+      "artifacts": [
+        {
+          "type": "documentation",
+          "path": "README.md",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/README.md",
+          "sha256": "c16d68e830910b8ebce0b8bf138f31f43666c4d2f24d12dbb9384a09c1f1422d"
+        },
+        {
+          "type": "package_manifest",
+          "path": "package.json",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/package.json",
+          "sha256": "f957319d1be2c63130ed702dbcd56c297b3a785530503be8794c7e7d72dcc138"
+        },
+        {
+          "type": "agent_plugin_manifest",
+          "path": "revenuecat/plugin.json",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/plugin.json",
+          "sha256": "4c698440cb618cb3a4798e210207363b175efa891ac3a3f8acd8056b57c855a2"
+        },
+        {
+          "type": "claude_mcp_manifest",
+          "path": "revenuecat/.mcp.json",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/.mcp.json",
+          "sha256": "4dba2c0e31a0a992955eca9f8dfbb1d521c505fad21e30e87b718d0d37269ba7"
+        },
+        {
+          "type": "portable_mcp_manifest",
+          "path": "revenuecat/mcp.json",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/mcp.json",
+          "sha256": "c4daaa75674969316fc4ac13d369cbfc91f3a818d3f3af9561b3ea12c5a41efb"
+        },
+        {
+          "type": "skill",
+          "path": "revenuecat/skills/revenuecat/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/revenuecat/SKILL.md",
+          "sha256": "f205da2b0c52be68d04977d0bfc29cb646f47e059fbf46b8a51875bf17e1ef05"
+        },
+        {
+          "type": "skill",
+          "path": "revenuecat/skills/project-setup/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/project-setup/SKILL.md",
+          "sha256": "446dd8d0ec763c731182d807ee0f2cb025b441faf3aecb0b5fa5ddf9290e388b"
+        },
+        {
+          "type": "skill",
+          "path": "revenuecat/skills/querying-charts/SKILL.md",
+          "direct_url": "https://raw.githubusercontent.com/RevenueCat/ai-toolkit/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3/revenuecat/skills/querying-charts/SKILL.md",
+          "sha256": "3019eecbdbee2e6ecc0b3fe94c854f8c7a9700a1034e0f812d84cea8284f084b"
+        }
+      ],
+      "artifact_distinction": "The package and plugin manifests, two MCP manifests and publisher SKILL.md files are separate artifacts. Skill instructions are prompt-like operational text; the remote MCP implementation bytes are not contained in this client toolkit and were not claimed as scanned.",
+      "scan_scope": {
+        "tracked_files": 154,
+        "text_files_scanned_under_1_mib": 151,
+        "binary_files_skipped": 3,
+        "files_over_1_mib_skipped": 0,
+        "method": "Static case-insensitive regex indicator scan of every tracked UTF-8 text file under 1 MiB; counts are indicators rather than findings and include documentation and skill text.",
+        "indicator_counts": {
+          "process_launch": {
+            "files": 5,
+            "lines": 9
+          },
+          "network": {
+            "files": 108,
+            "lines": 357
+          },
+          "credentials_or_secrets": {
+            "files": 48,
+            "lines": 223
+          },
+          "deletion": {
+            "files": 1,
+            "lines": 1
+          },
+          "dynamic_execution": {
+            "files": 2,
+            "lines": 2
+          }
+        }
+      },
+      "os": "Text plugin package is designed for Claude Code, Cursor, Codex, VS Code and Gemini CLI across their supported desktop systems. Local marketplace tooling uses Node; the operational MCP server is a hosted HTTPS endpoint and its server OS is not exposed by this repository.",
+      "data_handling": "The client authenticates to https://mcp.revenuecat.ai/mcp and can send project queries and mutations to RevenueCat. Depending on granted tools, data can include project configuration, products, entitlements, offerings, experiments, charts, revenue and subscription/customer context. Local agent hosts also receive tool results and may retain them in conversation or trace logs.",
+      "malware_check": "No malware clearance. Static indicators covered 151 text files and skipped three image assets. Node dependencies, plugin hosts, OAuth, the hosted MCP implementation and RevenueCat APIs were not installed, inspected dynamically or called; no AV engine ran and no account data was accessed.",
+      "readiness_interpretation": "Exact publisher plugin package, MCP manifests and skills are revision-pinned and integrity-addressed. The hosted MCP implementation bytes are not public in this reviewed package, so server-side safety, scopes and behavior remain a separately trusted service boundary."
+    }
+  },
+  {
+    "id": "tool:sensor-glove",
+    "occurrences": [
+      "elements_index/elements/7139",
+      "tools/tools/158"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Sensor Glove",
+      "slug": "sensor-glove",
+      "company": "Genesis AI",
+      "category": "robotics",
+      "open_source": false,
+      "description": "video 3kasDKJuNvg · This might be the most dexterous robotic hand ✋👀 tech ai robot trendingshorts\nSo, this might be the closest a robotic hand has come to human-level dexterity. It's called Jean, music built by Genesis AI, which is a Paris-based startup that just raised $105 million from investors including former Google CEO Eric Schmidt. In these videos they just released, the robot shows off all of these skills.",
+      "source_url": "https://www.youtube.com/watch?v=3kasDKJuNvg",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row title says Sensor Glove, while its description discusses a dexterous robotic hand called Jean and investment claims. Treat this as an identity and transcription mismatch, not a product record. Recover Genesis AI's original demonstration, hardware specification and control stack; distinguish teleoperation, learned policy and autonomous behavior, then document sensors, actuators, payload, repeatability, safety stops, training data and failure cases. Funding is not dexterity evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:siri-ai",
+    "occurrences": [
+      "elements_index/elements/7140",
+      "tools/tools/159"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Siri AI",
+      "slug": "siri-ai",
+      "company": "Apple",
+      "category": "productivity",
+      "open_source": false,
+      "description": "Apple's AI assistant with on-screen awareness and contextual understanding across apps. Users can ask about content visible on screen, retrieve personal context from photos/messages, and get directions from photos. Represents Apple Intelligence integration into everyday tasks.",
+      "source_url": "https://www.apple.com/siri/",
+      "homepage": "https://www.apple.com/siri/",
+      "quality_score": 8
+    },
+    "analyst_finding": "The record describes announced Apple Intelligence/Siri capabilities but does not preserve device, OS or availability requirements. Verify each feature against a dated Apple support page and supported hardware/languages/regions. Document which requests run on-device versus Private Cloud Compute or third-party models, what screen and personal context is exposed, permission prompts, logs and user controls. Do not treat announced capability as universally deployed.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:testing-plugin",
+    "occurrences": [
+      "elements_index/elements/7141",
+      "tools/tools/160"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Testing Plugin",
+      "slug": "testing-plugin",
+      "company": "Anthropic",
+      "category": "code",
+      "open_source": false,
+      "description": "video 5ziycyBlolk · The 3 Best Plugins for Claude Code\nHere are the three best Claude code plugins that you need to install today. Start with the official Anthropic pack. This one's built and maintained by the Anthropic team themselves.",
+      "source_url": "https://www.youtube.com/watch?v=5ziycyBlolk",
+      "quality_score": 8
+    },
+    "analyst_finding": "The frozen clip says only 'official Anthropic pack' and never identifies a testing plugin directory, version or files. Anthropic's official plugin repository contains many separately scoped plugins, so the row cannot be mapped safely by name alone. Recover the exact marketplace entry and plugin slug, then pin its plugin.json, commands, skills, hooks and MCP configuration; enumerate test commands, shell/filesystem authority and data sent to external services. No readiness credit is granted from official-pack branding.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:v0",
+    "occurrences": [
+      "elements_index/elements/7142",
+      "tools/tools/161"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "V0",
+      "slug": "v0",
+      "company": "Vercel",
+      "category": "design",
+      "open_source": false,
+      "description": "AI UI builder by Vercel that generates React components and web interfaces from text descriptions, integrated with the Next.js ecosystem.",
+      "source_url": "https://www.youtube.com/watch?v=1lF8eyP7a0k",
+      "homepage": "https://vercel.com/v0",
+      "quality_score": 8
+    },
+    "analyst_finding": "The row identifies Vercel's hosted UI generator but not an export/API version or source package. Record prompt, screenshot, repository and deployment data sent to Vercel, generated dependencies, telemetry, retention and project ownership; require a human review of authentication, secrets, server actions, accessibility, responsive behavior and licenses before deployment. Next.js integration does not guarantee production safety or pixel accuracy.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:vapi",
+    "occurrences": [
+      "elements_index/elements/7143",
+      "tools/tools/162"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Vapi",
+      "slug": "vapi",
+      "company": "Vapi",
+      "category": "voice",
+      "open_source": false,
+      "description": "Developer-first voice AI orchestration platform handling 62M+ calls monthly — provides a low-latency layer for building phone and web voice agents by composing any LLM, STT, and TTS provider in a unified pipeline.",
+      "source_url": "https://vapi.ai",
+      "homepage": "https://vapi.ai",
+      "quality_score": 8
+    },
+    "analyst_finding": "A voice-agent orchestrator combines telephony, STT, LLM, TTS and tool providers, so the data path spans several processors. Pin the current API and SDK, then document phone numbers, recordings, transcripts, prompts, tool calls, provider routing, region, retention, consent and deletion. Outbound campaigns need jurisdiction-specific calling rules, opt-out and do-not-call enforcement, identity disclosure, rate and spend caps, escalation and durable call evidence. The monthly-call claim is unverified in the frozen row.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:cortextos",
+    "occurrences": [
+      "elements_index/elements/7145",
+      "tools/tools/164"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "cortextOS",
+      "slug": "cortextos",
+      "company": null,
+      "category": "automation",
+      "open_source": false,
+      "description": "video FtslLqbA28E description\nHaving a dedicated Codex computer-use agent inside my system is honestly insane. It drives every actual desktop app on my computer. My content agent writes a script, opens my video editor, drops the script in before I record, then after I edit it pulls the file, goes to the YouTube channel manager, and runs the whole upload with thumbnail and title for me.",
+      "source_url": "https://www.youtube.com/watch?v/FtslLqbA28E",
+      "quality_score": 8
+    },
+    "analyst_finding": "The description is a creator's computer-use workflow, not evidence of a product called cortextOS or an installable package. Separate script drafting, editor automation, file retrieval and YouTube upload into auditable steps with exact agents and permissions. Desktop control and publishing require isolated profiles, file-path constraints, upload previews, channel confirmation, title/thumbnail review, rollback and action logs. Recover publisher source before assigning code or OS readiness.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:ai-digital-twin-platform",
+    "occurrences": [
+      "elements_index/elements/7147",
+      "tools/tools/166"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "AI Digital Twin Platform",
+      "slug": "ai-digital-twin-platform",
+      "company": "Weyerhaeuser",
+      "category": "robotics",
+      "open_source": false,
+      "description": "Enterprise AI platform combining satellite imagery, drone data, and LiDAR to create a real-time digital twin for large-scale physical asset management, demonstrated for forestry operations at Indiana scale.",
+      "source_url": "https://www.youtube.com/watch?v=bHQnp6cZe7Q",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row gives no product name or publisher implementation and may conflate a Weyerhaeuser deployment with a reusable platform. Recover the original case study and vendors, then separate satellite, drone and LiDAR acquisition, spatial registration, change detection and operational dashboards. Document geographic resolution, update latency, ground-truth accuracy, cloud/storage region, land and worker privacy, export formats, cost and failure handling; 'real-time' and state-scale claims need dated measurements.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:air",
+    "occurrences": [
+      "elements_index/elements/7148",
+      "tools/tools/167"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Air",
+      "slug": "air",
+      "company": "Air",
+      "category": "productivity",
+      "open_source": false,
+      "description": "A creative operations platform combining cloud storage, asset management, and AI skill workflows to enable teams to create, save, and reuse AI edits across multiple assets and channels.",
+      "source_url": "https://www.youtube.com/watch?v=3frHo6r_VUY",
+      "homepage": "https://air.io",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row describes a hosted creative asset platform with reusable AI edits but no API, connector or skill artifact. Pin the exact Air product and integration, then document asset uploads, EXIF and face data, workspace roles, public/share links, model providers, training controls, retention, version history and deletion. AI transformations need provenance and reversible originals; a cloud DAM should not be treated as local storage.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:alphaearth",
+    "occurrences": [
+      "elements_index/elements/7149",
+      "tools/tools/168"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "AlphaEarth",
+      "slug": "alphaearth",
+      "company": "Google DeepMind",
+      "category": "research",
+      "open_source": false,
+      "description": "An AI Earth-observation platform from Google DeepMind that compresses publicly available map/satellite data into 10x10m analysis squares, functioning as an open data platform for climate, weather, agriculture and environmental monitoring at very high spatial precision.",
+      "source_url": "https://www.youtube.com/watch?v=4mnumLur3VU",
+      "homepage": "https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
+      "quality_score": 7
+    },
+    "analyst_finding": "This is an Earth-observation embedding/dataset record, not a general real-time digital twin. Pin the official AlphaEarth Foundations publication, dataset release, spatial/temporal coverage and licensing, and distinguish 10-metre embedding cells from raw imagery or live weather. Validate downstream classification against task-specific ground truth and uncertainty; record cloud access, export scale, geographic bias and compute cost. The frozen row's broad 'open data platform' wording needs dataset-specific qualification.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:app-store-connect-mcp",
+    "occurrences": [
+      "elements_index/elements/7150",
+      "tools/tools/169"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "App Store Connect MCP",
+      "slug": "app-store-connect-mcp",
+      "company": "Apple / Community",
+      "category": "integration",
+      "open_source": false,
+      "description": "MCP server that connects Claude Code agents to App Store Connect, enabling autonomous configuration of app metadata, pricing, and submission details.",
+      "source_url": "https://www.youtube.com/watch?v=3MHWYCsHkpE",
+      "homepage": "https://help.apple.com/app-store-connect/#/devb064b2aa4",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row claims autonomous App Store Connect changes but identifies neither a publisher repository nor an MCP manifest. Apple's help page is not the server implementation. Recover the exact community package, maintainer and release, then enumerate App Store Connect API key roles and tools for metadata, pricing, builds and submissions. Use least privilege, secret isolation, dry-run diffs and explicit confirmation for pricing, availability and submission writes; preserve audit and rollback evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:aries",
+    "occurrences": [
+      "elements_index/elements/7151",
+      "tools/tools/170"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Aries",
+      "slug": "aries",
+      "company": "",
+      "category": "security",
+      "open_source": false,
+      "description": "video 2V3Hy7xe7wo · 3 AI Agents Argue and Beat Any Single AI on Accuracy\nWe made three EI agents argue with each other and the final answer came out more accurate than what any of them produced alone. The logic is simple. One AI answers, the second one reads it and music tears the answer apart looking for holes, inconsistencies.",
+      "source_url": "https://www.youtube.com/watch?v=2V3Hy7xe7wo",
+      "quality_score": 7
+    },
+    "analyst_finding": "The record names Aries but only contains a clip about three agents debating; no product endpoint, repository or publisher is present. Treat it as an orchestration claim, not security software. Identify the actual implementation and evaluation dataset, preserve each agent's independent evidence and adjudication rule, and compare against a single-agent baseline under equal model and token budgets. Debate can correlate errors or amplify confident misinformation and does not itself improve accuracy.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:bland-ai",
+    "occurrences": [
+      "elements_index/elements/7152",
+      "tools/tools/171"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Bland AI",
+      "slug": "bland-ai",
+      "company": "Bland AI",
+      "category": "voice",
+      "open_source": false,
+      "description": "Outbound call automation platform for high-volume phone campaigns — handles appointment scheduling, lead qualification, and CRM integration across millions of calls with natural-sounding AI voices and dynamic scripting.",
+      "source_url": "https://bland.ai",
+      "homepage": "https://bland.ai/",
+      "quality_score": 7
+    },
+    "analyst_finding": "This hosted outbound-calling row needs a dated API and provider specification rather than scale and naturalness claims. Document numbers, contacts, recordings, transcripts, prompts, CRM fields, sub-processors, retention and deletion. Enforce consent, do-not-call and quiet-hour rules, identity disclosure, opt-out, transfer to a human, rate and spend limits and reviewable campaign approval. Never let an agent invent claims or commitments during a call.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:boost-ai",
+    "occurrences": [
+      "elements_index/elements/7153",
+      "tools/tools/172"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Boost AI",
+      "slug": "boost-ai",
+      "company": "",
+      "category": "marketing",
+      "open_source": false,
+      "description": "An Instagram DM automation platform that manages entire DM sales workflows, supports AI voice agents, unlimited contacts and DMs, and integrates with newsletters and appointment booking calendars.",
+      "source_url": "https://www.youtube.com/watch?v=2haJxT0cc-0",
+      "homepage": "https://boost.ai/",
+      "quality_score": 7
+    },
+    "analyst_finding": "The description says Instagram DM sales automation while the homepage name is also used by an enterprise conversational-AI vendor, creating a probable identity collision. Resolve the originating product and legal entity before integration. If it is a Meta DM tool, pin the official API and permissions, then document contact/message data, rate limits, opt-out, templates, voice calls, calendar and newsletter writes, account-ban risk and human approval. Unlimited-contact claims require publisher evidence.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:brevo",
+    "occurrences": [
+      "elements_index/elements/7154",
+      "tools/tools/173"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Brevo",
+      "slug": "brevo",
+      "company": "Brevo (Sendinblue)",
+      "category": "marketing",
+      "open_source": false,
+      "description": "All-in-one email, SMS, automation, and CRM platform with an AI assistant (Aura AI) for generating subject lines, body copy, and audience segmentation automatically.",
+      "source_url": "https://www.youtube.com/watch?v=4TvH-OZhwxI",
+      "homepage": "https://www.brevo.com/",
+      "quality_score": 7
+    },
+    "analyst_finding": "Brevo combines email, SMS, CRM and automation, so a single agent integration can read personal data and send high-impact communications. Pin the official API/connector and exact Aura features; enumerate scopes, lists, templates, segmentation, campaign and transactional-send tools. Require lawful basis and unsubscribe handling, suppression-list preservation, test sends, recipient and budget confirmation, rate limits and audit. Generated copy remains subject to factual and brand review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:canva-code-2",
+    "occurrences": [
+      "elements_index/elements/7155",
+      "tools/tools/174"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Canva Code 2",
+      "slug": "canva-code-2",
+      "company": "Canva",
+      "category": "design",
+      "open_source": false,
+      "description": "video zGvCh1kYPuA description\nCanva Code 2 combines AI website generation with Canva's visual editor, making it easy to customize AI-generated sites without touching code. Start with a prompt, then edit text, swap images, change fonts and colors, or refine individual elements directly inside Canva. You can even import websites created with other AI builders and continue editing them instead of starting over.",
+      "source_url": "https://www.youtube.com/watch?v=zGvCh1kYPuA",
+      "quality_score": 7
+    },
+    "analyst_finding": "The frozen description is a creator summary and does not establish an official product version called Canva Code 2. Verify the current Canva feature and import/export limits from publisher documentation. Record prompts, imported website assets, fonts, images and analytics sent to Canva, generated code ownership, hosting and export behavior. Direct visual editing does not remove the need for responsive, accessibility, security and dependency review.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:chatgpt-images-2-0",
+    "occurrences": [
+      "elements_index/elements/7156",
+      "tools/tools/175"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "ChatGPT Images 2.0",
+      "slug": "chatgpt-images-2-0",
+      "company": "OpenAI",
+      "category": "image creation",
+      "open_source": false,
+      "description": "video 1GJwXtnYYNQ · ChatGPT Images 2.0 vs Gemini – Which Actually Wins ai comparison\n've done with this woman here. Can we put her at the water cooler and in a meeting and stuff like that? I think it's a pretty much a tie there.",
+      "source_url": "https://www.youtube.com/watch?v=1GJwXtnYYNQ",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row is a clipped comparison transcript and does not identify an official OpenAI model or product version; '2.0' may be creator shorthand. Recover the dated publisher model name and API/product documentation before merging it with ChatGPT Images. Separate the spoken comparison prompt from product evidence, and document input/reference-image handling, face consent, retention, output provenance, moderation, rights, cost and reproducible consistency tests.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:claude-chat",
+    "occurrences": [
+      "elements_index/elements/7157",
+      "tools/tools/176"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Claude Chat",
+      "slug": "claude-chat",
+      "company": "Anthropic",
+      "category": "writing",
+      "open_source": false,
+      "description": "Claude Chat is designed for conversational thinking, brainstorming, and research using natural language.",
+      "source_url": "https://www.youtube.com/watch?v=3H3Hw8Jwzx8",
+      "homepage": "https://www.anthropic.com/",
+      "quality_score": 7
+    },
+    "analyst_finding": "This is a generic use-mode description rather than a distinct installable tool. Pin the relevant Claude web, desktop or API product and date, then document model selection, connectors, project knowledge, web/search behavior, retention, training controls and export/deletion. Brainstorming and research outputs require source verification; no implementation bytes, prompt package or OS requirements are supplied by the frozen row.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:claude-for-small-businesses",
+    "occurrences": [
+      "elements_index/elements/7158",
+      "tools/tools/177"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Claude for small businesses",
+      "slug": "claude-for-small-businesses",
+      "company": "Anthropic",
+      "category": "voice",
+      "description": "An AI platform offering 15 pre-built AI workflows tailored for small businesses, including invoice chasing, payroll planning, and month-end close.",
+      "source_url": "https://www.youtube.com/watch?v=1EqjFjppuvs",
+      "homepage": "https://www.anthropic.com/",
+      "quality_score": 7
+    },
+    "analyst_finding": "The claim of 15 pre-built workflows is not backed by a dated Anthropic catalogue in the frozen record, and the category is incorrectly marked voice. Recover the publisher page and list each actual artifact separately. Invoice chasing, payroll planning and close workflows handle financial and employee data and can trigger communications or accounting decisions, so require role-scoped connectors, previews, human approval, audit, retention controls and authoritative-system reconciliation.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  },
+  {
+    "id": "tool:clawd",
+    "occurrences": [
+      "elements_index/elements/7159",
+      "tools/tools/178"
+    ],
+    "kind": "extracted_tool",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "evidence": {
+      "record_url": "https://github.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/blob/2ce91d7becac95063a9842fd01cf0998b1ae16ea/data/tools.json",
+      "name": "Clawd",
+      "slug": "clawd",
+      "company": "",
+      "category": "productivity",
+      "open_source": false,
+      "description": "A desktop app that connects to multiple productivity tools (Gmail, Google Drive, Calendar, Slack) to automate admin tasks like email triage, reply drafting, and reusable process automation.",
+      "source_url": "https://www.youtube.com/watch?v=1wRoctFbLDk",
+      "quality_score": 7
+    },
+    "analyst_finding": "The row describes a desktop integration hub but provides no publisher, endpoint or package and the name may be a transcription error or obsolete brand. Do not map it to another product by similarity. Recover the original video link target and legal entity, then pin connectors and permissions for Gmail, Drive, Calendar and Slack. Email triage and drafting need account selection, least privilege, prompt-injection isolation, attachment controls, send confirmation, logs and revocation.",
+    "evidence_scope": "Analysis of the exact frozen extracted tool record. Linked source content was not reviewed unless publisher_review is present.",
+    "analysis_credit": 1,
+    "readiness_credit": 0
+  }
+]

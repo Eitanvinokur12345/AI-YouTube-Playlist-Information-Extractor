@@ -1,0 +1,47 @@
+name: Evidence-grounded archive research
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Maximum records; output remains pending semantic review
+        default: '60'
+      queue:
+        description: Research queue
+        default: review_stored_record
+  pull_request:
+    paths:
+      - src/research_worker.py
+      - .github/workflows/archive_research.yml
+permissions:
+  contents: read
+concurrency:
+  group: archive-research-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch the immutable scope and build the evidence index
+        run: |
+          git fetch --depth=1 origin 2ce91d7becac95063a9842fd01cf0998b1ae16ea
+          python -m src.research_core build
+      - name: Analyze a bounded archive batch
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RESEARCH_LIMIT: ${{ inputs.limit || '60' }}
+          RESEARCH_QUEUE: ${{ inputs.queue || 'review_stored_record' }}
+        run: python -m src.research_worker --limit "$RESEARCH_LIMIT" --queue "$RESEARCH_QUEUE"
+      - name: Preserve candidates, rejected rows and measured usage
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: archive-research-${{ github.run_id }}
+          path: scratch/research-pilot/
+          if-no-files-found: error
+          retention-days: 30

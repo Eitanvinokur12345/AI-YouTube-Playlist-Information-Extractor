@@ -8,6 +8,9 @@ on:
       queue:
         description: Research queue
         default: review_stored_record
+      category:
+        description: Subject type for this run
+        default: prompt
   pull_request:
     paths:
       - src/research_worker.py
@@ -36,7 +39,8 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           RESEARCH_LIMIT: ${{ inputs.limit || '60' }}
           RESEARCH_QUEUE: ${{ inputs.queue || 'review_stored_record' }}
-        run: python -m src.research_worker --limit "$RESEARCH_LIMIT" --queue "$RESEARCH_QUEUE"
+          RESEARCH_CATEGORY: ${{ inputs.category || 'prompt' }}
+        run: python -m src.research_worker --limit "$RESEARCH_LIMIT" --queue "$RESEARCH_QUEUE" --category "$RESEARCH_CATEGORY"
       - name: Preserve candidates, rejected rows and measured usage
         if: always()
         uses: actions/upload-artifact@v4

@@ -35,6 +35,11 @@ Return JSON {"items":[{"id":same ID,"decision":"review" or "insufficient",
 "acceptance_test":a practical way to check that artifact}]}. Return EVERY input ID once.
 Each assessment must engage with this item's actual content; avoid generic filler.
 An example is proposed and unexecuted. A quote establishes grounding, not truth.
+The quote must contain ONLY a substring of the selected field VALUE, without the
+JSON key, colon, surrounding JSON quotation marks, or invented punctuation.
+Reviewing a stored prompt means assessing that prompt's specification and omissions;
+it does NOT require pretending the tool was executed. Use insufficient only if there
+is too little actual instruction/content to assess, not merely because it is untested.
 """
 
 
@@ -61,13 +66,23 @@ def prepare(detail):
 def request(items, key, model):
     body = {"model": model, "messages": [{"role":"system", "content": SYSTEM},
             {"role":"user", "content":dump(items)}], "temperature":0.2,
-            "max_completion_tokens": min(16000, 1000 + len(items)*1100),
+            "max_completion_tokens": min(16000, 1000 + len(items)*1100), "reasoning_effort":"low",
             "response_format":{"type":"json_object"}}
     req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions",
           data=dump(body).encode(), headers={"Content-Type":"application/json",
           "Authorization":"Bearer " + key, "User-Agent":"Excavatortron-Research/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as response:
-        result = json.load(response)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as response:
+                result = json.load(response)
+            break
+        except urllib.error.HTTPError as ex:
+            wait=ex.headers.get('Retry-After','')
+            # Retry the SAME key only for a short server-advised rate limit.
+            if ex.code!=429 or not wait.isdigit() or not 0<int(wait)<=60 or attempt==2:
+                raise
+            print(dump({'rate_limited':True,'retry_seconds':int(wait)}),flush=True)
+            time.sleep(int(wait))
     choice = result["choices"][0]
     if choice.get("finish_reason") != "stop":
         raise ValueError("Incomplete model output")
@@ -91,7 +106,7 @@ def convert(row, evidence):
                    "acceptance_test":row.get("acceptance_test", "")}}
 
 
-def run(db_path, output, limit, batch_size, model, queue):
+def run(db_path, output, limit, batch_size, model, queue, category=None):
     key = os.environ.get("GROQ_API_KEY", "").strip()
     if not key:
         raise ValueError("GROQ_API_KEY is not configured")
@@ -105,7 +120,7 @@ def run(db_path, output, limit, batch_size, model, queue):
     done = {r["id"] for r in results}
     start = time.monotonic()
     with open_db(db_path) as db:
-        ids = [r[0] for r in db.execute("SELECT id FROM subjects WHERE finding_count=0 AND queue=? ORDER BY id", (queue,))]
+        ids = [r[0] for r in db.execute("SELECT id FROM subjects WHERE finding_count=0 AND queue=? AND (? IS NULL OR category=?) ORDER BY id", (queue,category,category))]
         pending=[]
         for subject in ids:
             if subject in done:
@@ -164,5 +179,6 @@ if __name__ == '__main__':
     p.add_argument('--batch-size',type=int,default=5)
     p.add_argument('--model',default='openai/gpt-oss-120b')
     p.add_argument('--queue',default='review_stored_record')
+    p.add_argument('--category',default=None)
     a=p.parse_args()
-    raise SystemExit(run(a.db,a.out,a.limit,a.batch_size,a.model,a.queue))
+    raise SystemExit(run(a.db,a.out,a.limit,a.batch_size,a.model,a.queue,a.category))

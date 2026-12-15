@@ -6327,7 +6327,10 @@
         "command": "activator: add the \"Gemini API\" MCP connector",
         "needs_key": true,
         "in_project": true
-      }
+      },
+      "also_seen_in": [
+        "https://www.youtube.com/watch?v=NUn0BcKH7nQ"
+      ]
     },
     {
       "name": "SmartLead CLI",
@@ -33601,7 +33604,8 @@
         "https://www.youtube.com/watch?v=fg5XQkYHGBI",
         "https://www.youtube.com/watch?v=4QXy18jLPo4",
         "https://www.youtube.com/watch?v=CRyZrqSnFSY",
-        "https://www.youtube.com/watch?v=9si45A-Py3E"
+        "https://www.youtube.com/watch?v=9si45A-Py3E",
+        "https://www.youtube.com/watch?v=O6JhfcvfsFg"
       ]
     },
     {
@@ -59292,7 +59296,7 @@
       "source_url": "https://www.youtube.com/watch?v=Ci3Wu7WaDUM",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-13T06:46:48.975133+00:00",
-      "link_tries": 5,
+      "link_tries": 6,
       "source_videos": [
         {
           "id": "Ci3Wu7WaDUM",
@@ -59318,7 +59322,7 @@
       "source_url": "https://www.youtube.com/watch?v=Ci3Wu7WaDUM",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-13T06:46:48.975133+00:00",
-      "link_tries": 5,
+      "link_tries": 6,
       "source_videos": [
         {
           "id": "Ci3Wu7WaDUM",
@@ -59371,7 +59375,7 @@
       "source_url": "https://www.youtube.com/watch?v=DiJIUlb5m_w",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-13T09:49:36.875957+00:00",
-      "link_tries": 5,
+      "link_tries": 6,
       "source_videos": [
         {
           "id": "DiJIUlb5m_w",
@@ -59451,7 +59455,7 @@
       "source_url": "https://www.youtube.com/watch?v=ESXdGS1ta9k",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-13T09:49:36.875957+00:00",
-      "link_tries": 5,
+      "link_tries": 6,
       "source_videos": [
         {
           "id": "ESXdGS1ta9k",
@@ -59477,7 +59481,7 @@
       "source_url": "https://www.youtube.com/watch?v=EXCSY87KS28",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-13T09:49:36.875957+00:00",
-      "link_tries": 5,
+      "link_tries": 6,
       "source_videos": [
         {
           "id": "EXCSY87KS28",
@@ -59521,7 +59525,7 @@
     },
     {
       "name": "Alpaca MCP",
-      "what_it_does": "Connects Claude to paper trading and brokerage accounts",
+      "what_it_does": "Alpaca – Crypto, Stock Trading API · Trade with algorithms, connect with apps, and build services with our easy to use APIs for crypto and stock trading.",
       "works_in": "both",
       "free": true,
       "url": "https://app.alpaca.markets",
@@ -59584,7 +59588,7 @@
       "source_url": "https://www.youtube.com/watch?v=F1FySrFXmuI",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-13T19:43:27.732783+00:00",
-      "link_tries": 4,
+      "link_tries": 5,
       "source_videos": [
         {
           "id": "F1FySrFXmuI",
@@ -59664,14 +59668,20 @@
       "source_url": "https://www.youtube.com/watch?v=GATL1aeStfM",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-14T02:16:31.660841+00:00",
-      "link_tries": 3,
+      "link_tries": 4,
       "source_videos": [
         {
           "id": "GATL1aeStfM",
           "url": "https://www.youtube.com/watch?v=GATL1aeStfM",
           "title": ""
         }
-      ]
+      ],
+      "setup": {
+        "kind": "mcp connector",
+        "command": "activator: add the \"Threads\" MCP connector",
+        "needs_key": false,
+        "in_project": true
+      }
     },
     {
       "name": "Composio MCP Connector",
@@ -59694,7 +59704,13 @@
       "github": "https://github.com/composio-dev/composio",
       "deploy_url": "https://vercel.com/new/clone?repository-url=https://github.com/composio-dev/composio",
       "homepage": "https://www.composio.dev",
-      "links_verified_at": "2026-12-14T14:53:51.243838+00:00"
+      "links_verified_at": "2026-12-14T14:53:51.243838+00:00",
+      "setup": {
+        "kind": "mcp connector",
+        "command": "claude mcp add composio-mcp-connector -- npx -y composio",
+        "needs_key": false,
+        "in_project": true
+      }
     },
     {
       "name": "Alpaca",
@@ -59717,7 +59733,13 @@
       "github": "https://github.com/alpacahq",
       "deploy_url": "https://vercel.com/new/clone?repository-url=https://github.com/alpacahq",
       "homepage": "https://alpaca.markets",
-      "links_verified_at": "2026-12-14T14:53:51.243838+00:00"
+      "links_verified_at": "2026-12-14T14:53:51.243838+00:00",
+      "setup": {
+        "kind": "mcp connector",
+        "command": "claude mcp add alpaca -- npx -y alpacahq",
+        "needs_key": false,
+        "in_project": true
+      }
     },
     {
       "name": "HA-MCP",
@@ -59730,14 +59752,20 @@
       "source_url": "https://www.youtube.com/watch?v=HX8iahzFF9M",
       "discovered_via": "mine_feeds (gemini-video)",
       "added_at": "2026-12-14T02:16:31.660841+00:00",
-      "link_tries": 3,
+      "link_tries": 4,
       "source_videos": [
         {
           "id": "HX8iahzFF9M",
           "url": "https://www.youtube.com/watch?v=HX8iahzFF9M",
           "title": ""
         }
-      ]
+      ],
+      "setup": {
+        "kind": "mcp connector",
+        "command": "activator: add the \"HA-MCP\" MCP connector",
+        "needs_key": false,
+        "in_project": true
+      }
     },
     {
       "name": "Apple Photos Library",
@@ -59758,7 +59786,13 @@
           "url": "https://www.youtube.com/watch?v=J0RXrwmS-ww",
           "title": ""
         }
-      ]
+      ],
+      "setup": {
+        "kind": "mcp connector",
+        "command": "activator: add the \"Apple Photos Library\" MCP connector",
+        "needs_key": false,
+        "in_project": true
+      }
     },
     {
       "name": "Atlas + Claude + Revio + Manus",
@@ -59771,15 +59805,142 @@
       "source_url": "https://www.youtube.com/watch?v=b3yuAekDS4U",
       "discovered_via": "mine_feeds (visual-seen)",
       "added_at": "2026-12-14T18:02:56.563829+00:00",
-      "link_tries": 1,
+      "link_tries": 2,
       "source_videos": [
         {
           "id": "b3yuAekDS4U",
           "url": "https://www.youtube.com/watch?v=b3yuAekDS4U",
           "title": "How to Build a $10M Business with AI (Zero Employees)"
         }
+      ],
+      "setup": {
+        "kind": "mcp connector",
+        "command": "activator: add the \"Atlas + Claude + Revio + Manus\" MCP connector",
+        "needs_key": true,
+        "in_project": true
+      }
+    },
+    {
+      "name": "Posterract API Key",
+      "what_it_does": "Allows Claude agents to programmatically schedule and publish content across Instagram, Facebook, Threads, and TikTok accounts.",
+      "works_in": "both",
+      "free": false,
+      "url": "",
+      "slug": "posterract-api-key",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=My00I-LFEBY",
+      "discovered_via": "mine_feeds (gemini-video)",
+      "added_at": "2026-12-15T08:08:02.480923+00:00",
+      "link_tries": 1,
+      "source_videos": [
+        {
+          "id": "My00I-LFEBY",
+          "url": "https://www.youtube.com/watch?v=My00I-LFEBY",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "name": "context.dev MCP server",
+      "what_it_does": "Gives AI assistants live web search, scraping, and company data through the Model Context Protocol.",
+      "works_in": "both",
+      "free": true,
+      "url": "https://content.dev",
+      "slug": "context-dev-mcp-server",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=NBJxt8kj5po",
+      "discovered_via": "mine_feeds (gemini-video)",
+      "added_at": "2026-12-15T08:08:02.480923+00:00",
+      "link_tries": 1,
+      "source_videos": [
+        {
+          "id": "NBJxt8kj5po",
+          "url": "https://www.youtube.com/watch?v=NBJxt8kj5po",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "name": "PostHog MCP server",
+      "what_it_does": "Allows AI assistants to query PostHog product analytics, user session paths, and conversion metrics.",
+      "works_in": "both",
+      "free": true,
+      "url": "https://posthog.com",
+      "slug": "posthog-mcp-server",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=NBJxt8kj5po",
+      "discovered_via": "mine_feeds (gemini-video)",
+      "added_at": "2026-12-15T08:08:02.480923+00:00",
+      "github": "https://github.com/PostHog/posthog",
+      "deploy_url": "https://vercel.com/new/clone?repository-url=https://github.com/PostHog/posthog",
+      "homepage": "https://posthog.com",
+      "links_verified_at": "2026-12-15T13:06:44.671992+00:00",
+      "source_videos": [
+        {
+          "id": "NBJxt8kj5po",
+          "url": "https://www.youtube.com/watch?v=NBJxt8kj5po",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "name": "Lexington themes MCP",
+      "what_it_does": "Provides UI themes/components for blog migration",
+      "works_in": "both",
+      "free": true,
+      "url": "",
+      "slug": "lexington-themes-mcp",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=NNC4ArmrXEk",
+      "discovered_via": "mine_feeds (gemini-video)",
+      "added_at": "2026-12-15T08:08:02.480923+00:00",
+      "link_tries": 1,
+      "source_videos": [
+        {
+          "id": "NNC4ArmrXEk",
+          "url": "https://www.youtube.com/watch?v=NNC4ArmrXEk",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "name": "Claude Code x Clay MCP",
+      "what_it_does": "Allows Claude Code to execute Clay enrichment actions, query data tables, read schema, and edit nodes via MCP protocol",
+      "works_in": "both",
+      "free": true,
+      "url": "",
+      "slug": "claude-code-x-clay-mcp",
+      "source_type": "web_news",
+      "source_url": "https://www.youtube.com/watch?v=NtYOoa4MypA",
+      "discovered_via": "mine_feeds (gemini-video)",
+      "added_at": "2026-12-15T08:08:02.480923+00:00",
+      "link_tries": 1,
+      "source_videos": [
+        {
+          "id": "NtYOoa4MypA",
+          "url": "https://www.youtube.com/watch?v=NtYOoa4MypA",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "name": "MCP",
+      "source": "",
+      "what_it_does": "Enables Nitro Stack backends to communicate with any MCP‑compatible client application",
+      "works_in": "both",
+      "free": true,
+      "url": "",
+      "source_video_id": "DGMijV8e89o",
+      "added_at": "2026-12-15T13:06:34.226373+00:00",
+      "link_tries": 1,
+      "source_videos": [
+        {
+          "id": "DGMijV8e89o",
+          "url": "https://www.youtube.com/watch?v=DGMijV8e89o",
+          "title": "NitroStack: Build AI backends that give AI models real tools and data"
+        }
       ]
     }
   ],
-  "recipes_updated_at": "2026-12-14T01:31:03.266905+00:00"
+  "recipes_updated_at": "2026-12-15T07:13:23.526370+00:00"
 }

@@ -10,6 +10,9 @@ def main(destination=None):
     out=destination or ROOT/'docs/research';out.mkdir(parents=True,exist_ok=True)
     with open_db(ROOT/'scratch/research.sqlite') as db:
         summary={r[0]:json.loads(r[1]) for r in db.execute('SELECT * FROM meta')}
+        from src.design_evidence import extract
+        design_path=out/'design-evidence.json'
+        design_path.write_text(dump(dict(scope='Literal mentions in descriptions only. Offsets count Unicode code points.',entries=extract(db))),encoding='utf8')
         categories=[]
         edges=defaultdict(lambda: defaultdict(list))
         for source,relation,target in db.execute('SELECT DISTINCT subject,relation,target FROM routes'):
@@ -32,7 +35,7 @@ def main(destination=None):
                     item['findings']=findings.get(row['id'],[])
                     stream.write(dump(item)+'\n')
             categories.append({'category':category,'subjects':n,'path':path.name,'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
-    manifest={'schema_version':1,'summary':summary,'categories':categories,
+    manifest={'schema_version':1,'design_evidence':{'path':design_path.name,'sha256':hashlib.sha256(design_path.read_bytes()).hexdigest()},'summary':summary,'categories':categories,
        'artifact_index':'../../data/research_artifacts.json','security_receipt':'../../data/research_security.json',
        'examples':'../../data/research_examples.json','source_raw_base':'https://raw.githubusercontent.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/',
        'instructions':'Routes are [relation, id] pairs. Missing targets have no catalog record. Select a category partition, match stable id, follow finding path and zero-based offset. Evidence locators resolve ONLY at the stated revision. Artifact hashes and scan scope are independent of analysis completion. Later intake has a separate cohort.'}

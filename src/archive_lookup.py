@@ -7,6 +7,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def lookup(db, query, category=None, limit=10):
     db.row_factory = sqlite3.Row
+    if query.startswith(("design:", "design+")):
+        designs=json.loads((ROOT/"docs/research/design-evidence.json").read_bytes())["entries"]
+        if query.startswith("design+"):
+            terms=set(query.lower().split("+")[1:])
+            return [dict(id=sid, source_kind=v["source_kind"], evidence={key:v["description"][slice(*v["mentions"][key])] for key in sorted(terms)})
+                    for sid,v in designs.items() if terms <= v["mentions"].keys()][:limit]
     item = db.execute("SELECT * FROM subjects WHERE id=?", (query,)).fetchone()
     if not item and query.startswith(("https://","http://")):
         return [dict(r) for r in db.execute("""
@@ -15,6 +21,8 @@ def lookup(db, query, category=None, limit=10):
         """, (query,))]
     if item:
         result = dict(item)
+        if query.startswith("design:") and query in designs:
+            result["description_evidence"]=designs[query]
         for table in ("evidence", "findings", "publisher_matches"):
             rows = []
             for row in db.execute(f"SELECT * FROM {table} WHERE subject=?", (query,)):

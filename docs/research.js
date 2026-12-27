@@ -16,6 +16,14 @@ function follow(){
  mode('catalog');$('search-controls').scrollIntoView();
 }
 function connections(article,row){
+ const design=state.designs?.[row.id];
+ if(design){
+  const p=el('p',design.description||'אין תיאור שמור');p.dir='auto';article.append(p);
+  article.append(el('small','אזכורים בתיאור בלבד · '+Object.keys(design.mentions).join(' · ')));
+  if(design.source_url)article.append(link(design.source_kind==='video_reference'?'סרטון מקור לבדיקה':'עמוד מקור לבדיקה',design.source_url));
+  else article.append(el('p','חסרה כתובת מקור','screen-note'));
+  for(const id of design.same_description||[])article.append(routeLink(id,'תיאור זהה · '+id));
+ }
  const context=state.triage[row.id];
  if(context){
   const labels={remote_installer:'הוראה להורדה והרצה מיידית של סקריפט חיצוני. אין להריץ ללא בדיקת הקובץ.',secret_in_chat:'בקשה לצרף מפתח סודי לשיחה. אין להדביק מפתחות בצ׳אט.',privacy_warning:'אזהרת פרטיות במקור',security_discussion:'דיון בדוגמת אבטחה',attack_example:'דוגמה להוראה עוינת',connector_secret_input:'הזנת מפתח במחבר חיצוני',untrusted_comment_instruction:'הוראה בתגובה של צד שלישי',quotation_direction_marks:'סימני כיווניות בציטוט',embedded_override:'הוראה משובצת להתעלם מהנחיות קודמות',untrusted_password_comment:'תגובה המזכירה פרסום סיסמאות',bypass_description:'תיאור עקיפת הגנות',interface_description:'תיאור ממשק להזנת מפתח',local_env_setup:'הגדרת קובץ סודות מקומי',unverified_key_setup:'הנחיות לא מאומתות להגדרת מפתח',pipeline_mention:'אזכור הרצה ישירה של הורדה'};
@@ -43,7 +51,7 @@ function connections(article,row){
 }
 function render(){const q=$('query').value.toLowerCase().trim(),queue=$('queue').value;let rows=state.mode==='sources'?state.artifacts:state.rows;
  if(state.mode==='catalog'&&rows.some(r=>r.id=== $('query').value.trim()))rows=rows.filter(r=>r.id===$('query').value.trim());
- rows=rows.filter(r=>(!q||[r.id,r.title,r.repository,r.path,...(r.subjects||[])].join(' ').toLowerCase().includes(q))&&(state.mode!=='catalog'||!queue||r.queue===queue));
+ rows=rows.filter(r=>(!q||(q.startsWith('design+')&&q.split('+').slice(1).every(t=>Object.hasOwn(state.designs?.[r.id]?.mentions||{},t)))||[r.id,r.title,r.repository,r.path,state.designs?.[r.id]?.description,...(r.subjects||[])].join(' ').toLowerCase().includes(q))&&(state.mode!=='catalog'||!queue||r.queue===queue));
  $('count').textContent=rows.length.toLocaleString('he-IL')+' התאמות';$('results').replaceChildren();
  for(const row of rows.slice(0,state.limit)){
   const article=el('article',undefined,'record');
@@ -61,7 +69,7 @@ function render(){const q=$('query').value.toLowerCase().trim(),queue=$('queue')
   }$('results').append(article);
  }$('more').hidden=rows.length<=state.limit;
 }
-async function category(){const token=++state.request,key=$('category').value;$('count').textContent='טוען רשומות…';if(!state.cache.has(key)){const r=await fetch('research/'+key+'.jsonl');if(!r.ok)throw Error('Partition unavailable');state.cache.set(key,(await r.text()).trim().split('\n').filter(Boolean).map(JSON.parse));}if(token!==state.request)return;if(state.mode!=='catalog')return;state.rows=state.cache.get(key);state.limit=30;render();}
+async function category(){const token=++state.request,key=$('category').value;$('count').textContent='טוען רשומות…';$('query').placeholder=key==='design'?'לדוגמה design+dark+sidebar או טקסט חופשי':'שם, מזהה, קובץ או מפרסם';if(key==='design'&&!state.designs)state.designs=(await json('research/design-evidence.json')).entries;if(!state.cache.has(key)){const r=await fetch('research/'+key+'.jsonl');if(!r.ok)throw Error('Partition unavailable');state.cache.set(key,(await r.text()).trim().split('\n').filter(Boolean).map(JSON.parse));}if(token!==state.request)return;if(state.mode!=='catalog')return;state.rows=state.cache.get(key);state.limit=30;render();}
 function example(){const e=state.examples.find(e=>e.id===$('example-select').value);if(!e)return;$('example-detail').replaceChildren();const input=el('div');input.append(el('h2',e.title),el('div','הפרומפט שניתן'),el('pre',e.prompt));const output=el('div');output.append(el('h2','הכלי והתוצר'),el('p',e.tool),el('p',e.outcome),el('p','מצב: '+e.status_label),el('p','בדיקה: '+e.acceptance));if(e.source_url)output.append(link('המקור המדויק',e.source_url));output.append(link('פתח את התוצר',e.output_url));$('example-detail').append(input,output);$('preview').src=e.output_url;}
 function mode(next){if(next!=='catalog'&&location.hash.startsWith('#item='))history.replaceState(null,'',location.pathname+location.search);state.mode=next;state.limit=30;for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===next));$('search-controls').hidden=next==='examples';$('results').hidden=next==='examples';$('count').hidden=next==='examples';$('examples').hidden=next!=='examples';$('category-control').hidden=next!=='catalog';$('queue-control').hidden=next!=='catalog';$('more').hidden=true;if(next==='catalog')category().catch(fail);else if(next==='examples')example();else render();}
 function fail(error){$('count').textContent='הטעינה נכשלה. נסה לרענן את העמוד.';console.error(error);}

@@ -21,7 +21,15 @@ function connections(article,row){
   const p=el('p',design.description||'אין תיאור שמור');p.dir='auto';article.append(p);
   article.append(el('small','אזכורים בתיאור בלבד · '+Object.keys(design.mentions).join(' · ')));
   if(design.source_url)article.append(link(design.source_kind==='video_reference'?'סרטון מקור לבדיקה':'עמוד מקור לבדיקה',design.source_url));
-  else article.append(el('p','חסרה כתובת מקור','screen-note'));
+  else if(design.historical_references?.length){
+   article.append(el('p',design.historical_references.length>1?'נמצאו מספר סרטונים בגרסאות קודמות. השיוך אינו חד־משמעי.':'קישור ששוחזר מהארכיון לפי שם ותיאור זהים. תוכן הסרטון לא אומת.'));
+   for(const ref of design.historical_references){
+    const links=el('div',undefined,'links');
+    links.append(link('סרטון ב־YouTube',ref.url),link('גרסת המקור · רשומה '+ref.offset,state.manifest.source_raw_base+ref.revision+'/data/designs.json'));
+    if(ref.catalog_id)links.append(routeLink(ref.catalog_id,'כרטיס הסרטון'));
+    article.append(links);
+   }
+  }else article.append(el('p','חסרה כתובת מקור','screen-note'));
   for(const id of design.same_description||[])article.append(routeLink(id,'תיאור זהה · '+id));
  }
  const context=state.triage[row.id];

@@ -36,6 +36,7 @@ patterns={k:re.compile(r'\b(?:'+v+r')\b',re.I) for k,v in TERMS.items()}
 
 
 def extract(db):
+    historical=json.loads((ROOT/'data/research_design_sources.json').read_bytes())['entries']
     entries={}
     duplicates=defaultdict(list)
     for sid,locator,sha,body in db.execute("""SELECT subject,locator,sha256,body FROM evidence
@@ -54,6 +55,10 @@ def extract(db):
         host=urlsplit(url).hostname
         link='missing' if not url else 'video_reference' if host in ('youtube.com','www.youtube.com','youtu.be') else 'web_reference'
         entries[sid]=dict(locator=locator,sha256=sha,description=look,mentions=spans,source_kind=link,source_url=url)
+        references=[r for r in historical.get(sid,[]) if r['subject_sha256']==sha]
+        if references and not url:
+            entries[sid]['historical_references']=references
+            entries[sid]['source_kind']='historical_video' if len(references)==1 else 'multiple_historical_videos'
         if look.strip():duplicates[look].append(sid)
     for members in duplicates.values():
         if len(members)>1:

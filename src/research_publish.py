@@ -13,6 +13,7 @@ def main(destination=None):
         from src.design_evidence import extract
         design_path=out/'design-evidence.json'
         design_path.write_text(dump(dict(scope='Literal mentions in descriptions only. Offsets count Unicode code points.',entries=extract(db))),encoding='utf8')
+        papers=json.loads((ROOT/'data/research_papers.json').read_bytes())['entries']
         categories=[]
         edges=defaultdict(lambda: defaultdict(list))
         for source,relation,target in db.execute('SELECT DISTINCT subject,relation,target FROM routes'):
@@ -23,13 +24,14 @@ def main(destination=None):
         findings={}
         for subject,path,offset,body in db.execute('SELECT subject,path,offset,body FROM findings ORDER BY rowid'):
             review=json.loads(body)
-            fields={k:review[k] for k in ('analyst_finding','use_when','limitations') if isinstance(review.get(k),str)}
+            fields={k:review[k] for k in ('analyst_finding','use_when','limitations','review_scope') if isinstance(review.get(k),str)}
             findings.setdefault(subject,[]).append(dict(path=path,offset=offset,**fields))
         for category,n in db.execute('SELECT category,count(*) FROM subjects GROUP BY category ORDER BY category'):
             path=out/(category+'.jsonl')
             with path.open('w',encoding='utf-8',newline='\n') as stream:
                 for row in db.execute('SELECT id,title,category,queue,cohort,finding_count FROM subjects WHERE category=? ORDER BY id',(category,)):
                     item=dict(row)
+                    if row['id'] in papers:item['paper']=papers[row['id']]
                     item['routes']=edges.get(row['id'],{})
                     item['evidence']=[dict(e) for e in db.execute('SELECT revision,path,locator,kind,sha256 FROM evidence WHERE subject=?',(row['id'],))]
                     item['findings']=findings.get(row['id'],[])

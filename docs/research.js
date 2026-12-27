@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id), state={mode:'sources',rows:[],artifacts:[],examples:[],scanHashes:new Set(),limit:30,cache:new Map(),request:0};
-const names={package:'חבילות',skill:'סקילים',tool:'כלים',prompt:'פרומפטים',yt:'סרטונים',connector:'מחברים',repo:'מאגרים',url:'קישורים',archived:'ארכיון',design:'עיצובים',model:'מודלים'};
+const names={arxiv:'מאמרים',package:'חבילות',skill:'סקילים',tool:'כלים',prompt:'פרומפטים',yt:'סרטונים',connector:'מחברים',repo:'מאגרים',url:'קישורים',archived:'ארכיון',design:'עיצובים',model:'מודלים'};
 const queues={legacy_finding:'יש ממצא ביומן',resolve_publisher:'ממתין למקור המפרסם',acquire_video_evidence:'חסרה ראיית וידאו',review_stored_record:'ממתין לניתוח',retrieve_primary_source:'ממתין לשליפת מקור',review_transcript:'תמליל ממתין לניתוח',review_fragment:'קטע תמליל לבדיקה',review_source_configuration:'הגדרת מקור לבדיקה'};
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function link(label,url){const a=el('a',label);const parsed=new URL(url,location.href);if(!['https:','http:'].includes(parsed.protocol))throw Error('Invalid URL');a.href=parsed.href;a.target='_blank';a.rel='noopener noreferrer';return a;}
@@ -16,6 +16,13 @@ function follow(){
  mode('catalog');$('search-controls').scrollIntoView();
 }
 function connections(article,row){
+ if(row.paper){
+  const paper=row.paper;
+  article.append(el('p',paper.authors.slice(0,6).join(', ')+(paper.authors.length>6?' …':'')),el('small',paper.categories.join(' · ')+' · v'+paper.version));
+  const links=el('div',undefined,'links');
+  links.append(link('תקציר ב־arXiv',paper.url),link('PDF לגרסה זו',paper.pdf));article.append(links);
+  article.append(el('p','פרטי המאמר הותאמו למזהה ב־arXiv. הקישור לקובץ נגזר מהמזהה.','meta'));
+ }
  const design=state.designs?.[row.id];
  if(design){
   const p=el('p',design.description||'אין תיאור שמור');p.dir='auto';article.append(p);
@@ -49,7 +56,7 @@ function connections(article,row){
   });article.append(d);
  }
  for(const f of row.findings){
-  for(const [key,label] of [['analyst_finding','ממצא'],['use_when','שימוש ובדיקה'],['limitations','מגבלות']]){
+  for(const [key,label] of [['review_scope','היקף הבדיקה'],['analyst_finding','ממצא'],['use_when','שימוש ובדיקה'],['limitations','מגבלות']]){
    if(f[key]){const p=el('p',f[key]);p.dir='auto';article.append(el('strong',label),p);}
   }
  }
@@ -59,7 +66,7 @@ function connections(article,row){
 }
 function render(){const q=$('query').value.toLowerCase().trim(),queue=$('queue').value;let rows=state.mode==='sources'?state.artifacts:state.rows;
  if(state.mode==='catalog'&&rows.some(r=>r.id=== $('query').value.trim()))rows=rows.filter(r=>r.id===$('query').value.trim());
- rows=rows.filter(r=>(!q||(q.startsWith('design+')&&q.split('+').slice(1).every(t=>Object.hasOwn(state.designs?.[r.id]?.mentions||{},t)))||[r.id,r.title,r.repository,r.path,state.designs?.[r.id]?.description,...(r.subjects||[])].join(' ').toLowerCase().includes(q))&&(state.mode!=='catalog'||!queue||r.queue===queue));
+ rows=rows.filter(r=>(!q||(q.startsWith('design+')&&q.split('+').slice(1).every(t=>Object.hasOwn(state.designs?.[r.id]?.mentions||{},t)))||[r.id,r.title,r.repository,r.path,...(r.paper?.authors||[]),...(r.paper?.categories||[]),state.designs?.[r.id]?.description,...(r.subjects||[])].join(' ').toLowerCase().includes(q))&&(state.mode!=='catalog'||!queue||r.queue===queue));
  $('count').textContent=rows.length.toLocaleString('he-IL')+' התאמות';$('results').replaceChildren();
  for(const row of rows.slice(0,state.limit)){
   const article=el('article',undefined,'record');

@@ -255,6 +255,8 @@ def build(root, target):
         for subject, pub in originals.get("matches", {}).items():
             if subject in scope and pub in entries:
                 db.execute("INSERT INTO publisher_matches VALUES(?,?,?)", (subject, pub, dump(entries[pub])))
+        from src.archive_papers import index_papers
+        index_papers(db,root)
         from src.archive_routes import build as build_routes
         navigation = build_routes(db)
         summary = {

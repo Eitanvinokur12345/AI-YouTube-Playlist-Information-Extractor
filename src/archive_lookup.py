@@ -35,6 +35,8 @@ def lookup(db, query, category=None, limit=10):
             result[table] = rows
         def data(name):
             return json.loads((ROOT / "data" / f"research_{name}.json").read_text(encoding="utf-8-sig"))
+        if query.startswith("arxiv:"):
+            result["paper"]=data("papers")["entries"].get(query)
         screen_path=ROOT/"backlog-research/security/archive-screen.json"
         if screen_path.exists():
             report_bytes=screen_path.read_bytes()

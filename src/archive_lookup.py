@@ -1,0 +1,70 @@
+"""Read-only archive navigation for humans and JSON tools."""
+import argparse, hashlib, json, re, sqlite3
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def lookup(db, query, category=None, limit=10):
+    db.row_factory = sqlite3.Row
+    item = db.execute("SELECT * FROM subjects WHERE id=?", (query,)).fetchone()
+    if not item and query.startswith(("https://","http://")):
+        return [dict(r) for r in db.execute("""
+            SELECT DISTINCT l.subject,s.title,l.relation,l.locator FROM source_links l
+            JOIN subjects s ON s.id=l.subject WHERE l.target=? ORDER BY l.subject,l.relation,l.locator
+        """, (query,))]
+    if item:
+        result = dict(item)
+        for table in ("evidence", "findings", "publisher_matches"):
+            rows = []
+            for row in db.execute(f"SELECT * FROM {table} WHERE subject=?", (query,)):
+                obj = dict(row)
+                body = obj.pop("body")
+                if table == "evidence" and hashlib.sha256(body.encode()).hexdigest() != obj["sha256"]:
+                    raise ValueError("Stored evidence hash mismatch")
+                obj["content"] = json.loads(body)
+                rows.append(obj)
+            result[table] = rows
+        def data(name):
+            return json.loads((ROOT / "data" / f"research_{name}.json").read_text(encoding="utf-8-sig"))
+        screen_path=ROOT/"backlog-research/security/archive-screen.json"
+        if screen_path.exists():
+            report_bytes=screen_path.read_bytes()
+            receipt=data("archive_receipt")
+            if hashlib.sha256(report_bytes).hexdigest()!=receipt["report_sha256"]:
+                raise ValueError("Screening report mismatch")
+            report=json.loads(report_bytes)
+            result["stored_text_indicators"]=[h for h in report["hits"] if h["id"]==query
+                and any(e["sha256"]==h["sha256"] and e["locator"]==h["locator"] for e in result["evidence"])]
+            triage=data("triage")
+            if result["stored_text_indicators"] and triage["report_sha256"]==receipt["report_sha256"]:
+                result["indicator_context"]=triage["subjects"].get(query)
+            result["indicator_scope"]=report["scope"]
+        scan = data("security")
+        hashes = set(scan["source_artifact_hashes"]) if scan["result"] == "no_detection" and scan["exit_code"] == 0 else set()
+        result["sources"] = [dict(a, defender_no_detection=a["sha256"] in hashes)
+                             for a in data("artifacts")["artifacts"] if query in a["subjects"]]
+        result["examples"] = [e for e in data("examples")["examples"] if e["subject_id"] == query]
+        for key,table,column in (("outgoing","routes","subject"),("incoming","routes","target"),
+                                 ("missing","unresolved_routes","subject"),("unverified_links","source_links","subject")):
+            result[key] = [dict(r) for r in db.execute(f"SELECT * FROM {table} WHERE {column}=?", (query,))]
+        return result
+    terms = re.findall(r"[^\W_]+", query)
+    if not terms:
+        return []
+    match = " AND ".join('"' + term + '"*' for term in terms)
+    return [dict(r) for r in db.execute("""
+        SELECT s.id,s.title,s.category,s.queue,s.cohort,s.finding_count
+        FROM search JOIN subjects s ON search.id=s.id
+        WHERE search MATCH ? AND (? IS NULL OR s.category=?)
+        ORDER BY bm25(search,0,8,1),s.id LIMIT ?""", (match, category, category, limit))]
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("query", help="Keywords or exact category:id")
+    parser.add_argument("--category")
+    parser.add_argument("--limit", type=int, default=10)
+    args = parser.parse_args()
+    with sqlite3.connect((ROOT / "scratch/research.sqlite").as_uri()+"?mode=ro", uri=True) as db:
+        print(json.dumps(lookup(db, args.query, args.category, max(1,min(100,args.limit)))))

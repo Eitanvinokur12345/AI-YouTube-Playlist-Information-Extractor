@@ -1,0 +1,62 @@
+import json, threading
+from pathlib import Path
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from playwright.sync_api import sync_playwright
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+server = ThreadingHTTPServer(("127.0.0.1", 0), Quiet)
+threading.Thread(target=server.serve_forever, daemon=True).start()
+with sync_playwright() as p:
+    browser = p.chromium.launch(channel="msedge")
+    page = browser.new_page()
+    page.set_default_timeout(10000)
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.goto(f"http://127.0.0.1:{server.server_port}/docs/research.html")
+    page.wait_for_selector("#results a")
+    page.goto(page.url+"#item=skill%3Abaz-skills")
+    page.wait_for_selector(".screen-note:text('מפתח סודי')")
+    page.goto(page.url.split("#")[0]+"#item=package%3Apkg-grounded-writing")
+    page.click("[data-route=outgoing] summary")
+    page.click("[data-route=outgoing] a[href*=anti-hallucination]")
+    page.wait_for_selector("#results :text('A verbal confidence score')")
+    page.click("[data-route=incoming] summary")
+    page.click("[data-route=incoming] a[href*=pkg-grounded-writing]")
+    page.wait_for_selector("#results code:text-is('package:pkg-grounded-writing')")
+    page.goto(page.url.split("#")[0]+"#item=package%3Apkg-agent-building")
+    page.click("[data-route=missing] summary")
+    page.wait_for_selector("[data-route=missing] code:text-is('tool:claude-code')")
+    page.fill("#query","")
+    page.click("[data-mode=catalog]")
+    page.select_option("#category", "prompt")
+    page.fill("#query", "2d-sailing-game-prompt")
+    page.wait_for_selector("#results :text('2D Sailing Game Prompt')")
+    page.click("[data-mode=examples]")
+    page.locator("#preview").scroll_into_view_if_needed()
+    frame = page.locator("#preview").element_handle().content_frame()
+    frame.click("#play")
+    frame.wait_for_function("sailingState().score===1")
+    frame.click("#play")
+    before = frame.evaluate("sailingState()")
+    assert not before["running"]
+    frame.evaluate("document.querySelector('#angle').value=90")
+    frame.click("#play")
+    frame.wait_for_function("v=>sailingState().y>v+5",arg=before["y"])
+    frame.click("#reset")
+    assert frame.evaluate("sailingState()") == dict(x=70,y=275,running=False,score=0)
+    page.select_option("#example-select","frontend-skill-demo")
+    frame.wait_for_selector("summary")
+    frame.click("summary")
+    assert frame.locator("details[open]").count()
+    example=json.loads(Path("data/research_examples.json").read_text(encoding="utf-8-sig"))["examples"][1]
+    assert frame.locator("a").first.get_attribute("href")==example["source_url"]
+    page.set_viewport_size({"width":390,"height":844})
+    for target in (page,frame):
+        assert target.evaluate("document.documentElement.scrollWidth<=innerWidth"),target.url
+    assert not errors,errors
+    print("PASS archive search, wind, buoy, pause, reset, source, disclosure, mobile")
+    browser.close()
+server.shutdown()

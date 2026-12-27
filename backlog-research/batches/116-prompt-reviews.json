@@ -1,0 +1,338 @@
+[
+  {
+    "id": "prompt:2d-sailing-game-prompt",
+    "title": "2D Sailing Game Prompt",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/707",
+        "sha256": "bfe4a57ff5e15c2a9af02b5c59e6bba981deb4ac2340af541b1fa4beca812668",
+        "field": "prompt_text",
+        "quote": "Build a 2D sailing game where you control a boat using the wind."
+      }
+    ],
+    "analyst_finding": "Wind must drive the boat. Canvas, three ordered buoys and a reset control are choices in our playable example.",
+    "use_when": "Change wind direction mid-run, reach a buoy, pause and reset the boat.",
+    "limitations": "The Edge check covers motion and the first buoy. This is arcade movement, with no sail or drag model.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "browser_tested_edge"
+  },
+  {
+    "id": "prompt:add-rate-limiting-to-api",
+    "title": "Add Rate Limiting to API",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/371",
+        "sha256": "8ba66e95ea5e4727dce79b8e9a63f2764f0fff7f7ee9ce4ba3619a7b411dbdf8",
+        "field": "prompt_text",
+        "quote": "add rate limiting to the public API"
+      }
+    ],
+    "analyst_finding": "A public API needs an explicit quota key, interval and burst policy before implementation.",
+    "use_when": "For a proposed 5/minute quota, test request six, a second client and expiry across two replicas.",
+    "limitations": "No quota is supplied. A per-process counter can multiply allowance across replicas.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:add-two-numbers-leetcode-solution",
+    "title": "Add Two Numbers LeetCode Solution",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/586",
+        "sha256": "ff0a8ec3684a7646b757852b4d3b3715519808208e541d6d264d9556465f21b0",
+        "field": "prompt_text",
+        "quote": "How do you solve the 'Add Two Numbers' problem on LeetCode using Python?"
+      }
+    ],
+    "analyst_finding": "The question asks for a Python solution. Under reverse-order digit-list assumptions, propagate carry until both inputs and carry are exhausted.",
+    "use_when": "Test 99 plus 1 using [9,9] and [1]. Expect [0,0,1] under that convention.",
+    "limitations": "Confirm node interface and digit order with the exercise before submitting code.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:add-unit-tests-to-checkout-flow",
+    "title": "Add unit tests to checkout flow",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/594",
+        "sha256": "1cdbb759f15dcb5e275574d6cb62c81e0b04ac63a9354667a77ababe289212e6",
+        "field": "prompt_text",
+        "quote": "Add unit tests to the checkout flow to cover payment failure scenarios"
+      }
+    ],
+    "analyst_finding": "Separate a definitive decline from a timeout where the charging outcome is unknown.",
+    "use_when": "Stub the gateway for each path. Assert no success receipt and no duplicate charge on retry.",
+    "limitations": "The actual checkout interface and retry policy must come from the repository.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:adil-in-japan-fuji-on-the-background",
+    "title": "Adil in Japan, Fuji on the background",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/297",
+        "sha256": "c3222396b1f793ac4754179e7325931fa4ef989e326ea423de9772c74d123853",
+        "field": "prompt_text",
+        "quote": "Adil in Japan, Fuji on the background"
+      }
+    ],
+    "analyst_finding": "The scene specifies a named subject and Fuji in the background, leaving framing and identity underspecified.",
+    "use_when": "Supply an authorized reference and compare facial identity separately from mountain placement.",
+    "limitations": "A name alone cannot establish likeness. A generated scene cannot verify travel.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:adjust-grid-size",
+    "title": "Adjust Grid Size",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/372",
+        "sha256": "218e1cce4978be3befada61082a9a090a94cb6718f1d557e589883c1e316c161",
+        "field": "prompt_text",
+        "quote": "make the 4x4 grid of buildings 8x8"
+      }
+    ],
+    "analyst_finding": "Doubling both axes raises capacity from 16 to 64 buildings. Rendering and state bounds must agree.",
+    "use_when": "Check all 64 coordinates, especially the last row and column, and preserve the original 16 placements.",
+    "limitations": "The prompt does not choose between shrinking cells and enlarging the viewport.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:agent-loop-plan-act-check",
+    "title": "Agent Loop (plan → act → check)",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/5",
+        "sha256": "a4a3bb58cad7e962d571f291d9a32d2f07f154b38b309c3e5cb6d743109e40c8",
+        "field": "prompt_text",
+        "quote": "Work in a loop until the task is done: (1) PLAN — write the next concrete sub-goal. (2) ACT — do it (call a tool / produ"
+      }
+    ],
+    "analyst_finding": "An action loop can use observed test results to choose a next step and stop when acceptance criteria pass.",
+    "use_when": "Try a failing fixture, record its failure, apply one repair and rerun with an attempt budget.",
+    "limitations": "Repeated side effects require idempotency checks. Self-assessment alone cannot prove success.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:agent-self-awareness-prompt-for-tool-discovery",
+    "title": "Agent Self-Awareness Prompt for Tool Discovery",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/148",
+        "sha256": "758965dfb7dd6511ea0e6363f511e73ecb786036c8af9436cfb316c5dde54ba3",
+        "field": "prompt_text",
+        "quote": "What tools could I give you to allow you to do this for me more autonomously?"
+      }
+    ],
+    "analyst_finding": "The question elicits missing capabilities for a previous task. Compare suggestions against the tools actually exposed.",
+    "use_when": "For a calendar lookup, check whether read access already exists before requesting a connector.",
+    "limitations": "The preceding task is essential. A suggestion grants neither access nor permission.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:ai-baby-video-script-generator-entrepreneur-baby",
+    "title": "AI Baby Video Script Generator (Entrepreneur Baby)",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/446",
+        "sha256": "f47beb560e2361a01526bd8b5cb82992cf9585ffa5f3cc4e5dcb500820ad1d49",
+        "field": "prompt_text",
+        "quote": "Create a 15-second YouTube Short or TikTok video featuring an AI baby entrepreneur. The baby should be in a business set"
+      }
+    ],
+    "analyst_finding": "A 15-second entrepreneurship short needs a timed script that fits speech and visual transitions together.",
+    "use_when": "Draft a three-second hook, eight-second setup and four-second payoff. Time a read-through before rendering.",
+    "limitations": "The timing split is proposed. A script cannot establish viewer engagement or video quality.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:analyze-stock-surge-and-update-model",
+    "title": "Analyze Stock Surge and Update Model",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/24",
+        "sha256": "3b725c87775eb955f08491337df5dc8120326feacf273912c0f22bb94fdd30ed",
+        "field": "prompt_text",
+        "quote": "Analyze ACME stock surge and update model"
+      }
+    ],
+    "analyst_finding": "The prompt assumes a surge and a particular model. First identify the instrument, interval and baseline for that claim.",
+    "use_when": "Use a dated dataset and a copy of the model. Compare before and after assumptions against the same observations.",
+    "limitations": "ACME alone does not identify a verified market event. No live prices or model file are supplied.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:animate-robot-walking-static-camera",
+    "title": "Animate Robot Walking (Static Camera)",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/143",
+        "sha256": "07cce66c93c9dbdfa313beaebf740f6aad9f9a57bb27374f4948afb38a703762",
+        "field": "prompt_text",
+        "quote": "Robot walking around the desk. Static shot. The camera is stationary."
+      }
+    ],
+    "analyst_finding": "Movement belongs to the robot while the desk and camera remain fixed. Distinguish subject motion from a camera orbit.",
+    "use_when": "Track stationary desk corners between frames and inspect foot contact and occlusion behind the desk.",
+    "limitations": "The text does not provide the robot geometry or an output video to assess.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:anti-hallucination-guardrail-do-not-lie",
+    "title": "Anti-Hallucination Guardrail (\"do not lie\")",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/1",
+        "sha256": "19af1ff72d66815ab6fa903616c0b724e70901f23e76d37c22ceb879324e50ac",
+        "field": "prompt_text",
+        "quote": "Accuracy rules you must follow: (1) Do NOT fabricate facts, citations, URLs, statistics, API names, function signatures,"
+      }
+    ],
+    "analyst_finding": "The instructions encourage disclosure of uncertainty and constrain invented evidence. Claims still need external checks.",
+    "use_when": "Give a document with one missing date. Require a supported quotation for the known date and abstention for the missing one.",
+    "limitations": "A verbal confidence score is uncalibrated and a fluent citation can still be fabricated.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:ats-and-hiring-manager-scan",
+    "title": "ATS and Hiring Manager Scan",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/664",
+        "sha256": "923ffe3f0fb94da7f93db0a6f19844a5356a19f76500084f31095a7f7c60a1b0",
+        "field": "prompt_text",
+        "quote": "Now act as an ATS filter and a hiring manager reading 200 resumes in one sitting. Scan my new resume and tell me which s"
+      }
+    ],
+    "analyst_finding": "Separate machine-readable resume structure from the human decision about role fit. Keep both assessments tied to the vacancy.",
+    "use_when": "Compare extracted plain text to the original and map each required qualification to a supplied accomplishment.",
+    "limitations": "An imagined reviewer workload cannot reveal a real screening threshold. Never invent metrics.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:ats-hiring-manager-scan",
+    "title": "ATS & Hiring Manager Scan",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/634",
+        "sha256": "82950f835c0230523caa711f69840be0d16914b46cfb52e53522783db5e47ed4",
+        "field": "prompt_text",
+        "quote": "Act as an ATS filter and a hiring manager reading 200 resume in one sitting scan my new resume tell me which sections wo"
+      }
+    ],
+    "analyst_finding": "This variant also simulates two reviewers. Prioritize concrete missing evidence over speculative rejection predictions.",
+    "use_when": "Compare the first visible resume section to the role criteria and rewrite one supported achievement for clarity.",
+    "limitations": "Related to ats-and-hiring-manager-scan. Different wording does not establish an independent ATS benchmark.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:audit-this",
+    "title": "AUDIT THIS",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/514",
+        "sha256": "2b635488f24c071ede59853dfbcf4f1ac1ac4e727bd1041441ea9c8e7f8d79b9",
+        "field": "prompt_text",
+        "quote": "Audit this: I am launching a $499 AI course next week, I don't have an audience yet."
+      }
+    ],
+    "analyst_finding": "The $499 course launch depends on reaching buyers within a week. Distribution and willingness to pay are separate uncertainties.",
+    "use_when": "Test a sample lesson with a defined audience and track qualified visits separately from actual commitments.",
+    "limitations": "The stated price cannot validate demand. A small response sample cannot establish market size.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  },
+  {
+    "id": "prompt:automate-data-removal-requests",
+    "title": "Automate Data Removal Requests",
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "kind": "prompt_review",
+    "anchors": [
+      {
+        "revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+        "locator": "prompts/prompts/643",
+        "sha256": "2975af193911a73aa3bd01b7650ed6b1255653e84934b04297000740d1d4722a",
+        "field": "prompt_text",
+        "quote": "Now use Chrome to go to every single one of those sites and submit my removal requests for me."
+      }
+    ],
+    "analyst_finding": "Submitting requests across previously listed sites involves disclosing personal data and tracking each outcome separately.",
+    "use_when": "Verify each destination and account, preview minimal fields and record confirmation references for authorized submissions.",
+    "limitations": "The site list is missing here. A submitted form does not prove deletion and duplicate submissions can create confusion.",
+    "analysis_credit": 1,
+    "readiness_credit": 0,
+    "example_status": "proposed_unexecuted"
+  }
+]

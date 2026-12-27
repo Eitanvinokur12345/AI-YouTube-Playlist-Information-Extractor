@@ -120,7 +120,7 @@ def run(db_path, output, limit, batch_size, model, queue, category=None):
     done = {r["id"] for r in results}
     start = time.monotonic()
     with open_db(db_path) as db:
-        ids = [r[0] for r in db.execute("SELECT id FROM subjects WHERE finding_count=0 AND queue=? AND (? IS NULL OR category=?) ORDER BY id", (queue,category,category))]
+        ids = [r[0] for r in db.execute("SELECT id FROM subjects WHERE finding_count=0 AND cohort='frozen' AND queue=? AND (? IS NULL OR category=?) ORDER BY id", (queue,category,category))]
         pending=[]
         for subject in ids:
             if subject in done:

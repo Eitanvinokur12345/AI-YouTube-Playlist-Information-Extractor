@@ -1,0 +1,43 @@
+"""Publish a compact manifest and ID-addressable research records for people and AI."""
+from collections import defaultdict
+import hashlib
+import json
+from pathlib import Path
+from src.research_core import ROOT, dump, open_db
+
+
+def main(destination=None):
+    out=destination or ROOT/'docs/research';out.mkdir(parents=True,exist_ok=True)
+    with open_db(ROOT/'scratch/research.sqlite') as db:
+        summary={r[0]:json.loads(r[1]) for r in db.execute('SELECT * FROM meta')}
+        categories=[]
+        edges=defaultdict(lambda: defaultdict(list))
+        for source,relation,target in db.execute('SELECT DISTINCT subject,relation,target FROM routes'):
+            edges[source]['outgoing'].append([relation,target])
+            edges[target]['incoming'].append([relation,source])
+        for source,relation,target in db.execute('SELECT DISTINCT subject,relation,target FROM unresolved_routes'):
+            edges[source]['missing'].append([relation,target])
+        findings={}
+        for subject,path,offset,body in db.execute('SELECT subject,path,offset,body FROM findings ORDER BY rowid'):
+            review=json.loads(body)
+            fields={k:review[k] for k in ('analyst_finding','use_when','limitations') if isinstance(review.get(k),str)}
+            findings.setdefault(subject,[]).append(dict(path=path,offset=offset,**fields))
+        for category,n in db.execute('SELECT category,count(*) FROM subjects GROUP BY category ORDER BY category'):
+            path=out/(category+'.jsonl')
+            with path.open('w',encoding='utf-8',newline='\n') as stream:
+                for row in db.execute('SELECT id,title,category,queue,cohort,finding_count FROM subjects WHERE category=? ORDER BY id',(category,)):
+                    item=dict(row)
+                    item['routes']=edges.get(row['id'],{})
+                    item['evidence']=[dict(e) for e in db.execute('SELECT revision,path,locator,kind,sha256 FROM evidence WHERE subject=?',(row['id'],))]
+                    item['findings']=findings.get(row['id'],[])
+                    stream.write(dump(item)+'\n')
+            categories.append({'category':category,'subjects':n,'path':path.name,'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
+    manifest={'schema_version':1,'summary':summary,'categories':categories,
+       'artifact_index':'../../data/research_artifacts.json','security_receipt':'../../data/research_security.json',
+       'examples':'../../data/research_examples.json','source_raw_base':'https://raw.githubusercontent.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/',
+       'instructions':'Routes are [relation, id] pairs. Missing targets have no catalog record. Select a category partition, match stable id, follow finding path and zero-based offset. Evidence locators resolve ONLY at the stated revision. Artifact hashes and scan scope are independent of analysis completion. Later intake has a separate cohort.'}
+    (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(dump({'subjects':summary['total_subjects'],'files':len(categories),'bytes':sum(c['bytes'] for c in categories)}))
+
+
+if __name__=='__main__':main()

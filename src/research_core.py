@@ -15,6 +15,9 @@ import re
 import sqlite3
 import subprocess
 import time
+from urllib.parse import quote
+
+from src.research_scope import inventory
 
 ROOT = Path(__file__).resolve().parents[1]
 FREEZE = "2ce91d7becac95063a9842fd01cf0998b1ae16ea"
@@ -162,7 +165,8 @@ def build(root, target):
     db.executescript("""
         CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
         CREATE TABLE subjects(id TEXT PRIMARY KEY, category TEXT NOT NULL, queue TEXT NOT NULL,
-            finding_count INTEGER NOT NULL, title TEXT NOT NULL, content_hash TEXT NOT NULL);
+            finding_count INTEGER NOT NULL, title TEXT NOT NULL, content_hash TEXT NOT NULL,
+            cohort TEXT NOT NULL);
         CREATE TABLE evidence(id INTEGER PRIMARY KEY, subject TEXT NOT NULL, revision TEXT NOT NULL,
             path TEXT NOT NULL, locator TEXT NOT NULL, kind TEXT NOT NULL, sha256 TEXT NOT NULL,
             body TEXT NOT NULL, UNIQUE(subject,revision,locator));
@@ -178,15 +182,20 @@ def build(root, target):
         CREATE INDEX subject_hash ON subjects(category,content_hash);
     """)
     frozen, current = GitStore(root, FREEZE), GitStore(root, "HEAD")
+    frozen_ids=set(scope)
+    latest_scope=inventory(root,current)
+    later={k:v for k,v in latest_scope.items() if k not in scope}
+    scope.update(later)
     routes, errors = Counter(), []
     try:
         for subject, locators in sorted(scope.items()):
+            origin=frozen if subject in frozen_ids else current
             category = subject.partition(":")[0]
             evidence, texts, titles, semantic = [], [], [], []
             video = category == "yt"
             for locator in locators:
                 try:
-                    path, value = resolve(frozen, locator)
+                    path, value = resolve(origin, locator)
                 except (ValueError, KeyError, IndexError, TypeError) as ex:
                     errors.append((subject, locator, str(ex)))
                     continue
@@ -194,14 +203,14 @@ def build(root, target):
                 if video and locator.startswith(("processed/", "_pending/")) and "#" not in locator:
                     kind = transcript_kind(value)
                 body = dump(value)
-                evidence.append((subject, FREEZE, path, locator, kind, digest(body), body))
+                evidence.append((subject, origin.revision, path, locator, kind, digest(body), body))
                 if isinstance(value, dict):
                     titles.append(str(value.get("title") or value.get("name") or value.get("skill_name") or ""))
                     texts.append(record_text(value))
                     # Index summaries are derivatives, not distinct raw content.
                     if not locator.startswith(("elements_index/", "video_catalog/")):
                         semantic.append(body)
-            if video:
+            if video and subject in frozen_ids:
                 vid = subject[3:]
                 for lane in ("processed", "_pending"):
                     path = f"data/{lane}/{vid}.json"
@@ -232,8 +241,9 @@ def build(root, target):
             title = next((t for t in titles if t), subject)
             # Identical descriptions alone do not justify identity or completion reuse.
             content_hash = digest(dump(sorted(set(semantic)))) if semantic else ""
-            db.execute("INSERT INTO subjects VALUES(?,?,?,?,?,?)",
-                       (subject, category, queue, len(findings[subject]), title, content_hash))
+            db.execute("INSERT INTO subjects VALUES(?,?,?,?,?,?,?)",
+                       (subject, category, queue, len(findings[subject]), title, content_hash,
+                        'frozen' if subject in frozen_ids else 'subsequent'))
             db.executemany("INSERT INTO evidence(subject,revision,path,locator,kind,sha256,body) VALUES(?,?,?,?,?,?,?)", evidence)
             db.execute("INSERT INTO search VALUES(?,?,?)", (subject, title, "\n".join(dict.fromkeys(texts))))
             for path, offset, row in findings[subject]:
@@ -245,9 +255,13 @@ def build(root, target):
         for subject, pub in originals.get("matches", {}).items():
             if subject in scope and pub in entries:
                 db.execute("INSERT INTO publisher_matches VALUES(?,?,?)", (subject, pub, dump(entries[pub])))
+        from src.archive_routes import build as build_routes
+        navigation = build_routes(db)
         summary = {
-            "schema_version": SCHEMA, "frozen_revision": FREEZE, "source_revision": current.revision,
-            "frozen_subjects": len(scope), "legacy_finding_subjects": sum(bool(findings[x]) for x in scope),
+            "navigation": navigation, "schema_version": SCHEMA, "frozen_revision": FREEZE, "source_revision": current.revision,
+            "frozen_subjects": len(frozen_ids), "subsequent_subjects":len(later),
+            "total_subjects":len(scope), "legacy_finding_subjects": sum(bool(findings[x]) for x in frozen_ids),
+            "frozen_open_subjects":sum(not findings[x] for x in frozen_ids),
             "open_subjects": sum(not findings[x] for x in scope), "queues": dict(routes),
             "locator_errors": len(errors), "indexing_analysis_credit": 0,
             "elapsed_seconds": round(time.monotonic() - started, 3),
@@ -308,6 +322,8 @@ def validate_review(db, review):
         raise ValueError("Subject already has a finding: " + subject)
     if review.get("frozen_revision") != FREEZE:
         raise ValueError("Wrong frozen revision")
+    if details.get('cohort','frozen')!='frozen':
+        raise ValueError('Later intake must use a separate review ledger')
     for field in ("analyst_finding", "use_when", "limitations"):
         if not isinstance(review.get(field), str) or len(review[field].strip()) < 20:
             raise ValueError("Missing substantive " + field)
@@ -328,7 +344,10 @@ def validate_review(db, review):
             if field:
                 value = value[int(field)] if isinstance(value, list) else value[field]
         quote = anchor.get("quote", "")
-        if not isinstance(value, str) or len(quote.strip()) < 20 or quote not in value:
+        complete_config = (details.get("category") in {"reddit_subreddits", "youtube_queries"}
+                           and item["kind"] == "reference" and value == item["body"] == quote
+                           and subject == details["category"] + ":" + quote)
+        if not isinstance(value, str) or not quote.strip() or (len(quote.strip()) < 20 and not complete_config) or quote not in value:
             raise ValueError("Anchor is not an exact source span")
         kinds.add(item["kind"])
     if subject.startswith("yt:") and "transcript_candidate" not in kinds:
@@ -384,6 +403,9 @@ def main():
                     item = dict(row)
                     item["findings"] = [dict(r) for r in db.execute(
                         "SELECT path,offset FROM findings WHERE subject=?", (row["id"],))]
+                    item['evidence']=[{**dict(e),'raw_url':'https://raw.githubusercontent.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/'+e['revision']+'/'+quote(e['path'],safe='/')}
+                        for e in db.execute('SELECT revision,path,locator,kind,sha256 FROM evidence WHERE subject=?',(row['id'],))]
+                    item['publishers']=[json.loads(e[0]) for e in db.execute('SELECT body FROM publisher_matches WHERE subject=?',(row['id'],))]
                     kind = row["category"]
                     if kind not in handles:
                         handles[kind] = (args.out / (kind + ".jsonl")).open("w", encoding="utf-8")

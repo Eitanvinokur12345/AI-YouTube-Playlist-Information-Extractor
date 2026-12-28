@@ -45,6 +45,18 @@ class ResearchCoreTest(unittest.TestCase):
              'field':'transcript','quote':body['transcript']}
         return d,convert(row,e)
 
+    def test_later_review_cannot_borrow_frozen_credit(self):
+        d,r=self.fixture()
+        d['cohort']='subsequent'
+        d['evidence'][0]['revision']='a'*40
+        with patch('src.research_core.subject_detail',return_value=d):
+            with self.assertRaises(ValueError): validate_review(None,r)
+            r['snapshot_revision']='a'*40
+            r.pop('frozen_revision')
+            with self.assertRaises(ValueError): validate_review(None,r)
+            r['anchors'][0]['revision']='a'*40
+            self.assertTrue(validate_review(None,r))
+
     def test_hash_and_exact_quote_are_required(self):
         d,r=self.fixture()
         with patch('src.research_core.subject_detail',return_value=d):

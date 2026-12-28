@@ -56,6 +56,13 @@ function connections(article,row){
   });article.append(d);
  }
  for(const f of row.findings){
+  if(f.retention){
+   article.append(el('strong','בדיקת מקור לאחר הסרה'));
+   if(f.video_id)article.append(routeLink(f.video_id,'סרטון המקור בקטלוג'));
+   for(const c of f.candidates){
+    const line=el('p');line.append(routeLink(c.id),el('span',c.source_fields.length?' · כתובת זהה בשדה '+c.source_fields.join(', '):' · מועמד לפי שם או מזהה בלבד'));article.append(line);
+   }
+  }
   if(f.content_group){
    const d=el('details');d.append(el('summary','רשומות עם תוכן זהה ומקורות שונים'));
    d.addEventListener('toggle',()=>{

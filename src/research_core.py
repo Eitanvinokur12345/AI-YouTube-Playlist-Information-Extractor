@@ -157,6 +157,12 @@ def build(root, target):
     unknown = set(findings) - set(scope)
     if unknown:
         raise ValueError("Out-of-scope findings: " + repr(sorted(unknown)[:5]))
+    subsequent={}
+    for path in sorted((ledger/'subsequent-reviews').glob('*.json')):
+        for offset,row in enumerate(read(path)):
+            if row['id'] in scope or row['id'] in subsequent:
+                raise ValueError('Duplicate or frozen record in subsequent ledger')
+            subsequent[row['id']]=(path.relative_to(root).as_posix(),offset,row)
     target.parent.mkdir(parents=True, exist_ok=True)
     temp = target.with_suffix(".building.sqlite")
     if temp.exists():
@@ -186,6 +192,8 @@ def build(root, target):
     latest_scope=inventory(root,current)
     later={k:v for k,v in latest_scope.items() if k not in scope}
     scope.update(later)
+    for sid,entry in subsequent.items():
+        if sid in later:findings[sid].append(entry)
     routes, errors = Counter(), []
     try:
         for subject, locators in sorted(scope.items()):
@@ -223,6 +231,11 @@ def build(root, target):
                     titles.append(str(value.get("title") or ""))
                     texts.append(record_text(value))
             kinds = {e[4] for e in evidence}
+            if subject in subsequent:
+                review=subsequent[subject][2]
+                if not all(any(a['locator']==e[3] and a['sha256']==e[5] for e in evidence)
+                           for a in review['anchors']):
+                    findings.pop(subject,None)
             if subject in findings:
                 queue = "legacy_finding"
             elif video:
@@ -260,6 +273,7 @@ def build(root, target):
         from src.archive_routes import build as build_routes
         navigation = build_routes(db)
         summary = {
+            "subsequent_finding_subjects":sum(bool(findings[x]) for x in later),
             "navigation": navigation, "schema_version": SCHEMA, "frozen_revision": FREEZE, "source_revision": current.revision,
             "frozen_subjects": len(frozen_ids), "subsequent_subjects":len(later),
             "total_subjects":len(scope), "legacy_finding_subjects": sum(bool(findings[x]) for x in frozen_ids),
@@ -322,10 +336,12 @@ def validate_review(db, review):
     details = subject_detail(db, subject)
     if details["finding_count"]:
         raise ValueError("Subject already has a finding: " + subject)
-    if review.get("frozen_revision") != FREEZE:
+    if details.get("cohort","frozen")=="subsequent":
+        revision=review.get("snapshot_revision")
+        if not revision or any(a.get("revision")!=revision for a in review.get("anchors",[])):
+            raise ValueError("Missing or mixed subsequent snapshot")
+    elif review.get("frozen_revision") != FREEZE:
         raise ValueError("Wrong frozen revision")
-    if details.get('cohort','frozen')!='frozen':
-        raise ValueError('Later intake must use a separate review ledger')
     for field in ("analyst_finding", "use_when", "limitations"):
         if not isinstance(review.get(field), str) or len(review[field].strip()) < 20:
             raise ValueError("Missing substantive " + field)

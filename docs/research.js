@@ -56,6 +56,20 @@ function connections(article,row){
   });article.append(d);
  }
  for(const f of row.findings){
+  if(f.content_group){
+   const d=el('details');d.append(el('summary','רשומות עם תוכן זהה ומקורות שונים'));
+   d.addEventListener('toggle',()=>{
+    if(!d.open||d.childElementCount>1)return;
+    for(const other of state.rows){
+     if(other.id===row.id||!other.findings.some(x=>x.content_group===f.content_group))continue;
+     const p=el('p');p.append(routeLink(other.id,other.findings.find(x=>x.content_group===f.content_group).analyst_finding.split('.')[0]));d.append(p);
+    }
+   });article.append(d);
+   if(f.merge_candidates.length){
+    article.append(el('small','יעדי מיזוג אפשריים בלבד'));
+    for(const id of f.merge_candidates)article.append(routeLink(id));
+   }
+  }
   for(const [key,label] of [['review_scope','היקף הבדיקה'],['analyst_finding','ממצא'],['use_when','שימוש ובדיקה'],['limitations','מגבלות']]){
    if(f[key]){const p=el('p',f[key]);p.dir='auto';article.append(el('strong',label),p);}
   }

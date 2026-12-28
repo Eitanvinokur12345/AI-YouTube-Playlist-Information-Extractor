@@ -7,6 +7,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def lookup(db, query, category=None, limit=10):
     db.row_factory = sqlite3.Row
+    if query.startswith("group/"):
+        return [dict(r) for r in db.execute("""
+            SELECT subject,json_extract(body,'$.video_id') AS video_id
+            FROM findings WHERE json_extract(body,'$.content_group')=? ORDER BY subject
+        """,(query[6:],))]
     if query.startswith("publisher/"):
         terms=query[len("publisher/"):].casefold().split()
         unique={}

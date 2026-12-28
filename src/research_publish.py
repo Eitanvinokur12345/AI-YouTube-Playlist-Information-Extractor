@@ -22,10 +22,17 @@ def main(destination=None):
         for source,relation,target in db.execute('SELECT DISTINCT subject,relation,target FROM unresolved_routes'):
             edges[source]['missing'].append([relation,target])
         findings={}
+        merge_groups=defaultdict(list)
         for subject,path,offset,body in db.execute('SELECT subject,path,offset,body FROM findings ORDER BY rowid'):
             review=json.loads(body)
             fields={k:review[k] for k in ('analyst_finding','use_when','limitations','review_scope') if isinstance(review.get(k),str)}
+            if review.get('kind')=='archived_merge_audit':
+                group=review['content_group']
+                merge_groups[group].append(subject)
+                fields.update(content_group=group,merge_candidates=review['merge_candidates'])
             findings.setdefault(subject,[]).append(dict(path=path,offset=offset,**fields))
+        summary['archived_merge_audits']=sum(map(len,merge_groups.values()))
+        summary['repeated_content_groups']=len(merge_groups)
         for category,n in db.execute('SELECT category,count(*) FROM subjects GROUP BY category ORDER BY category'):
             path=out/(category+'.jsonl')
             with path.open('w',encoding='utf-8',newline='\n') as stream:

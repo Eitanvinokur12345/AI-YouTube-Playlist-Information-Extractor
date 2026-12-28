@@ -23,7 +23,12 @@ with sync_playwright() as p:
     assert sorted(t.split(" / ")[0] for t in titles)==["anthropics/skills","camel-ai/camel","openai/skills"],titles
     page.fill("#query","")
 
-    page.goto(page.url+"#item=design%3A0-3-app-relay-guide")
+    page.goto(page.url+"#item=archived%3A005da2b87f0cb2b0b0822b898a4af1e559c46afdd86efc3f739513f44d5adabb")
+    group=page.locator("details").filter(has_text="רשומות עם תוכן זהה")
+    group.locator("summary").click()
+    group.locator("a").first.wait_for()
+    assert group.locator("a").count()==49
+    page.goto(page.url.split("#")[0]+"#item=design%3A0-3-app-relay-guide")
     page.wait_for_selector("#results a[href*='3c3NyU6deSQ']")
     page.click("#results a[href*='yt%3A3c3NyU6deSQ']")
     page.wait_for_selector("#results code:text-is('yt:3c3NyU6deSQ')")

@@ -74,6 +74,16 @@ with sync_playwright() as p:
     page.set_viewport_size({"width":390,"height":844})
     for target in (page,frame):
         assert target.evaluate("document.documentElement.scrollWidth<=innerWidth"),target.url
+    page.select_option("#example-select","roas-preview")
+    frame.wait_for_selector("#rows tr")
+    def results():
+        return frame.locator("#rows tr").evaluate_all("rows=>rows.map(r=>r.dataset.result)")
+    assert results()==["pause","keep","keep","unknown","unknown","pause"]
+    frame.locator("#limit").press("ArrowRight")
+    assert results()==["pause","pause","keep","unknown","unknown","pause"]
+    frame.click("#reset")
+    assert frame.locator("#limit").input_value()=="150"
+    assert frame.evaluate("document.documentElement.scrollWidth<=innerWidth")
     assert not errors,errors
     print("PASS archive search, wind, buoy, pause, reset, source, disclosure, mobile")
     browser.close()

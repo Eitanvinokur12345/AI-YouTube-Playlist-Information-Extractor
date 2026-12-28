@@ -38,7 +38,7 @@ def main(destination=None):
                     stream.write(dump(item)+'\n')
             categories.append({'category':category,'subjects':n,'path':path.name,'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
     manifest={'schema_version':1,'design_evidence':{'path':design_path.name,'sha256':hashlib.sha256(design_path.read_bytes()).hexdigest()},'summary':summary,'categories':categories,
-       'artifact_index':'../../data/research_artifacts.json','security_receipt':'../../data/research_security.json',
+       'skill_files':'../../data/research_skills.json','skill_scan':'../../data/research_skill_scan.json','artifact_index':'../../data/research_artifacts.json','security_receipt':'../../data/research_security.json',
        'examples':'../../data/research_examples.json','source_raw_base':'https://raw.githubusercontent.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/',
        'instructions':'Routes are [relation, id] pairs. Missing targets have no catalog record. Select a category partition, match stable id, follow finding path and zero-based offset. Evidence locators resolve ONLY at the stated revision. Artifact hashes and scan scope are independent of analysis completion. Later intake has a separate cohort.'}
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

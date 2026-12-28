@@ -7,6 +7,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def lookup(db, query, category=None, limit=10):
     db.row_factory = sqlite3.Row
+    if query.startswith("publisher/"):
+        terms=query[len("publisher/"):].casefold().split()
+        unique={}
+        for catalog in ("artifacts","skills"):
+            for a in json.loads((ROOT/f"data/research_{catalog}.json").read_bytes())["artifacts"]:
+                key=a["raw_url"],a["sha256"]
+                prior=unique.get(key,{})
+                unique[key]={**prior,**a,"subjects":sorted(set(prior.get("subjects",[])+a["subjects"]))}
+        skills=unique.values()
+        return [a for a in skills if all(t in (a["repository"]+" "+a["path"]+" "+a.get("skill_name","")).casefold() for t in terms)][:limit]
     if query.startswith(("design:", "design+")):
         designs=json.loads((ROOT/"docs/research/design-evidence.json").read_bytes())["entries"]
         if query.startswith("design+"):
@@ -52,8 +62,14 @@ def lookup(db, query, category=None, limit=10):
             result["indicator_scope"]=report["scope"]
         scan = data("security")
         hashes = set(scan["source_artifact_hashes"]) if scan["result"] == "no_detection" and scan["exit_code"] == 0 else set()
-        result["sources"] = [dict(a, defender_no_detection=a["sha256"] in hashes)
-                             for a in data("artifacts")["artifacts"] if query in a["subjects"]]
+        skill_scan=data("skill_scan")
+        if skill_scan["result"]=="no_detection" and skill_scan["exit_code"]==0:
+            hashes.update(skill_scan["source_artifact_hashes"])
+        sources={}
+        for a in data("artifacts")["artifacts"]+data("skills")["artifacts"]:
+            if query in a["subjects"]:
+                sources[a["raw_url"],a["sha256"]]=dict(a,defender_no_detection=a["sha256"] in hashes)
+        result["sources"]=list(sources.values())
         result["examples"] = [e for e in data("examples")["examples"] if e["subject_id"] == query]
         for key,table,column in (("outgoing","routes","subject"),("incoming","routes","target"),
                                  ("missing","unresolved_routes","subject"),("unverified_links","source_links","subject")):

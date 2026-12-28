@@ -17,6 +17,12 @@ with sync_playwright() as p:
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(f"http://127.0.0.1:{server.server_port}/docs/research.html")
     page.wait_for_selector("#results a")
+    page.fill("#query","skill-creator/SKILL.md")
+    page.wait_for_selector("#results article:nth-child(2)")
+    titles=page.locator("#results article h2").all_text_contents()
+    assert sorted(t.split(" / ")[0] for t in titles)==["anthropics/skills","camel-ai/camel","openai/skills"],titles
+    page.fill("#query","")
+
     page.goto(page.url+"#item=design%3A0-3-app-relay-guide")
     page.wait_for_selector("#results a[href*='3c3NyU6deSQ']")
     page.click("#results a[href*='yt%3A3c3NyU6deSQ']")

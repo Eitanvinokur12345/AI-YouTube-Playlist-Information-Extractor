@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T03:16:06.760088+00:00",
+  "generated_at": "2026-12-29T13:10:40.404222+00:00",
   "policy": "activator gate: safe = auto-activate, caution = warn, risky = block until confirmed",
   "summary": {
-    "safe": 241,
-    "caution": 2123,
+    "safe": 242,
+    "caution": 2126,
     "risky": 72
   },
   "connectors": {
@@ -18333,6 +18333,36 @@
       "reasons": [
         "third-party (not an official vendor connector)"
       ]
+    },
+    "webhook": {
+      "name": "Webhook",
+      "rating": "caution",
+      "reasons": [
+        "third-party (not an official vendor connector)"
+      ]
+    },
+    "github-repository": {
+      "name": "GitHub repository",
+      "rating": "safe",
+      "reasons": [
+        "official vendor",
+        "open source"
+      ]
+    },
+    "gemini-api-key": {
+      "name": "Gemini API Key",
+      "rating": "caution",
+      "reasons": [
+        "needs an API key / secret",
+        "third-party (not an official vendor connector)"
+      ]
+    },
+    "native-mcp-server": {
+      "name": "Native MCP Server",
+      "rating": "caution",
+      "reasons": [
+        "third-party (not an official vendor connector)"
+      ]
     }
   },
   "skills_flagged": {
@@ -19549,6 +19579,13 @@
     },
     "custom-slash-commands-skills": {
       "name": "Custom Slash Commands (Skills)",
+      "rating": "caution",
+      "reasons": [
+        "the technique runs system/shell/file operations — review what it executes"
+      ]
+    },
+    "artemis": {
+      "name": "Artemis",
       "rating": "caution",
       "reasons": [
         "the technique runs system/shell/file operations — review what it executes"

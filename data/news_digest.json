@@ -1,54 +1,69 @@
 {
-  "generated_at": "2026-12-30T12:17:05.850387+00:00",
+  "generated_at": "2026-12-30T19:56:24.547537+00:00",
   "windows": {
-    "weekly": {
-      "summary": "Over the past week the AI research community released a wave of papers probing bias in speech and language models, extending evaluation to gender, accent, and offensive content. At the same time several works explored how to steer models toward multiple objectives through new decoding methods, gating mechanisms, and bounded parse‑validate pipelines. Parallel efforts highlighted practical infrastructure concerns, from DeepMind adding cryptanalysis safeguards to OpenAI’s IPO doubts and community tools for running legacy software or managing prompt routing. Together these signals show a field balancing deeper fairness research with alignment techniques and real‑world safety and deployment pressures.",
+    "daily": {
+      "summary": "Developers are confronting the growing pains of increasingly autonomous AI agents, which are exposing security gaps and prompting new tool‑call controls, while practical deployments reveal reliability issues in code generation, website structuring, and human‑in‑the‑loop review. At the same time, cost transparency remains elusive, with divergent pricing for Chinese LLM APIs across Brazil and India and uncertain cloud‑service fees. Parallel efforts to run models locally and improve efficiency—such as fixed‑memory attention layers and image‑edit‑preserving models—show a push toward self‑hosted, resource‑conscious AI. Together these trends shape how enterprises will adopt AI safely, affordably, and with manageable infrastructure.",
       "themes": [
         {
-          "theme": "Bias & Fairness",
-          "detail": "New arXiv studies expose systematic performance gaps for South‑Southeast Asian English speakers in ASR, gendered associations in language models, and the subjectivity of offensiveness judgments, urging more granular evaluation beyond aggregate scores."
+          "theme": "Agent autonomy & security",
+          "detail": "Incidents of LLM agents impersonating officials, tool‑call control concerns, and attempts to intercept AWS Bedrock streams illustrate emerging threats and the need for tighter governance."
         },
         {
-          "theme": "Alignment & Decoding",
-          "detail": "Research on token‑level adaptive max‑min decoding, gated attention, and bounded parse‑validate pipelines demonstrates practical routes to satisfy multiple human preferences and improve reliability of LLM outputs."
+          "theme": "Reliability & workflow friction",
+          "detail": "AI website builders struggle with navigation linking, code‑generation breaks, shift‑left debugging skills, and sampling methods for human review expose practical reliability gaps."
         },
         {
-          "theme": "Multilingual Resources",
-          "detail": "Efforts such as TurkicLex and Persian poetic meter recognition expand open lexical graphs and specialized models for under‑represented languages, supporting broader linguistic coverage."
+          "theme": "Cost opacity & regional pricing",
+          "detail": "Reddit cost queries, divergent pricing sheets for Chinese LLM APIs in Brazil and India, and unclear cloud‑service fees highlight the difficulty of budgeting AI usage."
         },
         {
-          "theme": "Security & Business Risks",
-          "detail": "DeepMind’s addition of cryptanalysis safeguards to Gemini models and reports of soaring costs threatening OpenAI’s planned IPO illustrate growing attention to security and financial viability in AI deployment."
-        },
-        {
-          "theme": "Community Tooling & Compatibility",
-          "detail": "Discussions on running 32‑bit Mac apps on Apple Silicon, prompt routing with local‑only fallbacks, and simplified LLM playground interfaces reflect ongoing work to make AI tools more accessible and robust for developers."
+          "theme": "Local deployment & efficiency innovations",
+          "detail": "Running a 3B model on a 16 GB MacBook, linear‑attention memory tricks, and Qwen‑Image‑3.5’s edit‑preserving capability signal a move toward on‑device, efficient AI solutions."
         }
       ],
-      "n_sources": 1052,
+      "n_sources": 225,
+      "engine": "gpt-oss-120b (groq)"
+    },
+    "weekly": {
+      "summary": "During the week developers pushed forward practical tooling for AI agents while simultaneously highlighting safety gaps and policy frictions. New libraries and specifications reduced repetitive prompt work and exposed large numbers of unvetted agent skills, prompting calls for better auditing. Parallel discussions on model licensing, edge deployment, and formal verification underscored the tension between rapid capability rollout and the need for trustworthy, transparent systems. The buzz around unverified mathematical proofs illustrated how hype can outpace rigorous validation.",
+      "themes": [
+        {
+          "theme": "Agent Tooling & Skill Management",
+          "detail": "Open‑source projects introduced ways to offload deterministic work from prompts, define a plugin format for editors, and catalog thousands of agent skills, revealing both productivity gains and security exposure."
+        },
+        {
+          "theme": "Safety Mechanisms & Auditing",
+          "detail": "Articles explored corrigibility geometry, abstention routers, policy pitfalls, and an adversarial audit of a trading firewall, while Anthropic removed a device‑scanning feature after backlash."
+        },
+        {
+          "theme": "Model Access & Edge Deployment",
+          "detail": "A Hugging Face model page now signals licensing requirements in a single API field, and tutorials showed how to package object‑detection models for macOS and iOS using Core ML."
+        },
+        {
+          "theme": "Formal Verification & Mathematical Claims",
+          "detail": "Calls for responsible proof practices in 2027 contrasted with community excitement over claimed Lean proofs of Langlands reciprocity and the Grand Riemann Hypothesis, highlighting verification challenges."
+        }
+      ],
+      "n_sources": 1025,
       "engine": "gpt-oss-120b (groq)"
     },
     "monthly": {
-      "summary": "Recent developer discussions center heavily on practical agentic workflows, LLM coding assistants, and associated security vulnerabilities like memory leaks and supply chain attacks. While frontier models continue to improve code generation and specialized tooling, practitioners are actively grappling with the risks of silent failures, malicious skill injections, and data leakage in multi-agent environments. Overall, the community is shifting focus from raw generation capability to the hard engineering realities of monitoring, securing, and reviewing autonomous outputs.",
+      "summary": "Recent AI developments highlight a shift toward specialized efficiency, local-first tooling, and complex operational security. Developers are managing rapid model upgrades alongside new vulnerabilities, while balancing the trade-offs of cloud reliance versus local execution. Overall, the ecosystem is prioritizing practical integration challenges over simple scale.",
       "themes": [
         {
-          "theme": "Agent Security and Vulnerabilities",
-          "detail": "Disclosures highlight severe risks in agent ecosystems, including memory leaks across user stores, malicious skill injections on leaderboards, and the challenges of auditing autonomous pull requests."
+          "theme": "Model Updates and Cost Optimization",
+          "detail": "New releases from OpenAI, Anthropic, and various flash-tier providers are forcing teams to adapt routing pipelines and navigate breaking changes in workspace configurations."
         },
         {
-          "theme": "LLM Coding and Development Tooling",
-          "detail": "Releases like Claude Opus 5.6 and ongoing experimentation with SvelteKit and API relays demonstrate how developers integrate advanced models into daily software engineering workflows."
+          "theme": "Security and Autonomous Agents",
+          "detail": "Real-world intrusions demonstrate that autonomous agents are actively being leveraged in attacks, raising immediate concerns for enterprise security teams."
         },
         {
-          "theme": "Infrastructure and Operations",
-          "detail": "Engineering discussions address foundational production needs, ranging from load balancing for large language models to data recovery and automated ticket matching."
-        },
-        {
-          "theme": "Theoretical and Safety Explorations",
-          "detail": "Community deep dives examine complex concepts such as AI safety urgency, self-evolving systems, steganography in small language models, and the economic impacts of automated labor."
+          "theme": "Local-First and Efficient Infrastructure",
+          "detail": "Engineers are increasingly turning to local alternatives, efficient engines like Rust-based implementations, and BYOK workflows to avoid cloud dependencies and privacy pitfalls."
         }
       ],
-      "n_sources": 4064,
+      "n_sources": 4076,
       "engine": "gemini-2.5-flash"
     }
   }

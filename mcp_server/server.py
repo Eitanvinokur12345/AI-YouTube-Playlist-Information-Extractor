@@ -1081,5 +1081,12 @@ def news_feed_health() -> str:
     return "\n".join(lines)
 
 
+if __package__:
+    from .archive_tools import register as register_archive
+else:
+    from archive_tools import register as register_archive
+
+register_archive(mcp)
+
 if __name__ == "__main__":
     mcp.run()

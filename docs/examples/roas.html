@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>בדיקת סף למודעות</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf7e7;color:#242119;font:16px/1.5 system-ui}main{max-width:760px;margin:auto;padding:18px}h1{font-size:clamp(22px,4vw,32px);margin:4px 0}p{margin:6px 0 15px}header{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}small{background:#f5ce19;padding:4px 9px;font-weight:700}label,output{font-weight:700}input{width:100%;accent-color:#226454;direction:ltr}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:clamp(12px,3.4vw,16px)}th,td{text-align:right;padding:10px 4px;border-bottom:1px solid #b4ae9c}thead{background:#28251c;color:white}tr[data-result="pause"]{background:#ffdfa6}tr[data-result="unknown"]{color:#625b50;background:#eae6da}button{background:transparent;border:1px solid;padding:6px 12px;border-radius:5px;cursor:pointer;font:inherit}footer{margin-top:14px}#total{display:block;font-size:19px;margin:10px 0}
+</style>
+<main><header><small>נתוני דוגמה בלבד</small><button id="reset">איפוס</button></header>
+<h1>אילו מודעות עוברות לבדיקה?</h1>
+<p>יחס ההחזר (ROAS) הוא ההכנסה המיוחסת למודעה חלקי ההוצאה עליה. רק יחס שנמוך מהסף נכנס לרשימת ההשהיה המוצעת.</p>
+<label for="limit">סף ההשהיה · <output id="value"></output></label>
+<input id="limit" type="range" min="100" max="210" step="1" value="150">
+<table><thead><tr><th>קבוצה</th><th>הוצאה ₪</th><th>הכנסה ₪</th><th>יחס</th><th>הצעה</th></tr></thead><tbody id="rows"></tbody></table>
+<footer><output id="total" aria-live="polite"></output>הוצאה אפסית או הכנסה חסרה מחייבות בירור. ההדגמה אינה מחוברת לחשבון פרסום.</footer></main>
+<script>
+const data=[['א',100,149],['ב',100,150],['ג',100,151],['ד',0,50],['ה',100,null],['ו',1000,1499]];
+const byId=id=>document.getElementById(id);
+function draw(){
+ const threshold=Number(byId('limit').value);
+ byId('value').value=(threshold/100).toFixed(2);
+ const rows=byId('rows');rows.replaceChildren();let n=0;
+ for(const [name,cost,revenue] of data){
+  const unknown=cost<=0||revenue===null;
+  const result=unknown?'unknown':revenue*100<cost*threshold?'pause':'keep';
+  const tr=rows.insertRow();tr.dataset.result=result;
+  if(result==='pause')n++;
+  for(const v of [name,cost,revenue??'חסר',unknown?'—':(revenue/cost).toFixed(3),{unknown:'בירור',pause:'להשהות',keep:'להשאיר'}[result]])tr.insertCell().textContent=v;
+ }
+ byId('total').value=n+' קבוצות ברשימת ההשהיה המוצעת';
+}
+byId('limit').oninput=draw;byId('reset').onclick=()=>{byId('limit').value=150;draw()};draw();
+</script></html>

@@ -7,6 +7,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def lookup(db, query, category=None, limit=10):
     db.row_factory = sqlite3.Row
+    if query.startswith("quarantine/"):
+        return [dict(r) for r in db.execute("""
+            SELECT subject,json_extract(body,'$.classification') AS classification,
+                   json_extract(body,'$.analyst_finding') AS assessment
+            FROM findings WHERE json_extract(body,'$.kind')='archived_command_review'
+            AND json_extract(body,'$.classification')=? ORDER BY subject LIMIT ?
+        """,(query.split("/",1)[1],limit))]
     if query.startswith("group/"):
         return [dict(r) for r in db.execute("""
             SELECT subject,json_extract(body,'$.video_id') AS video_id
@@ -79,6 +86,9 @@ def lookup(db, query, category=None, limit=10):
         for key,table,column in (("outgoing","routes","subject"),("incoming","routes","target"),
                                  ("missing","unresolved_routes","subject"),("unverified_links","source_links","subject")):
             result[key] = [dict(r) for r in db.execute(f"SELECT * FROM {table} WHERE {column}=?", (query,))]
+        if any(r["content"].get("classification")=="possible_embedded_secret" for r in result["findings"]):
+            for e in result["evidence"]:
+                e["content"]={"withheld":"possible_embedded_secret"}
         return result
     terms = re.findall(r"[^\W_]+", query)
     if not terms:

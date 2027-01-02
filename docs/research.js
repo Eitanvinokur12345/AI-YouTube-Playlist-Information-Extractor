@@ -56,6 +56,10 @@ function connections(article,row){
   });article.append(d);
  }
  for(const f of row.findings){
+  if(f.classification){
+   article.append(el('p',f.classification==='possible_embedded_secret'?'ערך רגיש אפשרי הוסתר. אין להריץ את הרשומה.':'רשומת ארכיון בלבד · '+f.classification,'screen-note'));
+   for(const id of f.duplicate_ids)article.append(routeLink(id,'עותק ביומן נוסף'));
+  }
   if(f.retention){
    article.append(el('strong','בדיקת מקור לאחר הסרה'));
    if(f.video_id)article.append(routeLink(f.video_id,'סרטון המקור בקטלוג'));
@@ -87,7 +91,7 @@ function connections(article,row){
 }
 function render(){const q=$('query').value.toLowerCase().trim(),queue=$('queue').value;let rows=state.mode==='sources'?state.artifacts:state.rows;
  if(state.mode==='catalog'&&rows.some(r=>r.id=== $('query').value.trim()))rows=rows.filter(r=>r.id===$('query').value.trim());
- rows=rows.filter(r=>(!q||(q.startsWith('design+')&&q.split('+').slice(1).every(t=>Object.hasOwn(state.designs?.[r.id]?.mentions||{},t)))||[r.id,r.title,r.repository,r.path,r.skill_name,...(r.paper?.authors||[]),...(r.paper?.categories||[]),state.designs?.[r.id]?.description,...(r.subjects||[])].join(' ').toLowerCase().includes(q))&&(state.mode!=='catalog'||!queue||r.queue===queue));
+ rows=rows.filter(r=>(!q||(q.startsWith('design+')&&q.split('+').slice(1).every(t=>Object.hasOwn(state.designs?.[r.id]?.mentions||{},t)))||[r.id,r.title,...(Array.isArray(r.findings)?r.findings.map(f=>f.classification):[]),r.repository,r.path,r.skill_name,...(r.paper?.authors||[]),...(r.paper?.categories||[]),state.designs?.[r.id]?.description,...(r.subjects||[])].join(' ').toLowerCase().includes(q))&&(state.mode!=='catalog'||!queue||r.queue===queue));
  $('count').textContent=rows.length.toLocaleString('he-IL')+' התאמות';$('results').replaceChildren();
  for(const row of rows.slice(0,state.limit)){
   const article=el('article',undefined,'record');
@@ -100,7 +104,7 @@ function render(){const q=$('query').value.toLowerCase().trim(),queue=$('queue')
    article.append(el('h2',row.title),el('code',row.id),el('div',(queues[row.queue]||row.queue)+' · '+(row.cohort==='frozen'?'ארכיון קפוא':'תוספת מאוחרת'),'meta'));
    connections(article,row);const d=el('details');d.append(el('summary','מקורות וממצאים'));
    for(const f of row.findings)d.append(link('ממצא #'+f.offset,'../'+f.path+'#/'+f.offset));
-   for(const e of row.evidence){const p=el('p');p.append(link(e.locator,state.manifest.source_raw_base+e.revision+'/'+e.path),el('span',' · '+e.kind));d.append(p);}
+   if(!row.findings.some(f=>f.classification==="possible_embedded_secret"))for(const e of row.evidence){const p=el('p');p.append(link(e.locator,state.manifest.source_raw_base+e.revision+'/'+e.path),el('span',' · '+e.kind));d.append(p);}
    const sources=state.artifacts.filter(a=>a.subjects.includes(row.id));for(const a of sources)d.append(link('מקור מפרסם: '+a.path,a.raw_url));article.append(d);
   }$('results').append(article);
  }$('more').hidden=rows.length<=state.limit;

@@ -258,6 +258,8 @@ def build(root, target):
                        (subject, category, queue, len(findings[subject]), title, content_hash,
                         'frozen' if subject in frozen_ids else 'subsequent'))
             db.executemany("INSERT INTO evidence(subject,revision,path,locator,kind,sha256,body) VALUES(?,?,?,?,?,?,?)", evidence)
+            if any(protected_record(json.loads(e[6])) for e in evidence if category=="archived"):
+                texts=["possible_embedded_secret"]
             db.execute("INSERT INTO search VALUES(?,?,?)", (subject, title, "\n".join(dict.fromkeys(texts))))
             for path, offset, row in findings[subject]:
                 db.execute("INSERT INTO findings VALUES(?,?,?,?)", (subject, path, offset, dump(row)))
@@ -302,7 +304,11 @@ def open_db(path):
     return db
 
 
-def subject_detail(db, subject):
+def protected_record(value):
+    return bool(re.search(r"""(?i)\b(?:api[_-]?key|access[_-]?token|password|secret)\s*=\s*["']?[a-zA-Z0-9_./+-]{16,}""", str(value)))
+
+
+def subject_detail(db, subject, *, internal=False):
     row = db.execute("SELECT * FROM subjects WHERE id=?", (subject,)).fetchone()
     if row is None:
         raise ValueError("Unknown subject: " + subject)
@@ -312,6 +318,8 @@ def subject_detail(db, subject):
         for entry in db.execute(f"SELECT * FROM {table} WHERE subject=?", (subject,)):
             item = dict(entry)
             item["body"] = json.loads(item["body"])
+            if key=="evidence" and not internal and protected_record(item["body"]):
+                item["body"]={"withheld":"possible_embedded_secret"}
             result[key].append(item)
     return result
 
@@ -333,7 +341,7 @@ def claim(db, queue, count, owner, ttl=3600):
 def validate_review(db, review):
     """Structural grounding gate, not an assertion that the analyst is correct."""
     subject = review["id"]
-    details = subject_detail(db, subject)
+    details = subject_detail(db, subject, internal=True)
     if details["finding_count"]:
         raise ValueError("Subject already has a finding: " + subject)
     if details.get("cohort","frozen")=="subsequent":

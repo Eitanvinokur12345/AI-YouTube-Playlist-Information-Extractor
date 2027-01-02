@@ -26,6 +26,8 @@ def main(destination=None):
         for subject,path,offset,body in db.execute('SELECT subject,path,offset,body FROM findings ORDER BY rowid'):
             review=json.loads(body)
             fields={k:review[k] for k in ('analyst_finding','use_when','limitations','review_scope') if isinstance(review.get(k),str)}
+            if review.get('kind')=='archived_command_review':
+                fields.update(classification=review['classification'],callable=False,duplicate_ids=review['duplicate_ids'])
             if review.get('kind')=='cross_tab_provenance_audit':
                 fields.update(retention=review['retention'],candidates=review['candidates'],video_id=review['video_id'])
             if review.get('kind')=='archived_merge_audit':

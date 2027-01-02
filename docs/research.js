@@ -90,11 +90,18 @@ function connections(article,row){
    article.append(el('p',f.classification==='possible_embedded_secret'?'ערך רגיש אפשרי הוסתר. אין להריץ את הרשומה.':'רשומת ארכיון בלבד · '+f.classification,'screen-note'));
    for(const id of f.duplicate_ids)article.append(routeLink(id,'עותק ביומן נוסף'));
   }
+  if(f.quarantined_template)article.append(el('p','תבנית בהסגר · לא נבדקה בהרצה','screen-note'));
+  if(f.evidence_audit){
+   const a=f.evidence_audit;
+   article.append(el('strong',({source_match:'מקור תואם ביעד אפשרי',label_only:'התאמת שם בלבד',unresolved:'לא נמצא יעד מדויק'})[f.retention]));
+   if(a.tip_count)article.append(el('p',a.shared_across_reasons+' מתוך '+a.tip_count+' טיפים מופיעים גם תחת סיבות מחיקה אחרות.'));
+   if(a.make_marker===false)article.append(el('p','האזכור של Make דורש בירור. בכותרת ובטיפים אין אזכור מפורש של Make.com או Integromat.','screen-note'));
+  }
   if(f.retention){
    article.append(el('strong','בדיקת מקור לאחר הסרה'));
    if(f.video_id)article.append(routeLink(f.video_id,'סרטון המקור בקטלוג'));
    for(const c of f.candidates){
-    const line=el('p');line.append(routeLink(c.id),el('span',c.source_fields.length?' · כתובת זהה בשדה '+c.source_fields.join(', '):' · מועמד לפי שם או מזהה בלבד'));article.append(line);
+    const line=el('p');line.append(routeLink(c.id),el('span',c.source_fields.length?(f.evidence_audit?' · התאמה בשדה ':' · כתובת זהה בשדה ')+c.source_fields.join(', '):' · מועמד לפי שם או מזהה בלבד'));article.append(line);
    }
   }
   if(f.content_group){

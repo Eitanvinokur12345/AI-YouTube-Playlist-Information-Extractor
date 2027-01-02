@@ -35,7 +35,11 @@ def main(destination=None):
             fields={k:review[k] for k in ('analyst_finding','use_when','limitations','review_scope') if isinstance(review.get(k),str)}
             if review.get('kind')=='archived_command_review':
                 fields.update(classification=review['classification'],callable=False,duplicate_ids=review['duplicate_ids'])
-            if review.get('kind')=='cross_tab_provenance_audit':
+            if review.get('kind')=='archived_retention_audit':
+                fields.update(evidence_audit=review['evidence_audit'],callable=False)
+            if review.get('kind')=='quarantined_prompt_review':
+                fields.update(quarantined_template=True,callable=False)
+            if review.get('kind') in ('cross_tab_provenance_audit','archived_retention_audit'):
                 fields.update(retention=review['retention'],candidates=review['candidates'],video_id=review['video_id'])
             if review.get('kind')=='archived_merge_audit':
                 group=review['content_group']

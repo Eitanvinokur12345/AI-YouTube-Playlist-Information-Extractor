@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מעקב מנויים · דוגמה אינטראקטיבית</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7ed;color:#24271c;font:16px/1.5 system-ui;font-variant-numeric:tabular-nums}
+main{max-width:710px;margin:auto;padding:clamp(12px,3vw,24px)}header,.row,.pair,.total{display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1{font-size:clamp(23px,5vw,31px);line-height:1.1;margin:6px 0 20px}small{font-size:14px;color:#545448}button{background:none;padding:7px 14px;border:1px solid;border-radius:30px;font:inherit;cursor:pointer}
+.total{background:#1e382f;color:#fcf8ed;padding:17px;border-radius:14px}.total div{flex:1}.total div+div{border-inline-start:1px solid #779487;padding-inline-start:18px}
+output{display:block;font-size:clamp(23px,6vw,36px);font-weight:700;line-height:1.3;direction:ltr;text-align:right;color:#fff1a2}
+.row{padding:15px 0;border-bottom:1px solid #ccc5b1}.row label{display:flex;align-items:center;gap:9px;cursor:pointer;min-width:100px}.row bdi{font-weight:700}input{width:19px;height:19px;accent-color:#245c43;margin:0}
+.row:has(:not(:checked)[type=checkbox]) span{text-decoration:line-through;color:#777}
+#bar{display:flex;height:17px;gap:3px;border-radius:6px;overflow:hidden;margin:20px 0 10px;background:#dedacc}
+i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-inline-end:6px}.pair{flex-wrap:wrap;gap:4px}p{font-size:14px;margin:12px 0}
+</style><main>
+<header><small>סביבת הדגמה · נתונים בדויים</small><button id="reset">איפוס</button></header>
+<h1>כמה עולים המנויים שלי?</h1>
+<div class="total" aria-live="polite"><div>ממוצע חודשי<output id="month"></output></div><div>עלות שנתית<output id="year"></output></div></div>
+<div id="bar" aria-hidden="true"></div><div id="legend" class="pair"></div>
+<p>סמנו את המנויים הפעילים כדי לראות איך משתנה הסכום.</p>
+<section id="services"></section><p id="math"></p>
+<small>החלוקה ל־12 מציגה ממוצע חודשי. מועד החיוב בפועל תלוי במנוי. השינויים כאן משפיעים רק על הדוגמה.</small>
+</main><script>
+const records=[['אחסון','ענן',120,true,'#28634e'],['עריכת וידאו','יצירה',10,false,'#df9c11'],['ניהול משימות','עבודה',15,false,'#7757a2']];
+const $=id=>document.getElementById(id);
+const price=x=>'₪'+x.toLocaleString('he-IL',{maximumFractionDigits:2});
+const boxes=records.map(([name,category,cost,annual,color],i)=>{
+ const row=document.createElement('div'),label=document.createElement('label'),box=document.createElement('input'),title=document.createElement('span'),rate=document.createElement('bdi');
+ row.className='row';box.type='checkbox';box.checked=i!==2;box.onchange=render;title.textContent=name;
+ rate.textContent=price(cost)+(annual?' לשנה':' לחודש');label.append(box,title);row.append(label,rate);$('services').append(row);return box;
+});
+function render(){
+ const values=records.map((r,i)=>boxes[i].checked?r[2]*(r[3]?1:12):0),total=values.reduce((a,b)=>a+b,0);
+ $('month').textContent=price(total/12);$('year').textContent=price(total);
+ $('bar').replaceChildren();$('legend').replaceChildren();
+ records.forEach((r,i)=>{
+  if(!values[i])return;
+  const segment=document.createElement('div'),label=document.createElement('small'),dot=document.createElement('i');
+  segment.style.flex=values[i];segment.style.background=dot.style.background=r[4];label.append(dot,r[1]+' · '+price(values[i]/12));$('bar').append(segment);$('legend').append(label);
+ });
+ $('math').textContent=total?'חישוב חודשי · '+price(total)+' בשנה חלקי 12 חודשים = '+price(total/12):'אין מנויים פעילים בדוגמה';
+}
+$('reset').onclick=()=>{boxes.forEach((box,i)=>box.checked=i!==2);render()};render();
+</script></html>

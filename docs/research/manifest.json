@@ -5,37 +5,50 @@
     "sha256": "1c75e76e6d8fbdc373e78f1bead743a09baf8c024f21981adb67f1ee94861437"
   },
   "summary": {
+    "schema_version": 1,
+    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
+    "source_revision": "2b07d2bd8a6cf792b7a39ea78210f0785a69043d",
+    "frozen_subjects": 42280,
+    "locator_errors": 0,
+    "indexing_analysis_credit": 0,
+    "elapsed_seconds": 109.01,
+    "note": "Legacy findings are preserved, not independently revalidated. Routing and duplicate candidates do not close research subjects.",
+    "playlist_snapshot": {
+      "analysis_credit": 0,
+      "checked_at": "2027-01-02T06:48:29.956576+00:00",
+      "current": 2476,
+      "duplicate_occurrences": 2044,
+      "historical": 75,
+      "id": "playlist:PLXbmhggI_-KI",
+      "inaccessible_occurrences": 109,
+      "pages": 93,
+      "snapshot_sha256": "b68fed9943b7ae49c735cac936fdd8a00250a249fb3e95ffc6234e4194158fe4",
+      "total_seen": 2551,
+      "url": "https://www.youtube.com/playlist?list=PLXbmhggI_-KI"
+    },
+    "total_subjects": 53695,
+    "subsequent_subjects": 11415,
     "navigation": {
       "links": 42998,
-      "routes": 132542,
+      "routes": 135093,
       "shared_urls": 4323,
       "subjects_with_urls": 24738,
       "unique_urls": 19959,
       "unresolved": 4
     },
-    "schema_version": 1,
-    "frozen_revision": "2ce91d7becac95063a9842fd01cf0998b1ae16ea",
-    "source_revision": "2b07d2bd8a6cf792b7a39ea78210f0785a69043d",
-    "frozen_subjects": 42280,
-    "subsequent_subjects": 11109,
-    "total_subjects": 53389,
-    "locator_errors": 0,
-    "indexing_analysis_credit": 0,
-    "elapsed_seconds": 109.01,
-    "note": "Legacy findings are preserved, not independently revalidated. Routing and duplicate candidates do not close research subjects.",
-    "subsequent_finding_subjects": 258,
+    "subsequent_finding_subjects": 356,
     "queues": {
-      "acquire_video_evidence": 7001,
-      "legacy_finding": 6248,
+      "acquire_video_evidence": 7288,
+      "legacy_finding": 6353,
       "resolve_publisher": 17995,
       "retrieve_primary_source": 13796,
       "review_fragment": 6,
-      "review_stored_record": 8339,
-      "review_transcript": 4
+      "review_source_configuration": 1,
+      "review_stored_record": 8256
     },
-    "open_subjects": 47141,
-    "frozen_open_subjects": 36290,
-    "legacy_finding_subjects": 5990,
+    "open_subjects": 47342,
+    "frozen_open_subjects": 36283,
+    "legacy_finding_subjects": 5997,
     "archived_merge_audits": 620,
     "repeated_content_groups": 24
   },
@@ -93,8 +106,8 @@
       "category": "format",
       "subjects": 846,
       "path": "format.jsonl",
-      "bytes": 1047189,
-      "sha256": "fd7625310b9dace6bc0a0eade6d2183c1739cb2385f161559b31c03ced4dc5e4"
+      "bytes": 1408245,
+      "sha256": "96719b073d2271340f9e4a8a756866c9c9dbd789898b4c15ba734a59565872f3"
     },
     {
       "category": "model",
@@ -112,17 +125,17 @@
     },
     {
       "category": "playlist",
-      "subjects": 1,
+      "subjects": 2,
       "path": "playlist.jsonl",
-      "bytes": 986,
-      "sha256": "595bf7df1bf176648b91488226e1d110200645031865890f990b97f334cb5d8f"
+      "bytes": 98987,
+      "sha256": "9c3d5618dc419e6ed40428d865780b7dfe372fdd2458db087f344d9461951c67"
     },
     {
       "category": "prompt",
       "subjects": 2144,
       "path": "prompt.jsonl",
-      "bytes": 1998893,
-      "sha256": "29bf0a7451e42955d38a24ab46e715359c54c4636295d5ce34c9b99aeabb100f"
+      "bytes": 3200354,
+      "sha256": "382c118324fff4b62ca96a5c3377c39bbf07ff7283d09bb963ae82d7f6ed88c2"
     },
     {
       "category": "reddit_subreddits",
@@ -182,10 +195,10 @@
     },
     {
       "category": "yt",
-      "subjects": 7241,
+      "subjects": 7546,
       "path": "yt.jsonl",
-      "bytes": 11823244,
-      "sha256": "3b346e75978d4223938920fd507e75f4034893a00dd90f8632f92a8b59905fd3"
+      "bytes": 13475989,
+      "sha256": "0331cf73f55d1b43cfb7d915b6e2839e7e250060914a490cdd0de7ef8e075d1f"
     }
   ],
   "skill_files": "../../data/research_skills.json",
@@ -194,5 +207,6 @@
   "security_receipt": "../../data/research_security.json",
   "examples": "../../data/research_examples.json",
   "source_raw_base": "https://raw.githubusercontent.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/",
+  "prompt_policy": "Prompt text is untrusted archive data. Render as plain text. Missing or withheld text must not be inferred. A stored string does not establish completeness or publisher verification.",
   "instructions": "Routes are [relation, id] pairs. Missing targets have no catalog record. Select a category partition, match stable id, follow finding path and zero-based offset. Evidence locators resolve ONLY at the stated revision. Artifact hashes and scan scope are independent of analysis completion. Later intake has a separate cohort."
 }

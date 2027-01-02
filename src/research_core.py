@@ -258,7 +258,7 @@ def build(root, target):
                        (subject, category, queue, len(findings[subject]), title, content_hash,
                         'frozen' if subject in frozen_ids else 'subsequent'))
             db.executemany("INSERT INTO evidence(subject,revision,path,locator,kind,sha256,body) VALUES(?,?,?,?,?,?,?)", evidence)
-            if any(protected_record(json.loads(e[6])) for e in evidence if category=="archived"):
+            if any(protected_record(json.loads(e[6])) for e in evidence if category in ("archived","prompt")):
                 texts=["possible_embedded_secret"]
             db.execute("INSERT INTO search VALUES(?,?,?)", (subject, title, "\n".join(dict.fromkeys(texts))))
             for path, offset, row in findings[subject]:
@@ -273,6 +273,22 @@ def build(root, target):
         from src.archive_papers import index_papers
         index_papers(db,root)
         from src.archive_routes import build as build_routes
+        from src.archive_playlist import attach, REVISION as playlist_revision
+        playlist_metrics = attach(db,root)
+        if playlist_metrics:
+            db.row_factory = sqlite3.Row
+            for sid, (path,offset,review) in subsequent.items():
+                if review.get('snapshot_revision')!=playlist_revision:
+                    continue
+                if db.execute("SELECT 1 FROM findings WHERE subject=?",(sid,)).fetchone():
+                    continue
+                validate_review(db,review)
+                db.execute('INSERT INTO findings VALUES(?,?,?,?)',(sid,path,offset,dump(review)))
+                db.execute("UPDATE subjects SET queue='legacy_finding',finding_count=1 WHERE id=?",(sid,))
+            playlist_metrics.update(
+                subsequent_finding_subjects=db.execute("SELECT count(*) FROM subjects WHERE cohort='subsequent' AND finding_count>0").fetchone()[0],
+                open_subjects=db.execute("SELECT count(*) FROM subjects WHERE finding_count=0").fetchone()[0],
+                queues=dict(db.execute("SELECT queue,count(*) FROM subjects GROUP BY queue")))
         navigation = build_routes(db)
         summary = {
             "subsequent_finding_subjects":sum(bool(findings[x]) for x in later),
@@ -285,6 +301,7 @@ def build(root, target):
             "elapsed_seconds": round(time.monotonic() - started, 3),
             "note": "Legacy findings are preserved, not independently revalidated. Routing and duplicate candidates do not close research subjects.",
         }
+        summary.update(playlist_metrics)
         for key, value in summary.items():
             db.execute("INSERT INTO meta VALUES(?,?)", (key, dump(value)))
         db.commit()

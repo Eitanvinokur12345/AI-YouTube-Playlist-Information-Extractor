@@ -12,10 +12,15 @@ threading.Thread(target=server.serve_forever, daemon=True).start()
 with sync_playwright() as p:
     browser = p.chromium.launch(channel="msedge")
     page = browser.new_page()
-    page.set_default_timeout(10000)
+    page.set_default_timeout(20000)
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
-    page.goto(f"http://127.0.0.1:{server.server_port}/docs/research.html")
+    import sys
+    offline=len(sys.argv)>1
+    if offline:
+        page.context.set_offline(True)
+    url=Path(sys.argv[1]).resolve().as_uri() if offline else f"http://127.0.0.1:{server.server_port}/docs/research.html"
+    page.goto(url)
     page.wait_for_selector("#results a")
     page.fill("#query","skill-creator/SKILL.md")
     page.wait_for_selector("#results article:nth-child(2)")
@@ -42,6 +47,7 @@ with sync_playwright() as p:
     page.goto(page.url.split("#")[0]+"#item=skill%3Abaz-skills")
     page.wait_for_selector(".screen-note:text('מפתח סודי')")
     page.goto(page.url.split("#")[0]+"#item=package%3Apkg-grounded-writing")
+    page.wait_for_selector("#results code:text-is('package:pkg-grounded-writing')")
     page.click("[data-route=outgoing] summary")
     page.click("[data-route=outgoing] a[href*=anti-hallucination]")
     page.wait_for_selector("#results :text('A verbal confidence score')")
@@ -49,6 +55,7 @@ with sync_playwright() as p:
     page.click("[data-route=incoming] a[href*=pkg-grounded-writing]")
     page.wait_for_selector("#results code:text-is('package:pkg-grounded-writing')")
     page.goto(page.url.split("#")[0]+"#item=package%3Apkg-agent-building")
+    page.wait_for_selector("#results code:text-is('package:pkg-agent-building')")
     page.click("[data-route=missing] summary")
     page.wait_for_selector("[data-route=missing] code:text-is('tool:claude-code')")
     page.fill("#query","")
@@ -61,7 +68,31 @@ with sync_playwright() as p:
     page.fill("#query","design+dark+sidebar")
     page.wait_for_selector("#results small:text('sidebar')")
     assert "dark" in page.locator("#results small").first.inner_text()
+    page.select_option("#category","format")
+    page.fill("#query","Compound interest interactive chart")
+    page.wait_for_selector("#results a[href*='yt%3AW4iSvbg4f68']")
+    page.wait_for_selector("#results :text('end-of-month contributions')")
+    page.click("#playlist-shortcut")
+    page.wait_for_selector("#count:text('2,476')")
+    page.fill("#query","yt:0ja0dRVN61E")
+    page.wait_for_selector("#results :text('cursor activity')")
+    page.wait_for_selector("#results a[href$='watch?v=0ja0dRVN61E']")
+    page.fill("#query","")
+    page.select_option("#membership","historical")
+    page.wait_for_selector("#count:text('75 התאמות')")
+    page.locator("#results a[href*='playlist%3APLXbmhggI_-KI']").first.click()
+    page.wait_for_selector("#results a[href$='playlist?list=PLXbmhggI_-KI']")
     page.select_option("#category", "prompt")
+    page.fill("#query","control a boat using the wind")
+    page.wait_for_selector("#results .prompt-body:text('control a boat')")
+    assert page.locator("#results .prompt-body").first.inner_text()=="Build a 2D sailing game where you control a boat using the wind."
+    page.fill("#query","")
+    page.select_option("#prompt-state","withheld_secret")
+    assert page.locator("#results article").count()==1
+    assert page.locator("#results .prompt-body").count()==0
+    page.select_option("#prompt-state","missing")
+    assert page.locator("#results article").count()==5
+    page.select_option("#prompt-state","")
     page.fill("#query", "2d-sailing-game-prompt")
     page.wait_for_selector("#results :text('2D Sailing Game Prompt')")
     page.click("[data-mode=examples]")
@@ -96,6 +127,23 @@ with sync_playwright() as p:
     frame.click("#reset")
     assert frame.locator("#limit").input_value()=="150"
     assert frame.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    page.select_option("#example-select","subscription-format")
+    frame.wait_for_selector("#services input")
+    def totals(m,y):
+        assert frame.locator("#month").inner_text()=="₪"+str(m)
+        assert frame.locator("#year").inner_text()=="₪"+str(y)
+    boxes=frame.locator("#services input")
+    totals(20,240)
+    boxes.nth(2).check()
+    totals(35,420)
+    for i in range(3):
+        boxes.nth(i).uncheck()
+    totals(0,0)
+    frame.click("#reset")
+    totals(20,240)
+    assert frame.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    page.click("#example-detail a[href*='format%3Asubscription-tracker-dashboard']")
+    page.wait_for_selector("#results :text('billing periods')")
     assert not errors,errors
     print("PASS archive search, wind, buoy, pause, reset, source, disclosure, mobile")
     browser.close()

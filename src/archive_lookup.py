@@ -1,5 +1,9 @@
 """Read-only archive navigation for humans and JSON tools."""
 import argparse, hashlib, json, re, sqlite3
+if __package__:
+    from .prompt_cards import classify, SECRET
+else:
+    from prompt_cards import classify, SECRET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -86,9 +90,15 @@ def lookup(db, query, category=None, limit=10):
         for key,table,column in (("outgoing","routes","subject"),("incoming","routes","target"),
                                  ("missing","unresolved_routes","subject"),("unverified_links","source_links","subject")):
             result[key] = [dict(r) for r in db.execute(f"SELECT * FROM {table} WHERE {column}=?", (query,))]
-        if any(r["content"].get("classification")=="possible_embedded_secret" for r in result["findings"]):
+        if query.startswith("prompt:"):
             for e in result["evidence"]:
-                e["content"]={"withheld":"possible_embedded_secret"}
+                if e["locator"].startswith("prompts/prompts/"):
+                    result["prompt_status"]=classify(query,e["content"])
+        if (result.get("prompt_status") in ("withheld_instruction","withheld_secret","review_required")
+                or any(SECRET.search(str(e["content"])) for e in result["evidence"])
+                or any(r["content"].get("classification")=="possible_embedded_secret" for r in result["findings"])):
+            for e in result["evidence"]:
+                e["content"]={"withheld":result.get("prompt_status","possible_embedded_secret")}
         return result
     terms = re.findall(r"[^\W_]+", query)
     if not terms:

@@ -36,6 +36,9 @@ def build(db):
                     links.add((sid,k,url,locator))
             except ValueError:
                 continue
+    if db.execute("SELECT 1 FROM sqlite_master WHERE name='playlist_members'").fetchone():
+        for playlist,sid,status in db.execute("SELECT playlist,subject,membership FROM playlist_members"):
+            refs.add((playlist,'playlist_'+status,sid,'seen/'+sid))
     with db:
         for table, rows in [('routes',refs),('unresolved_routes',unresolved),('source_links',links)]:
             db.execute(f'DROP TABLE IF EXISTS {table}')

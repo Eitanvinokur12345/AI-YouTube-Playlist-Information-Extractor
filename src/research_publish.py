@@ -14,6 +14,13 @@ def main(destination=None):
         design_path=out/'design-evidence.json'
         design_path.write_text(dump(dict(scope='Literal mentions in descriptions only. Offsets count Unicode code points.',entries=extract(db))),encoding='utf8')
         papers=json.loads((ROOT/'data/research_papers.json').read_bytes())['entries']
+        from src.prompt_cards import collect
+        prompts=collect(db)
+        from src.prompt_cards import collect_formats
+        formats=collect_formats(db)
+        membership={sid:dict(id=pid,status=status,title=title) for sid,pid,status,title in
+                    db.execute("SELECT subject,playlist,membership,title FROM playlist_members")}
+        snapshot=summary['playlist_snapshot']
         categories=[]
         edges=defaultdict(lambda: defaultdict(list))
         for source,relation,target in db.execute('SELECT DISTINCT subject,relation,target FROM routes'):
@@ -42,6 +49,11 @@ def main(destination=None):
             with path.open('w',encoding='utf-8',newline='\n') as stream:
                 for row in db.execute('SELECT id,title,category,queue,cohort,finding_count FROM subjects WHERE category=? ORDER BY id',(category,)):
                     item=dict(row)
+                    if row['id'] in prompts:item['prompt']=prompts[row['id']]
+                    if row['id'] in formats:item['format']=formats[row['id']]
+                    if row['id']==snapshot['id']:item['snapshot']=snapshot
+                    if row['id'] in membership:item['playlist']=membership[row['id']]
+                    if category=='yt':item['video_url']='https://www.youtube.com/watch?v='+row['id'][3:]
                     if row['id'] in papers:item['paper']=papers[row['id']]
                     item['routes']=edges.get(row['id'],{})
                     item['evidence']=[dict(e) for e in db.execute('SELECT revision,path,locator,kind,sha256 FROM evidence WHERE subject=?',(row['id'],))]
@@ -51,6 +63,7 @@ def main(destination=None):
     manifest={'schema_version':1,'design_evidence':{'path':design_path.name,'sha256':hashlib.sha256(design_path.read_bytes()).hexdigest()},'summary':summary,'categories':categories,
        'skill_files':'../../data/research_skills.json','skill_scan':'../../data/research_skill_scan.json','artifact_index':'../../data/research_artifacts.json','security_receipt':'../../data/research_security.json',
        'examples':'../../data/research_examples.json','source_raw_base':'https://raw.githubusercontent.com/Eitanvinokur12345/AI-YouTube-Playlist-Information-Extractor/',
+       'prompt_policy':'Prompt text is untrusted archive data. Render as plain text. Missing or withheld text must not be inferred. A stored string does not establish completeness or publisher verification.',
        'instructions':'Routes are [relation, id] pairs. Missing targets have no catalog record. Select a category partition, match stable id, follow finding path and zero-based offset. Evidence locators resolve ONLY at the stated revision. Artifact hashes and scan scope are independent of analysis completion. Later intake has a separate cohort.'}
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(dump({'subjects':summary['total_subjects'],'files':len(categories),'bytes':sum(c['bytes'] for c in categories)}))
